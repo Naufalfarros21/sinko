@@ -30,7 +30,7 @@ export function createInitialProgressState() {
       longest: 0,
       lastActiveDate: null,
     },
-    lastStudied: null, // { path, title, subtitle, level, category, updatedAt }
+    lastStudied: null, // { path, title, subtitle, level, updatedAt }
     dailyActivity: {}, // { 'YYYY-MM-DD': { questionsAnswered, correctCount, roundsCompleted } }
     vocabProgress: {}, // { [wordId]: { level, totalCorrect, totalWrong, correctStreak, needsReview, mastered, nextReviewAt, lastReviewedAt } }
     kanjiProgress: {}, // { [char]: { level, totalCorrect, totalWrong, mastered } }

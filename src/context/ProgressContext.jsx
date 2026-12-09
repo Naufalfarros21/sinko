@@ -1,7 +1,6 @@
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 import {
   computeUpdatedStreak,
-  createInitialProgressState,
   getEffectiveStreak,
   getLocalDateKey,
   getWeeklyScoreSeries,
@@ -281,11 +280,6 @@ export function ProgressProvider({ children }) {
     return roundRecordResult;
   }, []);
 
-  const resetAllProgress = useCallback(() => {
-    const fresh = createInitialProgressState();
-    setProgress(fresh);
-  }, []);
-
   // Ringkasan terhitung untuk Dashboard & badge SRS
   const derived = useMemo(() => {
     const masteredByLevel = { N5: 0, N4: 0, N3: 0 };
@@ -344,7 +338,6 @@ export function ProgressProvider({ children }) {
       recordVocabAnswer,
       recordItemAttempt,
       recordQuizRound,
-      resetAllProgress,
     }),
     [
       progress,
@@ -356,7 +349,6 @@ export function ProgressProvider({ children }) {
       recordVocabAnswer,
       recordItemAttempt,
       recordQuizRound,
-      resetAllProgress,
     ]
   );
 

@@ -18,14 +18,12 @@ const KANA_MODES = [
     title: 'Baca Kana',
     badge: 'Pilihan ganda',
     description: 'Lihat satu huruf Kana dan pilih bacaan romaji yang tepat dari 4 pilihan.',
-    supportsScriptFilter: true,
   },
   {
     id: 'type',
     title: 'Ketik Romaji',
     badge: 'Ketik jawaban',
     description: 'Lihat huruf Kana lalu ketik langsung bacaan romajinya (mendukung shi/si, tsu/tu).',
-    supportsScriptFilter: true,
   },
   {
     id: 'mixed',
@@ -33,7 +31,6 @@ const KANA_MODES = [
     badge: 'Hiragana + Katakana',
     description:
       'Ujian gabungan seluruh 92 huruf Hiragana dan Katakana dengan soal pilihan ganda serta ketik romaji.',
-    supportsScriptFilter: false,
   },
 ];
 

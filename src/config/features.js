@@ -10,15 +10,6 @@ export const STORAGE_KEYS_LEGACY = ['sinko-v2', 'sinko-v1', 'sinko'];
 
 export const JLPT_LEVELS = ['N5', 'N4', 'N3'];
 
-export const FEATURE_FLAGS = {
-  indonesianTranslation: false,
-  listeningMode: false,
-  achievementBadges: false,
-  darkMode: false,
-  kanjiStrokePractice: false,
-  accountSync: false,
-};
-
 /**
  * Helper lokalisasi arti kata/kanji/grammar.
  * Saat ini menggunakan bahasa Inggris sesuai spesifikasi v3,

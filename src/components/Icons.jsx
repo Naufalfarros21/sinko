@@ -91,11 +91,3 @@ export function IconHistory({ className = 'sinko-icon', size = 17 }) {
     </svg>
   );
 }
-
-export function IconPractice({ className = 'sinko-icon', size = 16 }) {
-  return (
-    <svg {...baseProps} width={size} height={size} className={className}>
-      <path d="M12 3l2.4 5.2L20 9l-4.1 3.9 1 5.6L12 15.8 7.1 18.5l1-5.6L4 9l5.6-.8L12 3z" />
-    </svg>
-  );
-}

@@ -10,27 +10,27 @@ import grammarN5 from './grammar/n5.json';
 import grammarN4 from './grammar/n4.json';
 import grammarN3 from './grammar/n3.json';
 
-export const VOCAB_BY_LEVEL = {
+const VOCAB_BY_LEVEL = {
   N5: vocabN5,
   N4: vocabN4,
   N3: vocabN3,
 };
 
-export const KANJI_BY_LEVEL = {
+const KANJI_BY_LEVEL = {
   N5: kanjiN5,
   N4: kanjiN4,
   N3: kanjiN3,
 };
 
-export const GRAMMAR_BY_LEVEL = {
+const GRAMMAR_BY_LEVEL = {
   N5: grammarN5,
   N4: grammarN4,
   N3: grammarN3,
 };
 
 export const ALL_VOCAB = [...vocabN5, ...vocabN4, ...vocabN3];
-export const ALL_KANJI = [...kanjiN5, ...kanjiN4, ...kanjiN3];
-export const ALL_GRAMMAR = [...grammarN5, ...grammarN4, ...grammarN3];
+const ALL_KANJI = [...kanjiN5, ...kanjiN4, ...kanjiN3];
+const ALL_GRAMMAR = [...grammarN5, ...grammarN4, ...grammarN3];
 
 export const DATASET_COUNTS = {
   vocab: {

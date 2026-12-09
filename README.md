@@ -1,5 +1,7 @@
 # SinKo — Sinau Kotoba
 
+**Demo Langsung:** [https://naufalfarros21.github.io/sinko/](https://naufalfarros21.github.io/sinko/)
+
 **SinKo** (*Sinau Kotoba*, bahasa Jawa untuk "belajar kata") adalah aplikasi web belajar bahasa Jepang JLPT N5–N3 berantarmuka Bahasa Indonesia yang berjalan sepenuhnya di browser sebagai situs statis (tanpa backend, tanpa database, tanpa perlu akun).
 
 ## Fitur Utama (v3)
@@ -17,6 +19,20 @@ npm install
 npm run dev
 ```
 
+## Memperbarui Data
+
+Dataset kosakata, kanji, dan tata bahasa disimpan sebagai file JSON statis di `src/data/`. Untuk mengunduh ulang atau memperbarui seluruh dataset dari CDN OpenJLPT, jalankan skrip PowerShell berikut dari root proyek:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts/download-data.ps1
+```
+
+Setelah memperbarui data, jalankan pemeriksaan integritas untuk memastikan seluruh file valid:
+
+```bash
+node scripts/verify-app.mjs
+```
+
 ## Build & Publikasi GitHub Pages
 
 Aplikasi dipublikasikan di **https://naufalfarros21.github.io/sinko/** menggunakan `base: '/sinko/'` dan `HashRouter` sehingga seluruh rute (`#/kana`, `#/kotoba`, `#/bunpou`, `#/kanji`, `#/coming-soon`) bekerja penuh pada hosting statis.
@@ -26,5 +42,7 @@ npm run build
 npm run deploy
 ```
 
-## Atribusi & Lisensi Data
-Data: OpenJLPT (CC BY-SA 4.0), JMdict/EDRDG, contoh kalimat Tatoeba.
+## Lisensi
+
+- **Kode Sumber Aplikasi**: Berlisensi **MIT** — lihat file [LICENSE](./LICENSE).
+- **Data Bahasa Jepang**: Berlisensi **CC BY-SA 4.0** dari **OpenJLPT**, menggunakan kamus **JMdict/EDRDG** serta contoh kalimat **Tatoeba** (huruf Kana ditulis langsung di dalam kode).
