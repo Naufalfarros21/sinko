@@ -1,0 +1,217 @@
+/* Kana Page — Gojuon Table & Practice Modes (Warm Washi & Crimson Accents) */
+
+.kana-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.kana-study-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.15rem;
+  align-items: start;
+}
+
+@media (min-width: 860px) {
+  .kana-study-layout {
+    grid-template-columns: 1fr 286px;
+  }
+}
+
+.gojuon-sheet {
+  background-color: var(--sheet-white);
+  border: 1.5px solid var(--keisen-rule);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  overflow-x: auto;
+}
+
+.gojuon-col-headers {
+  display: grid;
+  grid-template-columns: 74px repeat(5, minmax(48px, 1fr));
+  gap: 0.45rem;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--shu-vermilion);
+}
+
+.gojuon-row {
+  display: grid;
+  grid-template-columns: 74px repeat(5, minmax(48px, 1fr));
+  gap: 0.45rem;
+  margin-bottom: 0.45rem;
+  align-items: stretch;
+}
+
+.gojuon-row-label {
+  display: flex;
+  align-items: center;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--shu-vermilion);
+  padding-right: 0.25rem;
+}
+
+.kana-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.55rem 0.25rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--keisen-strong);
+  background-color: var(--sheet-white);
+  min-height: 66px;
+  position: relative;
+  transition: border-color 0.12s ease, background-color 0.12s ease;
+}
+
+.kana-cell:hover {
+  border-color: var(--shu-vermilion);
+  background-color: var(--shu-vermilion-soft);
+}
+
+.kana-cell.is-selected {
+  border: 2px solid var(--shu-vermilion);
+  background-color: var(--shu-vermilion-soft);
+}
+
+.kana-cell.is-mastered::after {
+  content: '';
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--shu-vermilion);
+}
+
+.kana-cell-empty {
+  border-radius: var(--radius-sm);
+  border: 1px dashed var(--keisen-rule);
+  background-color: var(--washi-inset);
+  min-height: 66px;
+}
+
+.kana-cell-char {
+  font-family: var(--font-jp);
+  font-size: 1.48rem;
+  font-weight: 700;
+  color: var(--ai-indigo);
+  line-height: 1.2;
+}
+
+.kana-cell-romaji {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--shu-vermilion);
+  margin-top: 0.15rem;
+}
+
+.kana-cell-pair {
+  font-family: var(--font-jp);
+  font-size: 0.73rem;
+  color: var(--sumi-slate);
+  margin-top: 0.08rem;
+}
+
+/* Specimen Inspector Card */
+.kana-inspector {
+  background-color: var(--sheet-white);
+  border: 1.5px solid var(--keisen-rule);
+  border-top: 3.5px solid var(--shu-vermilion);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+  position: sticky;
+  top: 96px;
+}
+
+.kana-inspector-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 122px;
+  background-color: var(--washi-inset);
+  border: 1.5px solid var(--shu-vermilion-border);
+  border-radius: var(--radius-sm);
+  margin: 0.85rem 0;
+  position: relative;
+  background-image:
+    linear-gradient(to right, transparent 49.5%, var(--shu-vermilion-tint) 49.5%, var(--shu-vermilion-tint) 50.5%, transparent 50.5%),
+    linear-gradient(to bottom, transparent 49.5%, var(--shu-vermilion-tint) 49.5%, var(--shu-vermilion-tint) 50.5%, transparent 50.5%);
+}
+
+.kana-inspector-char {
+  font-family: var(--font-jp);
+  font-size: 3.75rem;
+  font-weight: 700;
+  color: var(--ai-indigo);
+  line-height: 1;
+  padding: 0 0.25rem;
+}
+
+.kana-inspector-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--keisen-rule);
+  font-size: 0.88rem;
+}
+
+.kana-inspector-label {
+  color: var(--sumi-slate);
+}
+
+/* Practice Mode Picker Cards */
+.mode-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+}
+
+@media (min-width: 720px) {
+  .mode-cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.mode-card {
+  background-color: var(--sheet-white);
+  border: 1.5px solid var(--keisen-rule);
+  border-top: 3px solid var(--shu-vermilion);
+  border-radius: var(--radius-md);
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.mode-card-title {
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--ai-indigo);
+  margin-top: 0.5rem;
+}
+
+.mode-card-desc {
+  font-size: 0.88rem;
+  color: var(--sumi-slate);
+  margin-top: 0.3rem;
+}
+
+.mode-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--keisen-rule);
+}

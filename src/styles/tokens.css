@@ -1,0 +1,39 @@
+:root,
+[data-theme='light'] {
+  /* Core 6-Color Japanese Washi, Beni-Shu Crimson & Kachi-iro Indigo Palette */
+  --washi-canvas: #FAF6F0;      /* Putih kertas washi yang sedikit hangat (Kinari) */
+  --sheet-white: #FFFFFF;       /* Putih lembar kartu & header */
+  --shu-vermilion: #C81E2B;     /* Merah Jepang utama (Beni-Shu) */
+  --ai-indigo: #122342;         /* Biru gelap (Kachi-iro) untuk tombol utama & teks penting */
+  --sumi-slate: #3B4559;        /* Tinta arang gelap (tajam, bukan abu-abu pucat) */
+  --keisen-rule: #E4DCD0;       /* Garis batas serat kertas hangat */
+
+  /* Permukaan turunan hangat — bebas dominasi abu-abu muda */
+  --washi-inset: #FFFDF9;       /* Latar dalam kartu contoh kalimat (putih gading bersih) */
+  --washi-track: #F1E9DC;       /* Rel progress bar hangat */
+  --keisen-strong: #D3C7B6;     /* Garis tepi kartu yang tegas */
+
+  --ai-indigo-hover: #1B335F;
+  --ai-indigo-soft: #F3F5F9;
+  --ai-indigo-border: #BCC8DC;
+
+  --shu-vermilion-hover: #A91823;
+  --shu-vermilion-soft: #FDF1F2;
+  --shu-vermilion-tint: #FCE6E8;
+  --shu-vermilion-border: #EEB4B8;
+
+  /* Semantic Quiz Feedback */
+  --take-green: #18794E;
+  --take-green-soft: #ECFDF3;
+  --take-green-border: #A6E3C5;
+
+  /* Typography */
+  --font-ui: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-jp: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', sans-serif;
+
+  /* Structural Geometry */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --container-max: 1080px;
+}

@@ -1,0 +1,769 @@
+@import './tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  background-color: var(--washi-canvas);
+  color: var(--ai-indigo);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-ui);
+  background-color: var(--washi-canvas);
+  color: var(--ai-indigo);
+  line-height: 1.55;
+  font-feature-settings: 'cv02', 'cv03', 'cv04';
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Japanese script rendering */
+.jp,
+:lang(ja) {
+  font-family: var(--font-jp);
+  font-synthesis: weight;
+}
+
+ruby {
+  ruby-align: center;
+}
+
+ruby rt {
+  font-size: 0.62em;
+  color: var(--shu-vermilion);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  user-select: none;
+}
+
+.jp-sentence {
+  font-family: var(--font-jp);
+  line-height: 2.05;
+  font-size: 1.05rem;
+  color: var(--ai-indigo);
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Red signature icons across SinKo */
+.sinko-icon {
+  color: var(--shu-vermilion);
+  flex-shrink: 0;
+  vertical-align: -0.18em;
+}
+
+/* Accessible focus */
+:focus-visible {
+  outline: 2px solid var(--shu-vermilion);
+  outline-offset: 2px;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+/* App Shell */
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--washi-canvas);
+}
+
+.main-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0.9rem 1rem 3rem;
+  flex: 1;
+}
+
+@media (min-width: 768px) {
+  .main-container {
+    padding: 1.35rem 1.5rem 3.5rem;
+  }
+}
+
+/* Floating Pill Navigation Bar — Warm Translucent Washi Glass & Crimson Active Pill */
+.site-header-float-anchor {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  padding: 0.65rem 0.65rem 0.2rem;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.site-header-pill {
+  pointer-events: auto;
+  width: 100%;
+  max-width: 620px;
+  background-color: rgba(255, 252, 247, 0.86);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  border: 1.5px solid rgba(215, 202, 184, 0.92);
+  border-radius: 9999px;
+  box-shadow:
+    0 10px 28px -8px rgba(18, 35, 66, 0.13),
+    0 2px 8px -2px rgba(18, 35, 66, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.92);
+  padding: 0.5rem 1.2rem 0.36rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.3rem 0.55rem;
+}
+
+.brand-link {
+  order: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-shrink: 0;
+}
+
+.brand-hanko-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  border: 2px solid var(--shu-vermilion);
+  border-radius: 6px;
+  color: var(--shu-vermilion);
+  background-color: var(--shu-vermilion-soft);
+  font-family: var(--font-jp);
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.brand-wordmark {
+  font-size: 1.22rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--ai-indigo);
+  display: inline-flex;
+  align-items: center;
+}
+
+.brand-seal-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background-color: var(--shu-vermilion);
+  border-radius: 50%;
+  margin-left: 3px;
+  transform: translateY(-1px);
+}
+
+.brand-tagline {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--shu-vermilion);
+  border-left: 1.5px solid var(--keisen-strong);
+  padding-left: 0.48rem;
+  white-space: nowrap;
+}
+
+.header-streak-pill {
+  order: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.79rem;
+  font-weight: 600;
+  color: var(--ai-indigo);
+  background-color: rgba(253, 241, 242, 0.92);
+  border: 1px solid var(--shu-vermilion-border);
+  border-radius: 9999px;
+  padding: 0.24rem 0.68rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.header-streak-num {
+  color: var(--shu-vermilion);
+  font-weight: 800;
+  font-size: 0.88rem;
+}
+
+.top-nav {
+  order: 3;
+  flex: 0 0 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.22rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  border-top: 1px solid rgba(215, 202, 184, 0.55);
+  padding: 0.36rem 0.25rem 0.24rem;
+  -webkit-overflow-scrolling: touch;
+}
+
+.top-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.nav-item {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.32rem;
+  padding: 0.34rem 0.76rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ai-indigo);
+  white-space: nowrap;
+  border-radius: 9999px;
+  transition: color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.nav-item:hover {
+  color: var(--shu-vermilion);
+  background-color: rgba(200, 30, 43, 0.08);
+}
+
+.nav-item.is-active {
+  color: var(--sheet-white);
+  font-weight: 700;
+  background-color: var(--shu-vermilion);
+  box-shadow: 0 2px 8px rgba(200, 30, 43, 0.25);
+}
+
+.nav-srs-badge {
+  font-size: 0.71rem;
+  font-weight: 700;
+  padding: 0.05rem 0.38rem;
+  border-radius: 999px;
+  background-color: var(--shu-vermilion);
+  color: var(--sheet-white);
+  line-height: 1.25;
+}
+
+.nav-item.is-active .nav-srs-badge {
+  background-color: var(--sheet-white);
+  color: var(--shu-vermilion);
+}
+
+@media (max-width: 374px) {
+  .site-header-pill {
+    padding: 0.45rem 0.95rem 0.32rem;
+    gap: 0.25rem 0.35rem;
+  }
+
+  .brand-wordmark {
+    font-size: 1.1rem;
+  }
+
+  .brand-tagline {
+    font-size: 0.69rem;
+    padding-left: 0.36rem;
+  }
+
+  .header-streak-pill {
+    padding: 0.2rem 0.52rem;
+    font-size: 0.74rem;
+  }
+}
+
+@media (min-width: 560px) and (max-width: 939px) {
+  .top-nav {
+    justify-content: center;
+  }
+}
+
+@media (min-width: 940px) {
+  .site-header-float-anchor {
+    padding: 0.95rem 1.5rem 0.25rem;
+  }
+
+  .site-header-pill {
+    width: fit-content;
+    max-width: calc(100vw - 2.5rem);
+    flex-wrap: nowrap;
+    padding: 0.42rem 0.55rem 0.42rem 0.95rem;
+    gap: 0.65rem;
+  }
+
+  .brand-wordmark {
+    font-size: 1.28rem;
+  }
+
+  .brand-tagline {
+    font-size: 0.79rem;
+  }
+
+  .top-nav {
+    order: 2;
+    flex: 0 1 auto;
+    width: auto;
+    overflow: visible;
+    border-top: none;
+    border-left: 1px solid rgba(211, 199, 182, 0.75);
+    border-right: 1px solid rgba(211, 199, 182, 0.75);
+    padding: 0 0.45rem;
+    gap: 0.22rem;
+  }
+
+  .header-streak-pill {
+    order: 3;
+    padding: 0.32rem 0.78rem;
+    font-size: 0.81rem;
+  }
+
+  .nav-item {
+    padding: 0.42rem 0.85rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* Footer */
+.site-footer {
+  background-color: var(--sheet-white);
+  border-top: 2px solid var(--keisen-rule);
+  padding: 1.25rem 1rem;
+  font-size: 0.83rem;
+  color: var(--sumi-slate);
+}
+
+.footer-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+@media (min-width: 768px) {
+  .footer-inner {
+    padding: 0 0.5rem;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+/* Signature Japanese Top Motif: One Solid Red Circle (Hinomaru) + Bold Japanese Characters */
+.jp-motif-lockup {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 118px;
+  height: 74px;
+  pointer-events: none;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.jp-hinomaru-circle {
+  position: absolute;
+  left: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background-color: var(--shu-vermilion);
+}
+
+.jp-big-kanji {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-jp);
+  font-weight: 700;
+  font-size: 2.75rem;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  color: var(--ai-indigo);
+  paint-order: stroke fill;
+  -webkit-text-stroke: 4px var(--sheet-white);
+  padding-left: 1.35rem;
+}
+
+.jp-motif-lockup--hero {
+  min-width: 146px;
+  height: 88px;
+}
+
+.jp-motif-lockup--hero .jp-hinomaru-circle {
+  width: 72px;
+  height: 72px;
+  left: 4px;
+}
+
+.jp-motif-lockup--hero .jp-big-kanji {
+  font-size: 3.35rem;
+  -webkit-text-stroke: 5px var(--sheet-white);
+  padding-left: 1.55rem;
+}
+
+@media (max-width: 639px) {
+  .jp-motif-lockup,
+  .jp-motif-lockup--hero {
+    min-width: 92px;
+    height: 54px;
+  }
+
+  .jp-hinomaru-circle,
+  .jp-motif-lockup--hero .jp-hinomaru-circle {
+    width: 42px;
+    height: 42px;
+    left: 2px;
+  }
+
+  .jp-big-kanji,
+  .jp-motif-lockup--hero .jp-big-kanji {
+    font-size: 2.05rem;
+    -webkit-text-stroke: 3.5px var(--sheet-white);
+    padding-left: 1rem;
+  }
+}
+
+/* Tango-cho Sheet & Ring Hole (Red Rim Accent) */
+.tango-sheet {
+  background-color: var(--sheet-white);
+  border: 1px solid var(--keisen-rule);
+  border-radius: var(--radius-md);
+  position: relative;
+}
+
+.tango-card {
+  background-color: var(--sheet-white);
+  border: 1.5px solid var(--keisen-rule);
+  border-radius: var(--radius-md);
+  position: relative;
+  padding: 1.15rem 1.15rem 1.15rem 1.25rem;
+}
+
+.tango-card--specimen {
+  border-left: 4px solid var(--shu-vermilion);
+}
+
+.tango-punch {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background-color: var(--shu-vermilion-soft);
+  border: 2px solid var(--shu-vermilion);
+  flex-shrink: 0;
+}
+
+/* Hanko Mastery / New Record Seal */
+.hanko-seal {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 2.5px solid var(--shu-vermilion);
+  color: var(--shu-vermilion);
+  background-color: var(--sheet-white);
+  padding: 0.32rem 0.58rem;
+  border-radius: 4px;
+  transform: rotate(-4deg);
+  box-shadow: inset 0 0 0 1px var(--shu-vermilion-border);
+  line-height: 1.1;
+  user-select: none;
+  animation: hankoStamp 0.26s cubic-bezier(0.2, 0.9, 0.3, 1.1);
+}
+
+.hanko-seal__kanji {
+  font-family: var(--font-jp);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+}
+
+.hanko-seal__label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.hanko-mini {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  border: 1.5px solid var(--shu-vermilion);
+  color: var(--shu-vermilion);
+  background-color: var(--shu-vermilion-soft);
+  border-radius: 4px;
+  padding: 0.12rem 0.44rem;
+  font-size: 0.73rem;
+  font-weight: 700;
+}
+
+@keyframes hankoStamp {
+  0% {
+    opacity: 0;
+    transform: scale(1.35) rotate(-10deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(-4deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hanko-seal {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Common Buttons — Deep Indigo Primary CTA Preserved */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.62rem 1.08rem;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  font-size: 0.92rem;
+  border: 1.5px solid transparent;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  line-height: 1.25;
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background-color: var(--ai-indigo);
+  color: var(--sheet-white);
+  border-color: var(--ai-indigo);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--ai-indigo-hover);
+}
+
+.btn-vermilion {
+  background-color: var(--shu-vermilion);
+  color: var(--sheet-white);
+  border-color: var(--shu-vermilion);
+}
+
+.btn-vermilion:hover:not(:disabled) {
+  background-color: var(--shu-vermilion-hover);
+}
+
+.btn-secondary {
+  background-color: var(--sheet-white);
+  color: var(--ai-indigo);
+  border-color: var(--keisen-strong);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: var(--shu-vermilion-soft);
+  border-color: var(--shu-vermilion);
+  color: var(--shu-vermilion);
+}
+
+.btn-sm {
+  padding: 0.38rem 0.74rem;
+  font-size: 0.82rem;
+}
+
+/* Page Header Banner (Equipped with Dedicated Top Row for Hinomaru + Big Kanji) */
+.page-header {
+  background-color: var(--sheet-white);
+  border: 1.5px solid var(--keisen-rule);
+  border-left: 4px solid var(--shu-vermilion);
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.2rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin-bottom: 1.35rem;
+}
+
+.page-header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.page-header-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+@media (min-width: 780px) {
+  .page-header {
+    padding: 1.35rem 1.55rem;
+  }
+}
+
+.page-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ai-indigo);
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+
+.page-title-jp {
+  font-family: var(--font-jp);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--shu-vermilion);
+}
+
+.page-subtitle {
+  font-size: 0.93rem;
+  color: var(--sumi-slate);
+  max-width: 56ch;
+  margin-top: 0.28rem;
+}
+
+/* Segmented Controls — Active Mode / Active Tab in Crimson Red */
+.segmented-bar {
+  display: inline-flex;
+  background-color: var(--sheet-white);
+  border: 1.5px solid var(--keisen-strong);
+  border-radius: var(--radius-sm);
+  padding: 0.2rem;
+  gap: 0.2rem;
+  flex-wrap: wrap;
+}
+
+.seg-btn {
+  padding: 0.42rem 0.85rem;
+  border-radius: 4px;
+  border: none;
+  background: transparent;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--ai-indigo);
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.seg-btn:hover {
+  color: var(--shu-vermilion);
+}
+
+.seg-btn.is-active {
+  background-color: var(--shu-vermilion);
+  color: var(--sheet-white);
+}
+
+/* Level & Category Tags — Crimson Ink instead of Light Grey */
+.level-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.14rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: 4px;
+  background-color: var(--shu-vermilion-soft);
+  color: var(--shu-vermilion);
+  border: 1px solid var(--shu-vermilion-border);
+  font-variant-numeric: tabular-nums;
+}
+
+.level-tag--indigo {
+  background-color: var(--ai-indigo);
+  color: var(--sheet-white);
+  border-color: var(--ai-indigo);
+}
+
+.level-tag--vermilion {
+  background-color: var(--shu-vermilion);
+  color: var(--sheet-white);
+  border-color: var(--shu-vermilion);
+}
+
+/* Inputs */
+.text-input {
+  width: 100%;
+  padding: 0.62rem 0.85rem;
+  background-color: var(--sheet-white);
+  border: 1.5px solid var(--keisen-strong);
+  border-radius: var(--radius-sm);
+  color: var(--ai-indigo);
+  transition: border-color 0.15s ease;
+}
+
+.text-input:focus {
+  outline: none;
+  border-color: var(--shu-vermilion);
+}
+
+/* Progress Track & Fill — Signature Crimson Red */
+.progress-track {
+  width: 100%;
+  height: 9px;
+  background-color: var(--washi-track);
+  border: 1px solid var(--keisen-rule);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: var(--shu-vermilion);
+  border-radius: 999px;
+  transition: width 0.25s ease;
+}
+
+.progress-fill--vermilion {
+  background-color: var(--shu-vermilion);
+}
+
+.progress-fill--green {
+  background-color: var(--take-green);
+}

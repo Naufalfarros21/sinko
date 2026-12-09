@@ -1,0 +1,157 @@
+/* Kanji Page — Genko Yoshi Character Cards & Quiz Modes (Crimson & Warm Washi) */
+
+.kanji-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+}
+
+@media (min-width: 780px) {
+  .kanji-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.kanji-card {
+  background-color: var(--sheet-white);
+  border: 1.5px solid var(--keisen-rule);
+  border-top: 3px solid var(--shu-vermilion);
+  border-radius: var(--radius-md);
+  padding: 1.05rem 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.kanji-card.is-mastered {
+  border-left: 3.5px solid var(--take-green);
+}
+
+.kanji-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.kanji-card-body {
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  gap: 0.95rem;
+  align-items: start;
+}
+
+/* Ruled Genko-yoshi square ready for future stroke canvas overlay */
+.kanji-specimen-square {
+  width: 88px;
+  height: 88px;
+  border: 1.5px solid var(--shu-vermilion);
+  border-radius: var(--radius-sm);
+  background-color: var(--washi-inset);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-image:
+    linear-gradient(to right, transparent 49.4%, var(--shu-vermilion-tint) 49.4%, var(--shu-vermilion-tint) 50.6%, transparent 50.6%),
+    linear-gradient(to bottom, transparent 49.4%, var(--shu-vermilion-tint) 49.4%, var(--shu-vermilion-tint) 50.6%, transparent 50.6%);
+}
+
+.kanji-specimen-char {
+  font-family: var(--font-jp);
+  font-size: 2.75rem;
+  font-weight: 700;
+  color: var(--ai-indigo);
+  line-height: 1;
+}
+
+.kanji-meta-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.35rem;
+  justify-content: center;
+}
+
+.kanji-stroke-tag {
+  font-size: 0.73rem;
+  font-weight: 700;
+  color: var(--shu-vermilion);
+  font-variant-numeric: tabular-nums;
+}
+
+.kanji-meanings {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--ai-indigo);
+  margin-bottom: 0.45rem;
+}
+
+.kanji-reading-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  font-size: 0.85rem;
+  margin-bottom: 0.3rem;
+}
+
+.kanji-reading-tag {
+  display: inline-block;
+  min-width: 60px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--shu-vermilion);
+  background-color: var(--shu-vermilion-soft);
+  border: 1px solid var(--shu-vermilion-border);
+  border-radius: 4px;
+  padding: 0.08rem 0.38rem;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.kanji-reading-val {
+  font-family: var(--font-jp);
+  font-weight: 600;
+  color: var(--ai-indigo);
+  word-break: break-word;
+}
+
+.kanji-words-section {
+  border-top: 1px dashed var(--keisen-rule);
+  padding-top: 0.6rem;
+}
+
+.kanji-words-label {
+  font-size: 0.79rem;
+  font-weight: 700;
+  color: var(--shu-vermilion);
+  margin-bottom: 0.42rem;
+}
+
+.kanji-words-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.kanji-word-pill {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.32rem;
+  background-color: var(--washi-inset);
+  border: 1px solid var(--keisen-strong);
+  border-radius: 4px;
+  padding: 0.22rem 0.52rem;
+  font-size: 0.81rem;
+}
+
+.kanji-word-surface {
+  font-family: var(--font-jp);
+  font-weight: 700;
+  color: var(--ai-indigo);
+}
+
+.kanji-word-gloss {
+  color: var(--sumi-slate);
+  font-size: 0.77rem;
+}

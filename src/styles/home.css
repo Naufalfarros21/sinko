@@ -1,0 +1,497 @@
+/* Home (Dashboard) — Bold Japanese Crimson Accents, Warm Washi & Deep Indigo CTAs */
+
+.home-desk-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+@media (min-width: 820px) {
+  .home-desk-grid {
+    grid-template-columns: 1.38fr 1fr;
+    gap: 1.15rem;
+  }
+}
+
+.desk-resume-card {
+  background-color: var(--sheet-white);
+  border: 1.5px solid var(--keisen-rule);
+  border-left: 4px solid var(--shu-vermilion);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.15rem;
+}
+
+@media (min-width: 640px) {
+  .desk-resume-card {
+    padding: 1.45rem 1.6rem;
+  }
+}
+
+.desk-hero-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.9rem;
+}
+
+.desk-ticket-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--shu-vermilion);
+}
+
+.desk-headline {
+  font-size: 1.42rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ai-indigo);
+  margin-top: 0.5rem;
+  line-height: 1.3;
+}
+
+.desk-description {
+  font-size: 0.92rem;
+  color: var(--sumi-slate);
+  margin-top: 0.38rem;
+  max-width: 52ch;
+}
+
+.desk-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+/* Streak & Daily Target Card */
+.desk-target-card {
+  background-color: var(--sheet-white);
+  border: 1.5px solid var(--keisen-rule);
+  border-top: 3.5px solid var(--shu-vermilion);
+  border-radius: var(--radius-md);
+  padding: 1.25rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.streak-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--keisen-rule);
+}
+
+.streak-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--shu-vermilion);
+  margin-bottom: 0.3rem;
+}
+
+.streak-count-wrap {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+}
+
+.streak-number {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--shu-vermilion);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.streak-unit {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--ai-indigo);
+}
+
+.streak-longest {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ai-indigo);
+  background-color: var(--shu-vermilion-soft);
+  border: 1px solid var(--shu-vermilion-border);
+  padding: 0.16rem 0.48rem;
+  border-radius: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+.daily-goal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.48rem;
+  font-size: 0.88rem;
+}
+
+.daily-goal-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  font-weight: 700;
+  color: var(--shu-vermilion);
+}
+
+.daily-goal-numbers {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--ai-indigo);
+}
+
+.daily-goal-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 0.65rem;
+  font-size: 0.81rem;
+  color: var(--sumi-slate);
+}
+
+.goal-preset-group {
+  display: inline-flex;
+  gap: 0.25rem;
+}
+
+.goal-chip {
+  padding: 0.18rem 0.48rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  border-radius: 4px;
+  border: 1px solid var(--keisen-strong);
+  background-color: var(--sheet-white);
+  color: var(--ai-indigo);
+  font-variant-numeric: tabular-nums;
+}
+
+.goal-chip:hover {
+  border-color: var(--shu-vermilion);
+  color: var(--shu-vermilion);
+}
+
+.goal-chip.is-active {
+  background-color: var(--shu-vermilion);
+  border-color: var(--shu-vermilion);
+  color: var(--sheet-white);
+}
+
+/* Middle Section: Mastery per Level + Weekly Score Graph */
+.home-analytics-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+@media (min-width: 800px) {
+  .home-analytics-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.15rem;
+  }
+}
+
+.section-sheet {
+  background-color: var(--sheet-white);
+  border: 1.5px solid var(--keisen-rule);
+  border-radius: var(--radius-md);
+  padding: 1.25rem;
+}
+
+.section-sheet-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--keisen-rule);
+}
+
+/* Red Section Title with Hanko Bar + Red Icon */
+.section-heading {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--shu-vermilion);
+  padding-left: 0.55rem;
+  border-left: 3.5px solid var(--shu-vermilion);
+  line-height: 1.25;
+}
+
+.section-caption {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ai-indigo);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Level Mastery Rows */
+.level-mastery-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.level-mastery-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.38rem;
+}
+
+.level-mastery-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 0.88rem;
+}
+
+.level-mastery-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  color: var(--ai-indigo);
+}
+
+.level-mastery-title:hover {
+  color: var(--shu-vermilion);
+}
+
+.level-mastery-count {
+  font-variant-numeric: tabular-nums;
+  color: var(--sumi-slate);
+  font-size: 0.84rem;
+}
+
+.level-mastery-count strong {
+  color: var(--shu-vermilion);
+}
+
+/* Weekly Score Bar Chart — Crimson Bars on Warm Washi Rulings */
+.weekly-chart-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.weekly-bars {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.45rem;
+  align-items: end;
+  height: 148px;
+  padding: 0.75rem 0.35rem 0.25rem;
+  border-bottom: 1.5px solid var(--keisen-strong);
+  background-image: linear-gradient(
+    to bottom,
+    var(--keisen-rule) 1px,
+    transparent 1px
+  );
+  background-size: 100% 35px;
+}
+
+.weekly-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  gap: 0.3rem;
+}
+
+.weekly-pct {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ai-indigo);
+  font-variant-numeric: tabular-nums;
+}
+
+.weekly-bar-track {
+  width: 100%;
+  max-width: 28px;
+  height: 104px;
+  background-color: var(--washi-inset);
+  border: 1px solid var(--keisen-strong);
+  border-radius: 4px 4px 2px 2px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.weekly-bar-fill {
+  width: 100%;
+  background-color: var(--shu-vermilion);
+  opacity: 0.78;
+  transition: height 0.25s ease;
+}
+
+.weekly-bar-fill.is-today {
+  background-color: var(--shu-vermilion);
+  opacity: 1;
+}
+
+.weekly-days-row {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.45rem;
+  text-align: center;
+}
+
+.weekly-day-label {
+  font-size: 0.76rem;
+  color: var(--ai-indigo);
+  font-weight: 600;
+}
+
+.weekly-day-label.is-today {
+  color: var(--shu-vermilion);
+  font-weight: 800;
+}
+
+.weekly-day-sub {
+  display: block;
+  font-size: 0.69rem;
+  color: var(--sumi-slate);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Frequent Mistakes List — Clean White + Crimson Spine */
+.mistakes-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.65rem;
+}
+
+@media (min-width: 720px) {
+  .mistakes-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.mistake-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.78rem 0.92rem;
+  border: 1px solid var(--keisen-strong);
+  border-left: 3.5px solid var(--shu-vermilion);
+  border-radius: var(--radius-sm);
+  background-color: var(--washi-inset);
+}
+
+.mistake-word {
+  font-family: var(--font-jp);
+  font-size: 1.14rem;
+  font-weight: 700;
+  color: var(--ai-indigo);
+}
+
+.mistake-reading {
+  font-size: 0.82rem;
+  color: var(--sumi-slate);
+  margin-left: 0.4rem;
+}
+
+.mistake-meaning {
+  font-size: 0.86rem;
+  color: var(--ai-indigo);
+  margin-top: 0.18rem;
+}
+
+.mistake-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.3rem;
+  flex-shrink: 0;
+}
+
+.mistake-wrong-badge {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--shu-vermilion);
+  background-color: var(--shu-vermilion-soft);
+  border: 1px solid var(--shu-vermilion-border);
+  padding: 0.1rem 0.44rem;
+  border-radius: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Quick Menu Directory Strip */
+.quick-modules-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.7rem;
+  margin-top: 1.25rem;
+}
+
+@media (min-width: 720px) {
+  .quick-modules-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.quick-module-link {
+  background-color: var(--sheet-white);
+  border: 1.5px solid var(--keisen-rule);
+  border-top: 3px solid var(--shu-vermilion);
+  border-radius: var(--radius-md);
+  padding: 0.92rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.quick-module-link:hover {
+  border-color: var(--shu-vermilion);
+  background-color: var(--shu-vermilion-soft);
+}
+
+.quick-module-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+
+.quick-module-name {
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: var(--ai-indigo);
+}
+
+.quick-module-jp {
+  font-family: var(--font-jp);
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--shu-vermilion);
+}
+
+.quick-module-desc {
+  font-size: 0.8rem;
+  color: var(--sumi-slate);
+}

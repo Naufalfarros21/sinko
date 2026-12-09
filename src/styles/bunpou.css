@@ -1,0 +1,177 @@
+/* Bunpou Page — Grammar Reference Cards, Fill-in-the-Blank & Sentence Ordering */
+
+.bunpou-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.bunpou-card {
+  background-color: var(--sheet-white);
+  border: 1.5px solid var(--keisen-rule);
+  border-left: 4px solid var(--shu-vermilion);
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.bunpou-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.bunpou-pattern {
+  font-family: var(--font-jp);
+  font-size: 1.42rem;
+  font-weight: 700;
+  color: var(--ai-indigo);
+  line-height: 1.3;
+}
+
+.bunpou-romaji {
+  font-size: 0.85rem;
+  color: var(--shu-vermilion);
+  margin-left: 0.5rem;
+  font-weight: 700;
+}
+
+.bunpou-meaning {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--ai-indigo);
+}
+
+.bunpou-formation-box {
+  background-color: var(--shu-vermilion-soft);
+  border: 1px solid var(--shu-vermilion-border);
+  border-radius: var(--radius-sm);
+  padding: 0.62rem 0.85rem;
+  font-size: 0.89rem;
+}
+
+.bunpou-formation-label {
+  font-weight: 700;
+  color: var(--shu-vermilion);
+  margin-right: 0.45rem;
+}
+
+.bunpou-notes {
+  font-size: 0.89rem;
+  color: var(--sumi-slate);
+  line-height: 1.6;
+}
+
+.bunpou-examples-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+  padding-top: 0.55rem;
+  border-top: 1px dashed var(--keisen-rule);
+}
+
+@media (min-width: 780px) {
+  .bunpou-examples-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Fill-in-the-blank highlight */
+.blank-slot {
+  display: inline-block;
+  min-width: 76px;
+  padding: 0.05rem 0.5rem;
+  margin: 0 0.2rem;
+  border-bottom: 2.5px solid var(--shu-vermilion);
+  background-color: var(--shu-vermilion-soft);
+  color: var(--shu-vermilion);
+  font-weight: 700;
+  border-radius: 4px 4px 0 0;
+  text-align: center;
+}
+
+.blank-slot.is-filled-ok {
+  border-bottom-color: var(--take-green);
+  background-color: var(--take-green-soft);
+  color: var(--take-green);
+}
+
+/* Sentence Ordering (Susun Kalimat) */
+.scramble-answer-tray {
+  min-height: 64px;
+  padding: 0.75rem;
+  background-color: var(--washi-inset);
+  border: 1.5px dashed var(--shu-vermilion-border);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.9rem;
+}
+
+.scramble-placeholder {
+  font-size: 0.86rem;
+  color: var(--sumi-slate);
+}
+
+.scramble-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.word-tile {
+  font-family: var(--font-jp);
+  font-size: 1.05rem;
+  font-weight: 600;
+  padding: 0.48rem 0.8rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--keisen-strong);
+  background-color: var(--sheet-white);
+  color: var(--ai-indigo);
+  transition: border-color 0.12s ease, background-color 0.12s ease;
+}
+
+.word-tile:hover:not(:disabled) {
+  border-color: var(--shu-vermilion);
+  background-color: var(--shu-vermilion-soft);
+}
+
+.word-tile--placed {
+  background-color: var(--ai-indigo);
+  border-color: var(--ai-indigo);
+  color: var(--sheet-white);
+}
+
+.word-tile--placed:hover:not(:disabled) {
+  background-color: var(--ai-indigo-hover);
+  color: var(--sheet-white);
+}
+
+.word-tile--used {
+  opacity: 0.35;
+  background-color: var(--washi-inset);
+  cursor: default;
+}
+
+.scramble-end-punct {
+  font-family: var(--font-jp);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--shu-vermilion);
+  margin-left: 0.1rem;
+}
+
+.scramble-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}

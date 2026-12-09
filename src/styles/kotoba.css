@@ -1,0 +1,301 @@
+/* Kotoba Page — Warm Washi Cards, Crimson Accents & Clean Search */
+
+.kotoba-controls-panel {
+  background-color: var(--sheet-white);
+  border: 1.5px solid var(--keisen-rule);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.1rem;
+  margin-bottom: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.kotoba-controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.kotoba-search-wrap {
+  position: relative;
+  flex: 1;
+  min-width: 230px;
+}
+
+.kotoba-search-icon {
+  position: absolute;
+  left: 0.78rem;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  display: inline-flex;
+  color: var(--shu-vermilion);
+}
+
+.kotoba-search-input {
+  padding-left: 2.3rem;
+}
+
+.kotoba-search-clear {
+  position: absolute;
+  right: 0.55rem;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 1px solid var(--shu-vermilion-border);
+  background: var(--shu-vermilion-soft);
+  color: var(--shu-vermilion);
+  border-radius: 4px;
+  padding: 0.18rem 0.48rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.filter-chips-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.filter-chip {
+  padding: 0.34rem 0.72rem;
+  font-size: 0.81rem;
+  font-weight: 700;
+  border-radius: 4px;
+  border: 1px solid var(--keisen-strong);
+  background-color: var(--sheet-white);
+  color: var(--ai-indigo);
+}
+
+.filter-chip:hover {
+  color: var(--shu-vermilion);
+  border-color: var(--shu-vermilion);
+  background-color: var(--shu-vermilion-soft);
+}
+
+.filter-chip.is-active {
+  background-color: var(--shu-vermilion);
+  border-color: var(--shu-vermilion);
+  color: var(--sheet-white);
+}
+
+.kotoba-results-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--sumi-slate);
+  margin-bottom: 0.8rem;
+}
+
+.kotoba-results-meta strong {
+  color: var(--shu-vermilion);
+}
+
+/* Vocabulary Cards List */
+.vocab-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.85rem;
+}
+
+@media (min-width: 820px) {
+  .vocab-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.vocab-card {
+  background-color: var(--sheet-white);
+  border: 1.5px solid var(--keisen-rule);
+  border-radius: var(--radius-md);
+  padding: 1.05rem 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.vocab-card.is-mastered {
+  border-left: 3.5px solid var(--take-green);
+}
+
+.vocab-card.needs-review {
+  border-left: 3.5px solid var(--shu-vermilion);
+}
+
+.vocab-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.vocab-card-badges {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.vocab-card-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.icon-chip-btn {
+  padding: 0.22rem 0.54rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  border-radius: 4px;
+  border: 1px solid var(--keisen-strong);
+  background-color: var(--sheet-white);
+  color: var(--ai-indigo);
+}
+
+.icon-chip-btn:hover {
+  border-color: var(--shu-vermilion);
+  color: var(--shu-vermilion);
+}
+
+.icon-chip-btn.is-fav {
+  background-color: var(--shu-vermilion);
+  border-color: var(--shu-vermilion);
+  color: var(--sheet-white);
+}
+
+.icon-chip-btn.is-mastered {
+  background-color: var(--take-green-soft);
+  border-color: var(--take-green-border);
+  color: var(--take-green);
+}
+
+.vocab-headword-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.55rem;
+}
+
+.vocab-word {
+  font-family: var(--font-jp);
+  font-size: 1.52rem;
+  font-weight: 700;
+  color: var(--ai-indigo);
+  line-height: 1.25;
+}
+
+.vocab-reading {
+  font-family: var(--font-jp);
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--sumi-slate);
+}
+
+.vocab-romaji {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--shu-vermilion);
+  background-color: var(--shu-vermilion-soft);
+  padding: 0.1rem 0.45rem;
+  border-radius: 4px;
+  border: 1px solid var(--shu-vermilion-border);
+}
+
+.vocab-meanings {
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--ai-indigo);
+}
+
+.vocab-example-box {
+  margin-top: 0.2rem;
+  padding-top: 0.65rem;
+  border-top: 1px dashed var(--keisen-rule);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.vocab-example-item {
+  background-color: var(--washi-inset);
+  border: 1px solid var(--keisen-rule);
+  border-left: 2.5px solid var(--shu-vermilion);
+  border-radius: var(--radius-sm);
+  padding: 0.55rem 0.75rem;
+}
+
+.vocab-example-en {
+  font-size: 0.83rem;
+  color: var(--sumi-slate);
+  margin-top: 0.15rem;
+}
+
+.vocab-more-btn {
+  align-self: flex-start;
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--shu-vermilion);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Practice 4-Mode Grid */
+.kotoba-modes-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+}
+
+@media (min-width: 680px) {
+  .kotoba-modes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* SRS Banner & Meter */
+.srs-overview-card {
+  background-color: var(--sheet-white);
+  border: 1.5px solid var(--keisen-rule);
+  border-left: 4px solid var(--shu-vermilion);
+  border-radius: var(--radius-md);
+  padding: 1.35rem;
+  margin-bottom: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+@media (min-width: 720px) {
+  .srs-overview-card {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.srs-pips {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.srs-pip {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  border: 1.5px solid var(--shu-vermilion-border);
+  background-color: var(--sheet-white);
+}
+
+.srs-pip.is-filled {
+  background-color: var(--shu-vermilion);
+  border-color: var(--shu-vermilion);
+}
