@@ -760,6 +760,11 @@ p {
   border-color: var(--shu-vermilion);
 }
 
+.text-input.kotoba-search-input {
+  padding-left: 2.5rem;
+  padding-right: 4.2rem;
+}
+
 /* Progress Track & Fill — Signature Crimson Red */
 .progress-track {
   width: 100%;

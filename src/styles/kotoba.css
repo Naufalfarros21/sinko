@@ -65,16 +65,18 @@
 
 .kotoba-search-icon {
   position: absolute;
-  left: 0.78rem;
+  left: 0.85rem;
   top: 50%;
   transform: translateY(-50%);
   pointer-events: none;
   display: inline-flex;
+  align-items: center;
   color: var(--shu-vermilion);
 }
 
-.kotoba-search-input {
-  padding-left: 2.3rem;
+.text-input.kotoba-search-input {
+  padding-left: 2.5rem;
+  padding-right: 4.2rem;
 }
 
 .kotoba-search-clear {

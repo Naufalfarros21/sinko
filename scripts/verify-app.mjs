@@ -16,6 +16,7 @@ import {
   loadProgressState,
 } from '../src/storage/progressStore.js';
 import { PLANNED_FEATURES } from '../src/config/features.js';
+import { selectCommonIndonesianMeanings } from '../src/utils/meaningFilter.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
@@ -176,10 +177,22 @@ for (const k of overlayKeys) {
   assert.ok(n5IdSet.has(k), `Kunci overlay ${k} harus merupakan ID stabil kata N5 OpenJLPT`);
   assert.equal(meaningsIdN5[k].source, 'jidict');
   assert.ok(Array.isArray(meaningsIdN5[k].meanings_id) && meaningsIdN5[k].meanings_id.length > 0);
+  const common = selectCommonIndonesianMeanings(meaningsIdN5[k].meanings_id);
+  assert.ok(common.length >= 1 && common.length <= 3, `Tampilan makna umum ${k} harus 1..3 makna`);
 }
+const auCommon = selectCommonIndonesianMeanings(meaningsIdN5['ada066edfd'].meanings_id).join('; ');
+const aoCommon = selectCommonIndonesianMeanings(meaningsIdN5['ebec658463'].meanings_id).join('; ');
+const akaCommon = selectCommonIndonesianMeanings(meaningsIdN5['2dacb910b2'].meanings_id).join('; ');
+assert.ok(auCommon.includes('bertemu') && !auCommon.includes('kecelakaan'), '会う hanya boleh menampilkan makna umum');
+assert.ok(aoCommon.includes('biru') && !aoCommon.includes('bulu kuda'), '青 tidak boleh menampilkan warna bulu kuda');
+assert.ok(akaCommon.includes('merah') && !akaCommon.toLowerCase().includes('komunis'), '赤 tidak boleh menampilkan komunis');
+
+const distAssetsDir = path.join(rootDir, 'dist', 'assets');
+const builtCssFile = fs.readdirSync(distAssetsDir).find((f) => f.endsWith('.css'));
+const builtCss = fs.readFileSync(path.join(distAssetsDir, builtCssFile), 'utf8');
 assert.ok(
-  meaningsIdN5['ada066edfd']?.meanings_id[0].toLowerCase().includes('bertemu'),
-  'ID stabil ada066edfd (会う) harus memiliki arti Indonesia bertemu'
+  builtCss.includes('.text-input.kotoba-search-input{padding-left:2.5rem'),
+  'CSS terkompilasi harus menerapkan padding-left 2.5rem pada .text-input.kotoba-search-input'
 );
 
 // Pastikan preferensi bahasa default adalah Indonesia ('id'), termasuk untuk data sinko-v3 lama

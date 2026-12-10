@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { DATASET_COUNTS, getVocabList } from '../../data/dataset';
 import {
-  getIndonesianMeaningsList,
+  getSearchableIndonesianMeanings,
   MEANINGS_ID_STATS,
   resolveVocabMeaning,
 } from '../../data/meaningsId';
@@ -52,7 +52,7 @@ export default function KotobaStudyList({ level, onChangeLevel }) {
       if (item.word.toLowerCase().includes(q)) return true;
       if (item.reading && item.reading.toLowerCase().includes(q)) return true;
       if (item.romaji && item.romaji.toLowerCase().includes(q)) return true;
-      if (getIndonesianMeaningsList(item).some((m) => m.toLowerCase().includes(q))) {
+      if (getSearchableIndonesianMeanings(item).some((m) => m.toLowerCase().includes(q))) {
         return true;
       }
       return getMeaningsList(item).some((m) => m.toLowerCase().includes(q));
