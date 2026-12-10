@@ -2,7 +2,8 @@ import React from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useProgress } from '../context/ProgressContext';
 import { DATASET_COUNTS } from '../data/dataset';
-import { JLPT_LEVELS, getPrimaryMeaning } from '../config/features';
+import { formatVocabQuizGloss, resolveVocabMeaning } from '../data/meaningsId';
+import { JLPT_LEVELS } from '../config/features';
 import JapaneseTopMotif from '../components/JapaneseTopMotif';
 import {
   IconBook,
@@ -20,6 +21,7 @@ export default function HomePage() {
   const navigate = useNavigate();
   const {
     progress,
+    meaningLocale,
     masteredByLevel,
     totalMasteredVocab,
     frequentMistakes,
@@ -287,27 +289,40 @@ export default function HomePage() {
 
         {frequentMistakes.length > 0 && (
           <div className="mistakes-list">
-            {frequentMistakes.slice(0, 8).map((item) => (
-              <div key={item.id} className="mistake-item">
-                <div>
+            {frequentMistakes.slice(0, 8).map((item) => {
+              const resolved = resolveVocabMeaning(item, meaningLocale);
+              return (
+                <div key={item.id} className="mistake-item">
                   <div>
-                    <span className="mistake-word" lang="ja">
-                      {item.word}
-                    </span>
-                    <span className="mistake-reading">
-                      {item.reading} ({item.romaji})
+                    <div>
+                      <span className="mistake-word" lang="ja">
+                        {item.word}
+                      </span>
+                      <span className="mistake-reading">
+                        {item.reading} ({item.romaji})
+                      </span>
+                    </div>
+                    <p className="mistake-meaning">
+                      <span>{formatVocabQuizGloss(resolved.meanings)}</span>
+                      {resolved.isFallbackEn && (
+                        <span
+                          className="lang-fallback-badge"
+                          title="Menampilkan arti Bahasa Inggris"
+                        >
+                          EN
+                        </span>
+                      )}
+                    </p>
+                  </div>
+                  <div className="mistake-meta">
+                    <span className="level-tag">{item.level}</span>
+                    <span className="mistake-wrong-badge">
+                      Salah {item.stats.totalWrong}x
                     </span>
                   </div>
-                  <p className="mistake-meaning">{getPrimaryMeaning(item)}</p>
                 </div>
-                <div className="mistake-meta">
-                  <span className="level-tag">{item.level}</span>
-                  <span className="mistake-wrong-badge">
-                    Salah {item.stats.totalWrong}x
-                  </span>
-                </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         )}
       </section>

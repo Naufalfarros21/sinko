@@ -20,7 +20,12 @@ export default function KotobaPage() {
     ['study', 'practice', 'srs'].includes(paramTab) ? paramTab : 'study'
   );
 
-  const { srsQueueCount, setLastStudied } = useProgress();
+  const {
+    srsQueueCount,
+    meaningLocale,
+    setMeaningLocale,
+    setLastStudied,
+  } = useProgress();
 
   useEffect(() => {
     const nextLvl = searchParams.get('level');
@@ -58,14 +63,14 @@ export default function KotobaPage() {
               Kotoba <span className="page-title-jp" lang="ja">言葉</span>
             </h1>
             <p className="page-subtitle">
-              Pelajari 2.963 kosakata JLPT N5 hingga N3 lengkap dengan bacaan, romaji, arti bahasa
-              Inggris, dan contoh kalimat, lalu uji penguasaanmu.
+              Pelajari 2.963 kosakata JLPT N5 hingga N3 lengkap dengan bacaan, romaji, arti kata
+              (Indonesia untuk N5 &amp; Inggris), serta contoh kalimat, lalu uji penguasaanmu.
             </p>
           </div>
           <JapaneseTopMotif kanji="言葉" />
         </div>
 
-        <div className="page-header-controls">
+        <div className="page-header-controls kotoba-header-controls">
           <div className="segmented-bar" role="tablist" aria-label="Mode halaman Kotoba">
             <button
               type="button"
@@ -94,6 +99,30 @@ export default function KotobaPage() {
             >
               Mode Ulangi (SRS){srsQueueCount > 0 ? ` (${srsQueueCount})` : ''}
             </button>
+          </div>
+
+          <div className="lang-switch-box">
+            <span className="lang-switch-label">Bahasa arti:</span>
+            <div className="segmented-bar" role="group" aria-label="Pilih bahasa arti kosakata">
+              <button
+                type="button"
+                className={`seg-btn ${meaningLocale === 'id' ? 'is-active' : ''}`}
+                aria-pressed={meaningLocale === 'id'}
+                onClick={() => setMeaningLocale('id')}
+                title="Tampilkan arti Bahasa Indonesia (fallback EN bila belum tersedia)"
+              >
+                ID
+              </button>
+              <button
+                type="button"
+                className={`seg-btn ${meaningLocale === 'en' ? 'is-active' : ''}`}
+                aria-pressed={meaningLocale === 'en'}
+                onClick={() => setMeaningLocale('en')}
+                title="Tampilkan arti Bahasa Inggris"
+              >
+                EN
+              </button>
+            </div>
           </div>
         </div>
       </header>

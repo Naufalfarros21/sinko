@@ -15,6 +15,7 @@ import {
   getWeeklyScoreSeries,
   loadProgressState,
 } from '../src/storage/progressStore.js';
+import { PLANNED_FEATURES } from '../src/config/features.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
@@ -164,5 +165,26 @@ const headerFile = fs.readFileSync(path.join(rootDir, 'src', 'components', 'Head
 const globalCss = fs.readFileSync(path.join(rootDir, 'src', 'styles', 'global.css'), 'utf8');
 assert.ok(headerFile.includes('site-header-pill') && headerFile.includes('Sinau Kotoba'), 'Header harus memakai struktur floating pill dengan logo & tagline utuh');
 assert.ok(globalCss.includes('backdrop-filter: blur') && globalCss.includes('border-radius: 9999px'), 'Floating pill harus memiliki sudut kapsul penuh & efek blur halus');
+
+console.log('8. Memeriksa overlay terjemahan Bahasa Indonesia Kotoba N5 (JIDict)...');
+const meaningsIdN5 = readJson('src/data/meanings-id/n5.json');
+assert.ok(meaningsIdN5._meta && meaningsIdN5._meta.license === 'CC BY-NC 4.0', 'Metadata atribusi & lisensi JIDict harus tercantum di dalam n5.json');
+const n5IdSet = new Set(vocabN5.map((v) => v.id));
+const overlayKeys = Object.keys(meaningsIdN5).filter((k) => !k.startsWith('_'));
+assert.equal(overlayKeys.length, 640, 'Overlay N5 harus memuat 640 kata tercakup JIDict');
+for (const k of overlayKeys) {
+  assert.ok(n5IdSet.has(k), `Kunci overlay ${k} harus merupakan ID stabil kata N5 OpenJLPT`);
+  assert.equal(meaningsIdN5[k].source, 'jidict');
+  assert.ok(Array.isArray(meaningsIdN5[k].meanings_id) && meaningsIdN5[k].meanings_id.length > 0);
+}
+assert.ok(
+  meaningsIdN5['ada066edfd']?.meanings_id[0].toLowerCase().includes('bertemu'),
+  'ID stabil ada066edfd (会う) harus memiliki arti Indonesia bertemu'
+);
+
+// Pastikan preferensi bahasa default adalah Indonesia ('id'), termasuk untuk data sinko-v3 lama
+assert.equal(migrated.preferences.meaningLocale, 'id', 'Bahasa arti default harus Indonesia (id)');
+const idRoadmapItem = PLANNED_FEATURES.find((f) => f.id === 'id-translation');
+assert.ok(idRoadmapItem?.isPartiallyCompleted, 'Coming Soon harus menandai terjemahan N5 selesai');
 
 console.log('SEMUA PENGUJIAN LULUS 100% TANPA ERROR!');

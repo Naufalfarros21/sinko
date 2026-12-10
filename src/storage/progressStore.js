@@ -45,7 +45,8 @@ export function createInitialProgressState() {
     // Slot masa depan untuk Coming Soon agar skema v4+ tinggal melanjutkan
     preferences: {
       theme: 'light',
-      meaningLocale: 'en',
+      meaningLocale: 'id',
+      meaningLocaleReady: true,
       audioEnabled: false,
     },
     achievements: [],
@@ -140,12 +141,22 @@ export function loadProgressState() {
     if (currentRaw) {
       const parsed = JSON.parse(currentRaw);
       const defaults = createInitialProgressState();
+      const savedPrefs = parsed.preferences || {};
+      // Pastikan pengguna lama sebelum hadirnya fitur ID otomatis mendapat default 'id' tanpa mereset progres lain
+      const normalizedPrefs = {
+        ...defaults.preferences,
+        ...savedPrefs,
+        meaningLocale: savedPrefs.meaningLocaleReady
+          ? savedPrefs.meaningLocale || 'id'
+          : 'id',
+        meaningLocaleReady: true,
+      };
       return {
         ...defaults,
         ...parsed,
         streak: { ...defaults.streak, ...(parsed.streak || {}) },
         favorites: { ...defaults.favorites, ...(parsed.favorites || {}) },
-        preferences: { ...defaults.preferences, ...(parsed.preferences || {}) },
+        preferences: normalizedPrefs,
       };
     }
 

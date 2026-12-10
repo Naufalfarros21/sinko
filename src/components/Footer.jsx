@@ -8,7 +8,7 @@ export default function Footer() {
           <strong>SinKo</strong> (Sinau Kotoba) — Belajar bahasa Jepang JLPT N5–N3 di browser.
         </div>
         <div>
-          Data: OpenJLPT (CC BY-SA 4.0), JMdict/EDRDG, contoh kalimat Tatoeba
+          Data: OpenJLPT (CC BY-SA 4.0), JMdict/EDRDG, contoh kalimat Tatoeba • Arti ID: JIDict (CC BY-NC 4.0)
         </div>
       </div>
     </footer>

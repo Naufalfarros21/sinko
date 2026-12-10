@@ -13,6 +13,7 @@ export default defineConfig({
           'data-vocab-n5-n4': [
             './src/data/vocab/n5.json',
             './src/data/vocab/n4.json',
+            './src/data/meanings-id/n5.json',
           ],
           'data-vocab-n3': ['./src/data/vocab/n3.json'],
           'data-kanji-grammar': [

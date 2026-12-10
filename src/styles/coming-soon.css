@@ -36,6 +36,22 @@
   gap: 0.85rem;
 }
 
+.roadmap-card.is-partial-done {
+  border-top: 3.5px solid var(--take-green);
+}
+
+.roadmap-status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.14rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: 4px;
+  background-color: var(--take-green-soft);
+  color: var(--take-green);
+  border: 1px solid var(--take-green-border);
+}
+
 .roadmap-card-top {
   display: flex;
   align-items: flex-start;

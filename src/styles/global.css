@@ -727,6 +727,23 @@ p {
   border-color: var(--shu-vermilion);
 }
 
+.lang-fallback-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.07rem 0.36rem;
+  margin-left: 0.42rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.03em;
+  border-radius: 3px;
+  border: 1px solid var(--keisen-strong);
+  background-color: var(--washi-inset);
+  color: var(--sumi-slate);
+  vertical-align: middle;
+}
+
 /* Inputs */
 .text-input {
   width: 100%;

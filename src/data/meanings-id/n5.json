@@ -1,0 +1,5007 @@
+{
+  "2007947770": {
+    "meanings_id": [
+      "ibu; mama",
+      "istilah yang digunakan untuk merujuk kepada wanita yang memiliki anak",
+      "istilah untuk menyebut ibu dengan rasa hormat dan akrab"
+    ],
+    "source": "jidict"
+  },
+  "2584943533": {
+    "meanings_id": [
+      "Setiap malam; waktu malam hari secara berulang setiap hari"
+    ],
+    "source": "jidict"
+  },
+  "3793173687": {
+    "meanings_id": [
+      "Bulan ini; bulan yang sedang berjalan saat ini",
+      "Masa waktu satu bulan yang sedang berlangsung"
+    ],
+    "source": "jidict"
+  },
+  "_meta": {
+    "level": "N5",
+    "dictionaryTitle": "JIDict v1.0.3",
+    "dictionaryRevision": "1.0.3.3",
+    "authors": "Utawnyan (Founder) & Demonkzz (Contributor) — Philia Space Community",
+    "sourceRepository": "https://github.com/philiaspaceai/JIDict-yomitan",
+    "parentProjectRepository": "https://github.com/philiaspaceai/JIDict",
+    "frequencyRepository": "https://github.com/philiaspaceai/jidict-frequency-yomitan",
+    "license": "CC BY-NC 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attributionAndLicenseNote": "Arti Bahasa Indonesia pada berkas terpisah ini diekstrak dari JIDict-yomitan (© Utawnyan & Demonkzz, Philia Space Community) di bawah lisensi Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0) untuk penggunaan nonkomersial dengan atribusi. Data dicocokkan berdasarkan kata + bacaan terhadap kosakata JLPT N5 tanpa mengubah berkas OpenJLPT (CC BY-SA 4.0) dan tanpa mencampuri kode sumber aplikasi SinKo (MIT).",
+    "stats": {
+      "totalWords": 674,
+      "jidictCovered": 640,
+      "englishFallback": 34,
+      "coveragePercent": 95
+    }
+  },
+  "ada066edfd": {
+    "meanings_id": [
+      "bertemu; berjumpa; berhadapan dan berbicara",
+      "mengalami; mengalami kecelakaan; mengalami pengalaman buruk"
+    ],
+    "source": "jidict"
+  },
+  "ebec658463": {
+    "meanings_id": [
+      "biru",
+      "hijau",
+      "warna hitam (warna bulu kuda)"
+    ],
+    "source": "jidict"
+  },
+  "51a671ec17": {
+    "meanings_id": [
+      "berwarna biru",
+      "berwarna hijau",
+      "belum matang; tidak berpengalaman"
+    ],
+    "source": "jidict"
+  },
+  "2dacb910b2": {
+    "meanings_id": [
+      "merah; merah tua; merah cerah",
+      "warna yang mengandung merah (misalnya coklat, merah muda, oranye)",
+      "komunis",
+      "lampu merah (lalu lintas)"
+    ],
+    "source": "jidict"
+  },
+  "44ba38cf8b": {
+    "meanings_id": [
+      "merah; crimson; scarlet; vermilion; vermillion",
+      "Komunis",
+      "(arsitektur) indah"
+    ],
+    "source": "jidict"
+  },
+  "91987ae840": {
+    "meanings_id": [
+      "terang; cukup cahaya untuk terlihat dengan jelas",
+      "cerah (dari warna); berwarna cerah",
+      "ceria; bersemangat; optimis",
+      "menjanjikan; memiliki prospek baik"
+    ],
+    "source": "jidict"
+  },
+  "8dc7006bda": {
+    "meanings_id": [
+      "Musim ketiga dalam setahun, setelah musim panas dan sebelum musim dingin",
+      "Musim yang umumnya berlangsung selama bulan September, Oktober, dan November",
+      "Musim yang ditandai dengan cuaca sejuk dan nyaman"
+    ],
+    "source": "jidict"
+  },
+  "fc3bc1e6f1": {
+    "meanings_id": [
+      "membuka (misalnya pintu)",
+      "menjadi kosong",
+      "tersedia; bebas",
+      "terbuka (misalnya leher)"
+    ],
+    "source": "jidict"
+  },
+  "321963ed35": {
+    "meanings_id": [
+      "membuka (seperti pintu, paket, dll.)",
+      "mengosongkan; menghapus; membuat ruang",
+      "memulai (seperti tahun baru)",
+      "menjauh dari (seperti rumah); meninggalkan (sementara)"
+    ],
+    "source": "jidict"
+  },
+  "9661cbac61": {
+    "meanings_id": [
+      "mengangkat; meningkatkan; memindahkan ke tempat yang lebih tinggi",
+      "memperbaiki; mengembangkan (kemampuan, kualitas, status, dll.)",
+      "memuji; menghargai",
+      "memberikan; menyampaikan"
+    ],
+    "source": "jidict"
+  },
+  "d46ae79a26": {
+    "meanings_id": [
+      "waktu antara malam dan siang, biasanya diartikan sebagai pagi hari",
+      "makanan yang dikonsumsi di pagi hari",
+      "pagi berikutnya (dalam konteks arkais)"
+    ],
+    "source": "jidict"
+  },
+  "98bc6f72ae": {
+    "meanings_id": [
+      "waktu makan pagi yang biasanya dilakukan setelah bangun tidur",
+      "makanan yang dikonsumsi pada waktu pagi hari sebagai sarapan",
+      "breakfast"
+    ],
+    "source": "jidict"
+  },
+  "27df3d5802": {
+    "meanings_id": [
+      "bagian tubuh manusia atau hewan yang digunakan untuk berdiri dan berjalan, termasuk kaki dan kaki depan pada hewan seperti ikan dan cumi-cumi",
+      "cara berjalan atau langkah",
+      "sarana transportasi yang digunakan sebagai pengganti berjalan"
+    ],
+    "source": "jidict"
+  },
+  "115ec83476": {
+    "meanings_id": [
+      "hari setelah hari ini",
+      "masa depan yang dekat",
+      "waktu yang akan datang"
+    ],
+    "source": "jidict"
+  },
+  "bee501faf0": {
+    "meanings_id": [
+      "Tempat yang terpisah dari diri sendiri dan lawan bicara",
+      "Tempat yang dirujuk secara tidak langsung",
+      "Titik tertentu dalam kenangan atau pernyataan yang terjadi"
+    ],
+    "source": "jidict"
+  },
+  "2d55571300": {
+    "meanings_id": [
+      "bermain (permainan, olahraga); bersenang-senang; menikmati waktu",
+      "tidak melakukan apa-apa; menganggur; tidak terpakai",
+      "bertemu dengan teman; nongkrong",
+      "menyerahkan diri pada perjudian, minuman, dll."
+    ],
+    "source": "jidict"
+  },
+  "f665c2128a": {
+    "meanings_id": [
+      "hangat; lembut; (panas yang menyenangkan)",
+      "perhatian; baik hati; ramah",
+      "warna yang hangat; lembut",
+      "memiliki cukup uang"
+    ],
+    "source": "jidict"
+  },
+  "b62cb9ce4c": {
+    "meanings_id": [
+      "pikiran; otak; kecerdasan",
+      "pemimpin; ketua; atasan",
+      "bagian paling atas; ujung",
+      "awal; permulaan"
+    ],
+    "source": "jidict"
+  },
+  "8ae27e3b51": {
+    "meanings_id": [
+      "baru; novel; segar; terkini; modern",
+      "belum lama terjadi",
+      "belum pernah dialami sebelumnya"
+    ],
+    "source": "jidict"
+  },
+  "34e6f7d220": {
+    "meanings_id": [
+      "kata yang merujuk pada arah yang jauh dari diri sendiri dan lawan bicara (orang atau benda)",
+      "kata yang digunakan untuk memilih sesuatu yang jauh di antara dua atau lebih pilihan",
+      "istilah yang merujuk pada pihak atau tempat yang berada di sisi berlawanan dari diri sendiri atau lawan bicara"
+    ],
+    "source": "jidict"
+  },
+  "9949d87445": {
+    "meanings_id": [
+      "tebal; dalam; berat",
+      "baik; ramah; hangat; setia",
+      "serius (tentang penyakit)",
+      "melimpah"
+    ],
+    "source": "jidict"
+  },
+  "7b4aecdf7b": {
+    "meanings_id": [
+      "panas; hangat; lembap; keadaan di mana udara di sekitar terasa panas di seluruh tubuh",
+      "penuh semangat; berapi-api (keinginan, dll.)",
+      "menjadi perhatian banyak orang; menarik perhatian; sedang tren"
+    ],
+    "source": "jidict"
+  },
+  "a379d413fd": {
+    "meanings_id": [
+      "panas (benda)",
+      "penuh semangat (perasaan, dll.); berapi-api",
+      "bersemangat; antusias; terbakar semangat",
+      "intens; parah; ekstrem"
+    ],
+    "source": "jidict"
+  },
+  "60dd63379e": {
+    "meanings_id": [
+      "kata yang merujuk pada arah yang jauh dari diri sendiri dan lawan bicara",
+      "kata yang digunakan untuk memilih sesuatu yang jauh di antara dua atau lebih pilihan",
+      "merujuk pada orang atau hal yang berada di sisi yang berlawanan dari diri sendiri dan lawan bicara"
+    ],
+    "source": "jidict"
+  },
+  "4f134c9b38": {
+    "meanings_id": [
+      "posisi di belakang atau arah belakang",
+      "waktu setelah suatu kejadian atau periode",
+      "sisa atau yang tersisa",
+      "juga; sebagai tambahan"
+    ],
+    "source": "jidict"
+  },
+  "afdf384f68": {
+    "meanings_id": [
+      "arah seberang",
+      "masa sangat lampau",
+      "kata sapaan formal untuk orang setara atau di bawah",
+      "panggilan sayang perempuan pada orang dekat"
+    ],
+    "source": "jidict"
+  },
+  "4aab699864": {
+    "meanings_id": [
+      "saudara laki-laki yang lahir dari orang tua yang sama dan lebih tua"
+    ],
+    "source": "jidict"
+  },
+  "8bfeb208b4": {
+    "meanings_id": [
+      "saudara perempuan yang lebih tua dari diri sendiri",
+      "istri atau suami dari kakak",
+      "kakak ipar perempuan"
+    ],
+    "source": "jidict"
+  },
+  "ac4706068b": {
+    "meanings_id": [
+      "Menunjukkan sesuatu yang berada jauh dari pembicara dan pendengar",
+      "Mengacu pada hal-hal yang diketahui oleh kedua belah pihak"
+    ],
+    "source": "jidict"
+  },
+  "0cf05b3a0d": {
+    "meanings_id": [
+      "Sebuah bangunan yang dibagi menjadi beberapa unit hunian dengan sistem sewa, biasanya terbuat dari kayu atau rangka baja ringan",
+      "bangunan apartemen; blok apartemen; rumah apartemen",
+      "apartemen"
+    ],
+    "source": "jidict"
+  },
+  "0509cb3b27": {
+    "meanings_id": [
+      "berbahaya; berisiko; berbahaya; tidak aman; tidak stabil",
+      "dalam bahaya; dalam risiko; kritis",
+      "tidak pasti; tidak dapat diandalkan; meragukan",
+      "hampir celaka; nyaris selamat"
+    ],
+    "source": "jidict"
+  },
+  "4afffe5811": {
+    "meanings_id": [
+      "memiliki rasa manis",
+      "harum (bau); manis (musik)",
+      "sedikit asin; tidak pedas",
+      "naif; terlalu optimis; lembut; murah hati; toleran"
+    ],
+    "source": "jidict"
+  },
+  "eac90e8e98": {
+    "meanings_id": [
+      "Lebih dari yang ditentukan; sisa; sesuatu yang tersisa",
+      "Bilangan yang tersisa setelah pembagian yang tidak habis; sisa",
+      "Dalam keadaan yang melebihi tingkat biasa",
+      "Dalam keadaan yang sangat buruk sehingga dapat dicela"
+    ],
+    "source": "jidict"
+  },
+  "5d72771a3c": {
+    "meanings_id": [
+      "permen atau gula-gula yang terbuat dari pati, seperti tepung beras atau kentang, biasanya berbentuk kecil dan manis",
+      "gula yang dibuat dari pati beras, kentang, dan sejenisnya",
+      "amber; cokelat kekuningan"
+    ],
+    "source": "jidict"
+  },
+  "277a58c9df": {
+    "meanings_id": [
+      "air yang jatuh dari langit dalam bentuk tetesan kecil",
+      "cuaca yang ditandai dengan turunnya hujan",
+      "proses atau keadaan ketika hujan turun"
+    ],
+    "source": "jidict"
+  },
+  "f8fa96946f": {
+    "meanings_id": [
+      "mencuci; membersihkan; membilas",
+      "menyelidiki; meneliti",
+      "memurnikan (hati seseorang)",
+      "membasahi (misalnya, pantai); mencuci (misalnya, dek); menyapu"
+    ],
+    "source": "jidict"
+  },
+  "ac08788418": {
+    "meanings_id": [
+      "ada",
+      "memiliki",
+      "terjadi"
+    ],
+    "source": "jidict"
+  },
+  "55f3080ce4": {
+    "meanings_id": [
+      "berjalan",
+      "berpindah tempat dengan langkah kaki",
+      "menghabiskan waktu"
+    ],
+    "source": "jidict"
+  },
+  "d727a76b22": {
+    "meanings_id": [
+      "kata yang merujuk pada hal-hal atau orang yang terpisah dari pembicara dan pendengar",
+      "kata yang digunakan secara samar untuk merujuk pada waktu tertentu, seperti \"saat itu\"",
+      "kata yang digunakan untuk merujuk pada peristiwa yang akan diingat dan diceritakan"
+    ],
+    "source": "jidict"
+  },
+  "e37a087c0f": {
+    "meanings_id": [
+      "keadaan yang seharusnya; diinginkan",
+      "keadaan yang mengesankan atau patut dipuji",
+      "keadaan yang bermanfaat atau menguntungkan",
+      "keadaan yang luar biasa atau menarik"
+    ],
+    "source": "jidict"
+  },
+  "6d4596ae46": {
+    "meanings_id": [
+      "kata yang menunjukkan penolakan atau sikap menolak",
+      "kata yang digunakan saat memperbaiki atau mengulangi pernyataan",
+      "kata yang digunakan untuk memulai penjelasan mengenai suatu situasi"
+    ],
+    "source": "jidict"
+  },
+  "ae0cc00f94": {
+    "meanings_id": [
+      "mengucapkan; menyatakan; mendeklarasikan",
+      "menamai; memanggil",
+      "mengeluarkan suara; membuat bunyi"
+    ],
+    "source": "jidict"
+  },
+  "9f074820b1": {
+    "meanings_id": [
+      "bangunan tempat tinggal",
+      "keluarga; rumah tangga",
+      "garis keturunan; nama keluarga"
+    ],
+    "source": "jidict"
+  },
+  "a3f296ad9a": {
+    "meanings_id": [
+      "menanyakan perasaan dan pendapat lawan",
+      "menyeru dan menawarkan kepada lawan",
+      "menyatakan keraguan atau ketidaksetujuan",
+      "menyatakan sanggahan"
+    ],
+    "source": "jidict"
+  },
+  "66e4692df7": {
+    "meanings_id": [
+      "melanjutkan; berlangsung",
+      "melewati; datang dan pergi",
+      "berjalan",
+      "meninggal; berpulang"
+    ],
+    "source": "jidict"
+  },
+  "43c874a6c8": {
+    "meanings_id": [
+      "kolam atau tempat yang terisi air yang dibuat di dalam daratan",
+      "tempat untuk menampung air",
+      "laut"
+    ],
+    "source": "jidict"
+  },
+  "ca76162587": {
+    "meanings_id": [
+      "orang yang melakukan pemeriksaan dan pengobatan terhadap pasien; dokter",
+      "istilah umum untuk dokter dalam konteks medis",
+      "sinonim dari お医者さん yang digunakan dalam bahasa sehari-hari"
+    ],
+    "source": "jidict"
+  },
+  "cd1bcc2b1b": {
+    "meanings_id": [
+      "sibuk; terjaga; tidak memiliki waktu luang karena banyaknya pekerjaan atau aktivitas",
+      "gelisah; terburu-buru; tidak tenang karena harus memperhatikan banyak hal"
+    ],
+    "source": "jidict"
+  },
+  "4dae367794": {
+    "meanings_id": [
+      "sakit; nyeri",
+      "memalukan; canggung",
+      "berlebihan"
+    ],
+    "source": "jidict"
+  },
+  "9d8f862791": {
+    "meanings_id": [
+      "satu",
+      "yang terbaik",
+      "pertama",
+      "awal"
+    ],
+    "source": "jidict"
+  },
+  "1cfccd0cdd": {
+    "meanings_id": [
+      "satu hari",
+      "sepanjang hari",
+      "hari pertama dalam bulan"
+    ],
+    "source": "jidict"
+  },
+  "cb96f363df": {
+    "meanings_id": [
+      "yang pertama",
+      "yang paling awal",
+      "yang terbaik",
+      "yang paling besar tingkatnya"
+    ],
+    "source": "jidict"
+  },
+  "fac6fc0838": {
+    "meanings_id": [
+      "sama dengan ichi atau otsu sebagai aksara"
+    ],
+    "source": "jidict"
+  },
+  "2a7c4baf86": {
+    "meanings_id": [
+      "hari kelima dalam sebulan",
+      "lima hari"
+    ],
+    "source": "jidict"
+  },
+  "2dc7289c82": {
+    "meanings_id": [
+      "bersama",
+      "pada waktu yang sama",
+      "sama; identik"
+    ],
+    "source": "jidict"
+  },
+  "9ac35c3990": {
+    "meanings_id": [
+      "angka lima",
+      "usia lima tahun",
+      "sekitar pukul delapan (dalam sistem waktu kuno)"
+    ],
+    "source": "jidict"
+  },
+  "0df89f5010": {
+    "meanings_id": [
+      "mata-mata atau detektif",
+      "orang yang dianggap rendah atau tidak berharga",
+      "barang palsu; inferior; tidak berguna; boros",
+      "Anjing (Canis lupus familiaris)"
+    ],
+    "source": "jidict"
+  },
+  "ce75c75644": {
+    "meanings_id": [
+      "sekarang; waktu yang sedang berlangsung; saat ini; segera; segera",
+      "lebih; tambahan",
+      "modern; kontemporer; saat ini"
+    ],
+    "source": "jidict"
+  },
+  "cb29ccdd2a": {
+    "meanings_id": [
+      "Konten yang diungkapkan oleh kata-kata atau simbol",
+      "Alasan atau nilai yang terkandung",
+      "Menunjukkan secara tidak langsung makna yang tersembunyi"
+    ],
+    "source": "jidict"
+  },
+  "12047d019b": {
+    "meanings_id": [
+      "adik perempuan yang lahir dari orang tua yang sama",
+      "saudara perempuan yang lebih muda"
+    ],
+    "source": "jidict"
+  },
+  "eda751e069": {
+    "meanings_id": [
+      "tidak menyenangkan; tidak disukai; merasa enggan",
+      "perasaan tidak nyaman, seperti cemas, tidak menyenangkan, atau murung",
+      "ungkapan perasaan terkejut, bingung, atau malu",
+      "Tidak disukai atau tidak menyenangkan; menunjukkan perasaan tidak suka atau keberatan terhadap sesuatu"
+    ],
+    "source": "jidict"
+  },
+  "1ff0529d03": {
+    "meanings_id": [
+      "Pintu masuk; bagian dari suatu tempat yang digunakan untuk memasuki area tertentu; gerbang atau lubang yang menjadi jalan masuk ke dalam suatu bangunan, ruangan, atau area"
+    ],
+    "source": "jidict"
+  },
+  "9438889173": {
+    "meanings_id": [
+      "Ada di suatu tempat atau keberadaan di suatu tempat",
+      "Menunjukkan bahwa suatu tindakan atau keadaan sedang berlangsung",
+      "Menunjukkan hasil dari tindakan atau keadaan yang telah terjadi",
+      "Menunjukkan sifat atau kondisi"
+    ],
+    "source": "jidict"
+  },
+  "7a84208708": {
+    "meanings_id": [
+      "diperlukan",
+      "diinginkan",
+      "dalam keadaan yang tidak dapat dihindari atau menyulitkan jika tidak ada"
+    ],
+    "source": "jidict"
+  },
+  "6d824d5110": {
+    "meanings_id": [
+      "menerima; mengakui; mempekerjakan; merekrut",
+      "mencakup",
+      "membayar (sewa, dll.)",
+      "memberikan suara"
+    ],
+    "source": "jidict"
+  },
+  "523266ea6f": {
+    "meanings_id": [
+      "warna; nuansa; tint; bayangan",
+      "warna kulit",
+      "ekspresi wajah",
+      "penampilan; suasana; perasaan"
+    ],
+    "source": "jidict"
+  },
+  "08a3ed212d": {
+    "meanings_id": [
+      "di atas; lebih tinggi; yang lebih tua (misalnya, anak perempuan)",
+      "puncak; permukaan; kepala (misalnya, tangga)",
+      "sebelumnya; yang lebih tinggi; atasan",
+      "selain itu; lebih jauh; tidak hanya ... tetapi juga"
+    ],
+    "source": "jidict"
+  },
+  "93bdc81dd9": {
+    "meanings_id": [
+      "bagian belakang",
+      "arah yang berlawanan dengan depan",
+      "tempat yang tidak terlihat dari depan"
+    ],
+    "source": "jidict"
+  },
+  "d2b2316e45": {
+    "meanings_id": [
+      "tipis",
+      "pucat; ringan; samar",
+      "encer; lemah (rasa, dll.); sedikit (perasaan, dll.)",
+      "kecil (probabilitas, dll.)"
+    ],
+    "source": "jidict"
+  },
+  "036f4180a2": {
+    "meanings_id": [
+      "lagu",
+      "puisi klasik Jepang (terutama tanka)",
+      "puisi modern"
+    ],
+    "source": "jidict"
+  },
+  "3464318c23": {
+    "meanings_id": [
+      "menyanyikan melodi dengan suara",
+      "menciptakan puisi atau menyanyikan pujian dalam bentuk puisi",
+      "membacakan puisi"
+    ],
+    "source": "jidict"
+  },
+  "63bc7722fa": {
+    "meanings_id": [
+      "muncul ke dunia",
+      "diciptakan atau dihasilkan secara baru",
+      "lahir"
+    ],
+    "source": "jidict"
+  },
+  "06ac21dc7d": {
+    "meanings_id": [
+      "Bagian luas dari permukaan bumi yang dipenuhi oleh air asin",
+      "Tempat penampungan air; kolam",
+      "Sesuatu yang terlihat luas seperti laut"
+    ],
+    "source": "jidict"
+  },
+  "f7e1da43df": {
+    "meanings_id": [
+      "menjual barang atau jasa dengan menerima uang sebagai imbalan",
+      "memperlakukan sesuatu sebagai barang dagangan",
+      "mengkhianati untuk keuntungan pribadi",
+      "menjadikan sesuatu dikenal oleh banyak orang"
+    ],
+    "source": "jidict"
+  },
+  "7ecfe0d248": {
+    "meanings_id": [
+      "bising; keras suara",
+      "mengganggu; merepotkan; melelahkan; persisten; mengganggu",
+      "cerewet; pilih-pilih; rewel; menuntut; nagging; bossy",
+      "berisik; keras suara yang mengganggu atau menyebalkan"
+    ],
+    "source": "jidict"
+  },
+  "1ef8a05bf3": {
+    "meanings_id": [
+      "pakaian luar yang dikenakan di bagian atas tubuh",
+      "jenis pakaian seperti jas, tunik, atau jaket",
+      "pakaian luar yang dikenakan di atas pakaian lainnya"
+    ],
+    "source": "jidict"
+  },
+  "5bb390da0b": {
+    "meanings_id": [
+      "gambar, lukisan, atau sketsa yang menggambarkan bentuk atau keadaan sesuatu secara visual",
+      "gambar atau rekaman dalam media seperti televisi atau film",
+      "komposisi atau konsep visual"
+    ],
+    "source": "jidict"
+  },
+  "92b1621231": {
+    "meanings_id": [
+      "karya seni yang ditampilkan dalam bentuk video, biasanya berupa cerita yang direkam dan diputar di layar untuk ditonton oleh orang lain",
+      "istilah yang merujuk pada film atau sinema",
+      "medium hiburan yang menggabungkan gambar bergerak dan suara untuk menyampaikan narasi atau cerita"
+    ],
+    "source": "jidict"
+  },
+  "8a88cfbcb8": {
+    "meanings_id": [
+      "Tempat yang digunakan untuk menonton film layar lebar; bioskop; teater film"
+    ],
+    "source": "jidict"
+  },
+  "16adc7bd03": {
+    "meanings_id": [
+      "Bahasa yang digunakan di Inggris, Amerika, dan daerah lain dengan pengaruh besar",
+      "Mata pelajaran yang mengajarkan bahasa Inggris",
+      "Kategori bahasa yang termasuk dalam kelompok bahasa Jermanik"
+    ],
+    "source": "jidict"
+  },
+  "8ac60a4060": {
+    "meanings_id": [
+      "ungkapan persetujuan atau konfirmasi yang digunakan dalam percakapan untuk menyatakan bahwa sesuatu benar atau sesuai",
+      "ekspresi yang digunakan untuk menyatakan keraguan ringan atau sebagai pengisi dalam percakapan",
+      "ekspresi yang digunakan untuk menyatakan ketidakpastian atau keragu-raguan",
+      "ekspresi yang digunakan untuk menunjukkan ketidaktahuan atau keheranan"
+    ],
+    "source": "jidict"
+  },
+  "d5f359c20b": {
+    "meanings_id": [
+      "stasiun kereta api; tempat untuk menghentikan kereta dan menaikkan atau menurunkan penumpang serta barang",
+      "pos pemberhentian di jalan raya (pada Jepang pra-modern)",
+      "kata hitung untuk stasiun kereta api dan stasiun bus"
+    ],
+    "source": "jidict"
+  },
+  "eb1695baf6": {
+    "meanings_id": [
+      "mesin pengangkut orang dan barang ke atas dan ke bawah",
+      "kemudi pengatur gerak naik-turun pada pesawat",
+      "Proses naik turun",
+      "elevator; lift"
+    ],
+    "source": "jidict"
+  },
+  "381da4d060": {
+    "meanings_id": [
+      "alat tulis berbentuk batang panjang dan ramping yang berisi inti campuran tanah liat dan grafit",
+      "Pensil; alat tulis berbentuk batang kecil yang terbuat dari kayu dan diisi dengan inti grafit untuk menulis atau menggambar"
+    ],
+    "source": "jidict"
+  },
+  "7f02ae8fa1": {
+    "meanings_id": [
+      "kata yang digunakan untuk menggambarkan sesuatu yang memiliki rasa enak atau lezat",
+      "menarik atau memikat",
+      "dapat memberikan keuntungan atau manfaat bagi diri sendiri"
+    ],
+    "source": "jidict"
+  },
+  "60813fffd1": {
+    "meanings_id": [
+      "banyak; sejumlah besar",
+      "mencapai tingkat yang cukup",
+      "sering; umum"
+    ],
+    "source": "jidict"
+  },
+  "8fa5a63fc7": {
+    "meanings_id": [
+      "besar; luas; agung",
+      "keras (suara)",
+      "luas; lapang",
+      "penting; menentukan; berharga"
+    ],
+    "source": "jidict"
+  },
+  "3a2de0afca": {
+    "meanings_id": [
+      "besar; besar sekali; besar dalam ukuran atau jumlah"
+    ],
+    "source": "jidict"
+  },
+  "57ed89b240": {
+    "meanings_id": [
+      "kerumunan orang; jumlah besar orang",
+      "dalam jumlah besar"
+    ],
+    "source": "jidict"
+  },
+  "669019c625": {
+    "meanings_id": [
+      "makanan manis yang biasanya dibuat dari tepung, gula, dan bahan lain, dikonsumsi sebagai camilan atau pencuci mulut",
+      "permen atau makanan kecil yang manis dan biasanya dikonsumsi sebagai camilan",
+      "confections; sweets; candy"
+    ],
+    "source": "jidict"
+  },
+  "3e015d0a8b": {
+    "meanings_id": [
+      "uang"
+    ],
+    "source": "jidict"
+  },
+  "248a353e09": {
+    "meanings_id": [
+      "bangkit; keluar dari tempat tidur",
+      "terbangun; tetap terjaga",
+      "terjadi; berlangsung"
+    ],
+    "source": "jidict"
+  },
+  "96845304fd": {
+    "meanings_id": [
+      "meletakkan; menempatkan",
+      "meninggalkan (sesuatu di belakang)",
+      "mendirikan (organisasi, fasilitas, posisi, dll.); mengatur",
+      "mengangkat (seseorang ke posisi tertentu); mempekerjakan"
+    ],
+    "source": "jidict"
+  },
+  "6c4661d672": {
+    "meanings_id": [
+      "istri",
+      "sebutan untuk istri seseorang dengan nada hormat yang lebih ringan",
+      "wanita yang sudah menikah"
+    ],
+    "source": "jidict"
+  },
+  "f843b00173": {
+    "meanings_id": [
+      "minuman beralkohol tradisional Jepang yang terbuat dari beras, biasanya disebut sake",
+      "minuman beralkohol secara umum, termasuk berbagai jenis minuman beralkohol lainnya"
+    ],
+    "source": "jidict"
+  },
+  "101d46a061": {
+    "meanings_id": [
+      "Piring; mangkuk datar yang digunakan untuk menyajikan makanan"
+    ],
+    "source": "jidict"
+  },
+  "1b89f0f993": {
+    "meanings_id": [
+      "kakek",
+      "sebutan sopan untuk kakek",
+      "pria lanjut usia"
+    ],
+    "source": "jidict"
+  },
+  "f2fa049fdd": {
+    "meanings_id": [
+      "mengajarkan; memberi instruksi",
+      "memberitahukan; menginformasikan",
+      "menyampaikan ajaran; mengkhotbahkan"
+    ],
+    "source": "jidict"
+  },
+  "ce8facdf69": {
+    "meanings_id": [
+      "mendorong; menekan",
+      "menerapkan tekanan dari atas; menekan ke bawah",
+      "menempelkan (misalnya, daun emas)",
+      "mendesak (seseorang untuk sesuatu); mendorong; memaksa; mempengaruhi"
+    ],
+    "source": "jidict"
+  },
+  "a082687f7a": {
+    "meanings_id": [
+      "lambat; memakan waktu; lesu",
+      "terlalu terlambat; telah melewatkan kesempatan",
+      "(arsip) bodoh; tumpul"
+    ],
+    "source": "jidict"
+  },
+  "edca336b1f": {
+    "meanings_id": [
+      "teh (biasanya teh hijau)",
+      "waktu istirahat untuk minum teh (di tempat kerja)",
+      "upacara minum teh"
+    ],
+    "source": "jidict"
+  },
+  "75a36b034c": {
+    "meanings_id": [
+      "toilet"
+    ],
+    "source": "jidict"
+  },
+  "89807c7c22": {
+    "meanings_id": [
+      "ayah; papa; dad",
+      "suami",
+      "kamu; dia; nya"
+    ],
+    "source": "jidict"
+  },
+  "db32745bbc": {
+    "meanings_id": [
+      "adik laki-laki",
+      "saudara ipar (suami dari adik perempuan atau istri dari adik laki-laki)",
+      "murid; siswa (istilah arkais)"
+    ],
+    "source": "jidict"
+  },
+  "2fd7d45c8d": {
+    "meanings_id": [
+      "laki-laki; pria",
+      "orang yang memiliki organ reproduksi jantan",
+      "kekasih atau pria yang dicintai",
+      "kehormatan atau reputasi laki-laki"
+    ],
+    "source": "jidict"
+  },
+  "6f664d3ded": {
+    "meanings_id": [
+      "anak laki-laki",
+      "putra",
+      "pemuda",
+      "anak laki-laki; bocah laki-laki; anak pria"
+    ],
+    "source": "jidict"
+  },
+  "f0f3826045": {
+    "meanings_id": [
+      "hari sebelum kemarin",
+      "satu hari sebelum hari ini",
+      "dalam konteks waktu, merujuk pada dua hari yang lalu"
+    ],
+    "source": "jidict"
+  },
+  "b75778f0ce": {
+    "meanings_id": [
+      "tahun sebelum tahun lalu",
+      "tahun yang terjadi dua tahun yang lalu",
+      "istilah yang digunakan untuk merujuk pada tahun yang berurutan sebelum tahun lalu"
+    ],
+    "source": "jidict"
+  },
+  "6f5049e2d4": {
+    "meanings_id": [
+      "orang yang telah mencapai pertumbuhan fisik yang cukup, dewasa",
+      "orang yang bijaksana dan memiliki pemikiran yang matang",
+      "keadaan yang tenang dan penuh pertimbangan"
+    ],
+    "source": "jidict"
+  },
+  "7c134ec812": {
+    "meanings_id": [
+      "sama; identik; setara; serupa; tidak berubah; mirip; umum; berasal dari sumber yang sama",
+      "bagaimanapun juga; dalam hal apapun"
+    ],
+    "source": "jidict"
+  },
+  "c6f43a8cc3": {
+    "meanings_id": [
+      "kakak laki-laki",
+      "sebutan untuk pria muda",
+      "istilah yang digunakan oleh seorang pria muda untuk merujuk pada diri sendiri saat berbicara dengan anak kecil"
+    ],
+    "source": "jidict"
+  },
+  "af378a4c86": {
+    "meanings_id": [
+      "kakak perempuan",
+      "wanita muda",
+      "nona",
+      "nyonya"
+    ],
+    "source": "jidict"
+  },
+  "4df6eda2a2": {
+    "meanings_id": [
+      "Ungkapan yang digunakan untuk memohon sesuatu secara sopan kepada orang lain",
+      "Ekspresi hormat yang digunakan saat meminta bantuan, izin, atau perintah secara sopan dalam percakapan sehari-hari",
+      "Please"
+    ],
+    "source": "jidict"
+  },
+  "12d9487797": {
+    "meanings_id": [
+      "panggilan sayang hormat untuk perempuan tua",
+      "sebutan hormat dan akrab untuk nenek"
+    ],
+    "source": "jidict"
+  },
+  "03d7b15720": {
+    "meanings_id": [
+      "Sebutan untuk bibi yang digunakan dengan rasa hormat dan akrab",
+      "Istilah yang merujuk pada saudara perempuan orang tua",
+      "Dalam konteks keluarga, dapat merujuk pada wanita yang lebih tua yang memiliki hubungan dekat dengan keluarga"
+    ],
+    "source": "jidict"
+  },
+  "f347485004": {
+    "meanings_id": [
+      "ruang atau wadah yang digunakan untuk berendam dalam air hangat sebagai kegiatan relaksasi atau kebersihan",
+      "kegiatan berendam dalam air hangat sebagai rutinitas kebersihan pribadi",
+      "bath; ruang berendam; tempat berendam"
+    ],
+    "source": "jidict"
+  },
+  "7a073616e5": {
+    "meanings_id": [
+      "kotak makan siang khas Jepang yang berisi nasi dan berbagai lauk pauk",
+      "istilah sopan untuk menyebut makanan yang disajikan dalam bentuk bento",
+      "makanan yang biasanya dibawa untuk dimakan di luar rumah atau saat bepergian"
+    ],
+    "source": "jidict"
+  },
+  "dad2d16220": {
+    "meanings_id": [
+      "mengingat; menghafal; belajar dengan sungguh-sungguh untuk diingat",
+      "memperoleh; mempelajari",
+      "merasakan",
+      "menganggap; berpikir"
+    ],
+    "source": "jidict"
+  },
+  "cdfb776826": {
+    "meanings_id": [
+      "berat; memiliki bobot yang besar",
+      "perasaan berat; depresi; murung; tidak nyaman",
+      "lambat; lesu; canggung",
+      "penting (posisi, tanggung jawab, dll.); serius"
+    ],
+    "source": "jidict"
+  },
+  "3c5bb8f223": {
+    "meanings_id": [
+      "bergerak di atas permukaan air dengan tubuh mengapung",
+      "bergerak di dalam air seperti ikan",
+      "terhuyung-huyung ke depan; tidak stabil",
+      "melintas dengan mendorong"
+    ],
+    "source": "jidict"
+  },
+  "ae00442122": {
+    "meanings_id": [
+      "turun dari tempat yang lebih tinggi ke tempat yang lebih rendah",
+      "keluar dari kendaraan",
+      "mengundurkan diri dari posisi atau jabatan",
+      "berhenti berpartisipasi dalam suatu kegiatan atau peran"
+    ],
+    "source": "jidict"
+  },
+  "d7960dc78d": {
+    "meanings_id": [
+      "berakhir atau selesai; mencapai akhir dari suatu proses atau kejadian"
+    ],
+    "source": "jidict"
+  },
+  "cdea017272": {
+    "meanings_id": [
+      "Seni yang memberikan bentuk melodi dan ritme pada suara benda atau suara manusia, serta dapat didengarkan oleh orang lain",
+      "Pertunjukan yang dilakukan dengan alat musik",
+      "Pelajaran di sekolah dasar dan menengah yang berkaitan dengan mendengarkan atau berlatih menyanyi dan bermain musik"
+    ],
+    "source": "jidict"
+  },
+  "980a922ad3": {
+    "meanings_id": [
+      "perempuan; wanita; jenis kelamin perempuan",
+      "wanita dewasa",
+      "wanita sebagai kekasih atau selingkuhan"
+    ],
+    "source": "jidict"
+  },
+  "e6afab391a": {
+    "meanings_id": [
+      "gadis; anak perempuan; bayi perempuan",
+      "wanita muda",
+      "hewan peliharaan betina",
+      "Anak perempuan; gadis kecil; anak wanita; perempuan muda"
+    ],
+    "source": "jidict"
+  },
+  "31a803c7f5": {
+    "meanings_id": [
+      "negara yang bukan milik sendiri",
+      "negara asing",
+      "negara lain"
+    ],
+    "source": "jidict"
+  },
+  "70f1678111": {
+    "meanings_id": [
+      "orang asing; warga negara asing; warga negara non-Jepang; orang yang bukan warga negara Jepang"
+    ],
+    "source": "jidict"
+  },
+  "2120ff505c": {
+    "meanings_id": [
+      "organisasi yang dibentuk dengan tujuan bersama untuk menjalankan usaha demi memperoleh keuntungan",
+      "perusahaan atau korporasi",
+      "tempat kerja"
+    ],
+    "source": "jidict"
+  },
+  "7cb27c411e": {
+    "meanings_id": [
+      "tangga atau jalur yang terdiri dari anak tangga untuk naik atau turun",
+      "tingkatan atau urutan yang diikuti dalam suatu proses atau sistem",
+      "jalur yang menghubungkan dua tingkat atau lebih dalam suatu bangunan"
+    ],
+    "source": "jidict"
+  },
+  "a771d4f949": {
+    "meanings_id": [
+      "aktivitas membeli barang",
+      "barang yang telah dibeli",
+      "barang yang akan dibeli"
+    ],
+    "source": "jidict"
+  },
+  "bdb125e5c6": {
+    "meanings_id": [
+      "membeli",
+      "menghargai; memiliki pendapat yang tinggi",
+      "menarik; memprovokasi; menarik perhatian pada diri sendiri"
+    ],
+    "source": "jidict"
+  },
+  "8ea4b03d7f": {
+    "meanings_id": [
+      "mengembalikan sesuatu; mengembalikan ke keadaan semula",
+      "membalikkan; membalikkan posisi",
+      "membalas; membalas tindakan; merespons; menjawab"
+    ],
+    "source": "jidict"
+  },
+  "1d22f1d023": {
+    "meanings_id": [
+      "kembali ke tempat asal",
+      "pergi meninggalkan",
+      "sampai di rumah"
+    ],
+    "source": "jidict"
+  },
+  "687082e55c": {
+    "meanings_id": [
+      "menjadi dalam keadaan terjuntai atau tergantung",
+      "terjebak pada kail pancing",
+      "muncul samar-samar secara keseluruhan",
+      "sedikit tumpang tindih"
+    ],
+    "source": "jidict"
+  },
+  "e2d6576c76": {
+    "meanings_id": [
+      "kait logam berujung bengkok beserta senjata bergagangnya",
+      "kunci pembuka gembok",
+      "gembok",
+      "petunjuk penting penyelesaian perkara"
+    ],
+    "source": "jidict"
+  },
+  "f7c7f35d9e": {
+    "meanings_id": [
+      "menulis; menyusun; menciptakan tulisan",
+      "menggambar; melukis",
+      "menerbitkan dalam bentuk buku"
+    ],
+    "source": "jidict"
+  },
+  "452102ad0a": {
+    "meanings_id": [
+      "orang yang terdaftar di universitas, sekolah tinggi, atau lembaga pendidikan tinggi lainnya dan menerima pendidikan",
+      "siswa yang menempuh pendidikan di tingkat universitas",
+      "individu yang belajar di institusi pendidikan formal"
+    ],
+    "source": "jidict"
+  },
+  "0ce2b98d3b": {
+    "meanings_id": [
+      "Mengarahkan atau menempatkan sesuatu agar bersandar atau tergantung",
+      "Memicu atau menyebabkan suatu tindakan atau keadaan terjadi",
+      "Menggunakan atau menghabiskan sesuatu dalam jumlah tertentu",
+      "Menyampaikan atau menghubungkan informasi atau perasaan"
+    ],
+    "source": "jidict"
+  },
+  "6f54881e59": {
+    "meanings_id": [
+      "payung; parasol",
+      "sesuatu yang berbentuk seperti payung atau topi kerucut; naungan (lampu); tutup jamur; pileus"
+    ],
+    "source": "jidict"
+  },
+  "1122cac409": {
+    "meanings_id": [
+      "meminjamkan; memberikan sesuatu kepada orang lain untuk digunakan sementara waktu",
+      "menyewakan; mengizinkan orang lain untuk menggunakan sesuatu dengan imbalan pembayaran",
+      "membantu dengan memberikan milik sendiri kepada orang lain"
+    ],
+    "source": "jidict"
+  },
+  "c1a28465a2": {
+    "meanings_id": [
+      "angin; hembusan udara",
+      "cara; perilaku",
+      "penyakit flu"
+    ],
+    "source": "jidict"
+  },
+  "c9b5da4d10": {
+    "meanings_id": [
+      "penyakit yang disebabkan oleh virus yang ditandai dengan gejala seperti bersin, pilek, dan batuk akibat peradangan pada saluran pernapasan bagian atas",
+      "flu atau infeksi saluran pernapasan yang bersifat inflamasi secara umum"
+    ],
+    "source": "jidict"
+  },
+  "1c9db63bdc": {
+    "meanings_id": [
+      "keluarga",
+      "orang-orang yang tinggal dalam satu rumah dan memiliki hubungan darah atau ikatan hukum",
+      "anggota-anggota dari suatu keluarga"
+    ],
+    "source": "jidict"
+  },
+  "e34295f3e1": {
+    "meanings_id": [
+      "arah; cara; metode; cara melakukan sesuatu",
+      "orang; wanita; tuan",
+      "orang yang bertanggung jawab; perihal ..",
+      "sisi (misalnya \"dari pihak ibu\")"
+    ],
+    "source": "jidict"
+  },
+  "dd8ac16bd2": {
+    "meanings_id": [
+      "tempat untuk mengumpulkan orang dan mengajarkan sesuatu, terutama untuk mengajarkan ilmu pengetahuan atau keterampilan kepada anak-anak dan pelajar, yang merupakan fasilitas publik"
+    ],
+    "source": "jidict"
+  },
+  "613c41bd1d": {
+    "meanings_id": [
+      "cangkir atau gelas dengan pegangan",
+      "wadah untuk mengukur dengan skala ukuran",
+      "cangkir atau gelas kecil yang digunakan untuk minum",
+      "bra atau bra berukuran kecil"
+    ],
+    "source": "jidict"
+  },
+  "66eeeb818b": {
+    "meanings_id": [
+      "tempat tinggal atau rumah yang dihuni oleh keluarga",
+      "kumpulan anggota keluarga yang tinggal bersama",
+      "lingkungan atau suasana yang berkaitan dengan kehidupan keluarga"
+    ],
+    "source": "jidict"
+  },
+  "4092bfd9bb": {
+    "meanings_id": [
+      "sudut; tepi",
+      "persimpangan jalan; belokan",
+      "ketajaman atau kekasaran dalam karakter, kata-kata, dsb."
+    ],
+    "source": "jidict"
+  },
+  "749f78c9d1": {
+    "meanings_id": [
+      "vas untuk menempatkan bunga"
+    ],
+    "source": "jidict"
+  },
+  "cd08f9cdc2": {
+    "meanings_id": [
+      "bahan tipis dan datar yang terbuat dari serat tumbuhan yang diproses"
+    ],
+    "source": "jidict"
+  },
+  "9d648d38ad": {
+    "meanings_id": [
+      "alat yang merekam bentuk objek yang masuk melalui lensa",
+      "alat optik yang digunakan untuk mengambil gambar atau merekam gambar secara permanen; kamera"
+    ],
+    "source": "jidict"
+  },
+  "0dbf9ef8ca": {
+    "meanings_id": [
+      "Hari dalam seminggu yang kedua setelah Senin dan sebelum Rabu; hari kerja yang biasanya digunakan untuk kegiatan rutin dalam kalender Gregorian"
+    ],
+    "source": "jidict"
+  },
+  "d2546ac97b": {
+    "meanings_id": [
+      "pedas; panas",
+      "asin",
+      "keras (kritik); berat (hukuman); ketat",
+      "menyakitkan; pahit; sulit; berat"
+    ],
+    "source": "jidict"
+  },
+  "a556e5edce": {
+    "meanings_id": [
+      "bagian tubuh bagian atas",
+      "keadaan kesehatan",
+      "jasad",
+      "fisik atau konstitusi seseorang"
+    ],
+    "source": "jidict"
+  },
+  "8cd440a181": {
+    "meanings_id": [
+      "meminjam; menggunakan barang milik orang lain untuk sementara waktu",
+      "menyewa; menyewa barang atau jasa",
+      "menggunakan barang orang lain untuk mendapatkan bantuan"
+    ],
+    "source": "jidict"
+  },
+  "a8b9eb425d": {
+    "meanings_id": [
+      "ringan; tidak berat; mudah bergerak dan tidak memberikan banyak perlawanan",
+      "tidak serius; minor; tidak penting; sepele",
+      "lembut; sederhana; mudah; ringan hati"
+    ],
+    "source": "jidict"
+  },
+  "9decc44f4e": {
+    "meanings_id": [
+      "hidangan kari yang berasal dari India, biasanya terbuat dari daging, sayuran, dan bumbu rempah yang dimasak dalam saus kental"
+    ],
+    "source": "jidict"
+  },
+  "6382448bd3": {
+    "meanings_id": [
+      "alat atau benda yang menunjukkan tanggal dan hari dalam satu bulan atau satu tahun yang dicetak di atas kertas",
+      "kalender",
+      "mesin untuk meratakan atau menghaluskan permukaan bahan"
+    ],
+    "source": "jidict"
+  },
+  "bcf12e002d": {
+    "meanings_id": [
+      "aliran air yang mengalir di permukaan tanah, biasanya mengarah ke laut atau danau",
+      "saluran air yang terbentuk secara alami, lebih kecil dari sungai",
+      "istilah yang digunakan untuk menyebut nama sungai dalam konteks geografis, seperti dalam nama \"Sungai ...\""
+    ],
+    "source": "jidict"
+  },
+  "bad3423a93": {
+    "meanings_id": [
+      "kecil dan menggemaskan",
+      "sangat dicintai"
+    ],
+    "source": "jidict"
+  },
+  "fdc787af58": {
+    "meanings_id": [
+      "Karakter yang berasal dari tulisan Tiongkok yang digunakan dalam bahasa Jepang dan bahasa lain di Asia Timur, biasanya memiliki bentuk yang kompleks dan makna tertentu",
+      "Setiap karakter tunggal yang mewakili konsep atau kata dalam bahasa Jepang dan Tiongkok, sering digunakan dalam penulisan kata dan nama",
+      "Tulisan yang termasuk dalam sistem penulisan kanji dalam bahasa Jepang, yang berasal dari karakter Tiongkok"
+    ],
+    "source": "jidict"
+  },
+  "22836046e2": {
+    "meanings_id": [
+      "Tanaman berkayu yang memiliki batang utama yang keras dan tidak mudah layu, dengan cabang-cabang yang bercabang banyak dan daun yang tumbuh dari cabang tersebut, biasanya berukuran besar dan dapat membentuk hutan atau rimba; pohon; tanaman keras; kayu; bahan bakar dari kayu"
+    ],
+    "source": "jidict"
+  },
+  "5d679a1af2": {
+    "meanings_id": [
+      "Warna yang menyerupai kulit lemon atau warna bunga kol; warna kuning"
+    ],
+    "source": "jidict"
+  },
+  "0b36c8d6c6": {
+    "meanings_id": [
+      "berwarna kuning",
+      "suara yang tinggi dan nyaring",
+      "(kiasan) suara yang keras dan mencolok"
+    ],
+    "source": "jidict"
+  },
+  "6030b50276": {
+    "meanings_id": [
+      "berhenti menyala atau berfungsi, seperti lampu, listrik, gas",
+      "berakhir atau selesai, seperti keadaan atau proses",
+      "meninggalkan tempat atau situasi",
+      "meninggal dunia"
+    ],
+    "source": "jidict"
+  },
+  "dc19a213cd": {
+    "meanings_id": [
+      "mendengar suara atau bunyi dengan indera pendengaran",
+      "bertanya atau meminta informasi kepada orang lain",
+      "mengikuti atau mematuhi nasihat, perintah, atau arahan",
+      "mencium aroma atau bau, termasuk mencicipi aroma tertentu"
+    ],
+    "source": "jidict"
+  },
+  "fa320a51ea": {
+    "meanings_id": [
+      "arah mata angin yang berada di sisi utara",
+      "wilayah di bagian utara suatu wilayah atau negara",
+      "singkatan untuk Korea Utara",
+      "angin yang bertiup dari arah utara"
+    ],
+    "source": "jidict"
+  },
+  "4fb1c0d758": {
+    "meanings_id": [
+      "Alat musik berdawai yang dimainkan dengan cara dipetik menggunakan jari atau pick, biasanya memiliki enam senar dan digunakan dalam musik Barat",
+      "alat musik berdawai yang dimainkan dengan cara dipetik atau dipukul, biasanya berbentuk tubuh kecil dan leher panjang"
+    ],
+    "source": "jidict"
+  },
+  "7d1cf1538b": {
+    "meanings_id": [
+      "Kotor, tidak bersih, dan menimbulkan rasa tidak nyaman atau jijik",
+      "Tidak tertata rapi dan berantakan",
+      "Tidak jujur atau berperilaku tidak terpuji",
+      "Bersifat pelit atau serakah"
+    ],
+    "source": "jidict"
+  },
+  "5620a00afc": {
+    "meanings_id": [
+      "Tempat yang menjual minuman seperti kopi dan teh serta makanan ringan seperti kue dan sandwich, biasanya berupa kedai kecil atau kafe"
+    ],
+    "source": "jidict"
+  },
+  "e101e41f54": {
+    "meanings_id": [
+      "Prangko yang ditempelkan pada surat atau paket sebagai bukti pembayaran biaya pengiriman",
+      "Sertifikat atau tanda yang menunjukkan keaslian atau kepemilikan barang dagangan"
+    ],
+    "source": "jidict"
+  },
+  "4fee5be397": {
+    "meanings_id": [
+      "Tiket yang dikeluarkan sebagai bukti pembayaran biaya perjalanan, masuk, atau layanan tertentu",
+      "Kartu atau lembar yang digunakan sebagai tanda pengesahan untuk mengakses fasilitas atau layanan tertentu",
+      "Surat pemberitahuan atau dokumen resmi yang diterima sebagai pemberitahuan atas pelanggaran lalu lintas atau pelanggaran hukum lainnya",
+      "Bukti hak atau kelayakan untuk mengikuti suatu acara, kompetisi, atau kegiatan tertentu"
+    ],
+    "source": "jidict"
+  },
+  "a94a4be08f": {
+    "meanings_id": [
+      "Hari yang telah berlalu sehari sebelum hari ini; hari kemarin",
+      "Waktu yang menunjukkan hari sebelumnya dalam konteks waktu yang telah lewat"
+    ],
+    "source": "jidict"
+  },
+  "8f81565ad7": {
+    "meanings_id": [
+      "angka sembilan"
+    ],
+    "source": "jidict"
+  },
+  "b4faf372f3": {
+    "meanings_id": [
+      "Daging dari sapi"
+    ],
+    "source": "jidict"
+  },
+  "797ae8d562": {
+    "meanings_id": [
+      "Cairan berwarna putih yang diperoleh dari susu sapi yang telah diperah dan diproses melalui pemanasan dan sterilisasi untuk dikonsumsi; susu sapi"
+    ],
+    "source": "jidict"
+  },
+  "0400a204bd": {
+    "meanings_id": [
+      "hari ini; hari yang sedang berlangsung atau hari saat ini",
+      "masa kini; periode waktu yang sedang berlangsung dalam kehidupan atau sejarah"
+    ],
+    "source": "jidict"
+  },
+  "85eb994887": {
+    "meanings_id": [
+      "Ruang di sekolah tempat berlangsungnya kegiatan belajar mengajar",
+      "Laboratorium atau ruang khusus yang digunakan untuk penelitian atau kegiatan akademik berdasarkan bidang studi tertentu",
+      "Sekolah kecil yang terdiri dari satu ruangan"
+    ],
+    "source": "jidict"
+  },
+  "976c4f7174": {
+    "meanings_id": [
+      "saudara kandung, yaitu anak laki-laki atau perempuan yang memiliki orang tua yang sama",
+      "saudara laki-laki",
+      "saudara ipar",
+      "teman dekat atau rekan sebaya yang akrab"
+    ],
+    "source": "jidict"
+  },
+  "ec4e1dfc87": {
+    "meanings_id": [
+      "Tahun yang telah berlalu sebelum tahun berjalan saat ini; tahun sebelumnya; tahun terakhir"
+    ],
+    "source": "jidict"
+  },
+  "d106dac023": {
+    "meanings_id": [
+      "Tidak menyukai atau merasa tidak suka terhadap sesuatu atau seseorang; merasa tidak nyaman atau tidak cocok",
+      "Kecenderungan atau sifat untuk tidak menyukai sesuatu",
+      "Perbedaan atau diskriminasi dalam perlakuan terhadap sesuatu atau seseorang"
+    ],
+    "source": "jidict"
+  },
+  "cf23f5fba1": {
+    "meanings_id": [
+      "mematikan atau memutus aliran listrik, suara, atau sambungan lain",
+      "membuka sesuatu yang tersegel atau tertutup",
+      "memulai sesuatu, seperti pekerjaan atau kegiatan",
+      "menetapkan batas waktu atau kuota untuk melakukan sesuatu"
+    ],
+    "source": "jidict"
+  },
+  "45fbcb8670": {
+    "meanings_id": [
+      "mengenakan pakaian dari bahu ke bawah; memakai pakaian",
+      "menanggung beban atau tanggung jawab tertentu",
+      "(secara figuratif) menanggung atau menerima sesuatu secara pribadi"
+    ],
+    "source": "jidict"
+  },
+  "36016e0c51": {
+    "meanings_id": [
+      "kilo-; 1000",
+      "singkatan dari kilogram atau kilogramme",
+      "singkatan dari kilometre atau kilometer",
+      "prefiks yang menunjukkan kelipatan 1024 atau 2^10"
+    ],
+    "source": "jidict"
+  },
+  "a59efa3057": {
+    "meanings_id": [
+      "Institusi keuangan yang menerima simpanan dari masyarakat dan memberikan pinjaman kepada pihak yang membutuhkan",
+      "Sistem atau mekanisme yang memungkinkan pertukaran dana yang tidak tersedia atau kurang dalam suatu masyarakat atau ekonomi"
+    ],
+    "source": "jidict"
+  },
+  "b00c4af0a2": {
+    "meanings_id": [
+      "Hari dalam seminggu yang jatuh pada hari kelima dari minggu kerja; Jumat"
+    ],
+    "source": "jidict"
+  },
+  "95ccaa32f5": {
+    "meanings_id": [
+      "glasir pada keramik",
+      "narkotika atau obat terlarang",
+      "suap kecil atau gratifikasi"
+    ],
+    "source": "jidict"
+  },
+  "6b454b895e": {
+    "meanings_id": [
+      "Buah yang berasal dari tanaman, biasanya berair, manis, dan dapat dimakan sebagai makanan penutup atau camilan",
+      "Makanan ringan yang dibuat dari buah-buahan segar atau olahan yang dikemas dalam bentuk potongan, jus, atau manisan",
+      "Secara umum, segala jenis hasil dari tanaman yang berbuah dan dikonsumsi manusia"
+    ],
+    "source": "jidict"
+  },
+  "a123a147d7": {
+    "meanings_id": [
+      "rasa atau selera dalam hal makanan dan minuman",
+      "bentuk atau jenis tertentu, seperti kategori atau tipe"
+    ],
+    "source": "jidict"
+  },
+  "9dd0572f05": {
+    "meanings_id": [
+      "Alas kaki yang terbuat dari bahan seperti kulit, karet, atau kain, yang dipakai untuk melindungi dan menutupi kaki saat berjalan atau berdiri"
+    ],
+    "source": "jidict"
+  },
+  "20a1278928": {
+    "meanings_id": [
+      "Pakaian yang dikenakan di bagian kaki, biasanya menutupi dari pergelangan kaki hingga kaki bagian bawah, berfungsi untuk melindungi, menjaga kehangatan, dan sebagai aksesoris"
+    ],
+    "source": "jidict"
+  },
+  "b55dd305d1": {
+    "meanings_id": [
+      "negara; wilayah yang diatur oleh pemerintahan tertentu; wilayah geografis yang memiliki identitas politik dan administratif; tanah atau wilayah yang menjadi tempat tinggal suatu bangsa atau masyarakat; daerah administratif yang terdiri dari beberapa kabupaten atau wilayah administratif lainnya dalam suatu negara; bumi atau tanah secara umum"
+    ],
+    "source": "jidict"
+  },
+  "eec0f93991": {
+    "meanings_id": [
+      "kondisi udara yang tertutup awan sehingga langit tampak berawan; cuaca berawan",
+      "kabut atau embun yang menutupi permukaan seperti cermin atau kaca sehingga tampak buram",
+      "suasana hati yang suram atau murung; perasaan sedih atau putus asa"
+    ],
+    "source": "jidict"
+  },
+  "c34fdb6092": {
+    "meanings_id": [
+      "menjadi berawan atau tertutup awan sehingga langit tampak gelap atau suram; menjadi mendung",
+      "menjadi berembun atau berkabut sehingga tampak kabur atau tidak jelas",
+      "menunjukkan suasana hati yang murung, sedih, atau tidak ceria",
+      "tampak sedikit menunduk, biasanya digunakan untuk menggambarkan ekspresi wajah yang menunjukkan kesedihan atau duka"
+    ],
+    "source": "jidict"
+  },
+  "01a0587b49": {
+    "meanings_id": [
+      "gelap; tidak memiliki cahaya yang cukup sehingga sulit melihat sesuatu",
+      "suram; suasana hati yang tidak ceria atau penuh kekelaman emosional",
+      "berwarna gelap; memiliki warna yang tidak cerah atau kusam"
+    ],
+    "source": "jidict"
+  },
+  "72c04ce067": {
+    "meanings_id": [
+      "Kelas atau tingkat dalam sistem sosial, pendidikan, atau organisasi",
+      "Kelompok siswa yang belajar bersama dalam satu ruang kelas"
+    ],
+    "source": "jidict"
+  },
+  "5538df2bce": {
+    "meanings_id": [
+      "satuan ukuran berat yang setara dengan satu gram",
+      "satuan pengukuran massa yang umum digunakan dalam ilmu pengetahuan dan perdagangan",
+      "satuan yang digunakan untuk mengukur berat benda kecil, seperti koin atau bahan makanan"
+    ],
+    "source": "jidict"
+  },
+  "2e2abd26ca": {
+    "meanings_id": [
+      "datang ke tempat tertentu secara fisik atau waktu tertentu; mendekat atau tiba di suatu lokasi atau waktu",
+      "kembali ke tempat asal setelah melakukan suatu kegiatan; melakukan sesuatu dan kemudian kembali",
+      "menjadi, berkembang, atau berlanjut; mengalami perubahan menjadi keadaan tertentu",
+      "berasal dari atau disebabkan oleh sesuatu; memiliki sumber atau asal-usul tertentu"
+    ],
+    "source": "jidict"
+  },
+  "d6b85573f3": {
+    "meanings_id": [
+      "Roda yang berfungsi sebagai bagian utama dari kendaraan untuk menggerakkan dan menyeimbangkan kendaraan tersebut",
+      "Kendaraan bermotor yang menggunakan roda sebagai alat penggerak utama, seperti mobil",
+      "Kendaraan yang digerakkan secara manual atau dengan tenaga mesin yang memiliki roda"
+    ],
+    "source": "jidict"
+  },
+  "3c32cfb08a": {
+    "meanings_id": [
+      "Warna yang sangat gelap dan tidak bercahaya, seperti warna karbon, burung gagak, atau kain hitam",
+      "Batu akik yang berwarna hitam pekat",
+      "Istilah untuk orang yang bersalah atau merasa bersalah"
+    ],
+    "source": "jidict"
+  },
+  "5e5300cf62": {
+    "meanings_id": [
+      "berwarna hitam; memiliki warna yang menyerupai warna hitam",
+      "berwarna gelap, seperti kulit yang terbakar matahari",
+      "mencurigakan, berhubungan dengan kegiatan ilegal atau kejahatan",
+      "kotor dan berdebu, berwarna gelap karena kotoran"
+    ],
+    "source": "jidict"
+  },
+  "e1634cb3e9": {
+    "meanings_id": [
+      "Petugas kepolisian yang bertugas menjaga keamanan dan ketertiban umum; polisi; anggota kepolisian"
+    ],
+    "source": "jidict"
+  },
+  "9c1d724a61": {
+    "meanings_id": [
+      "Waktu pagi hari ini",
+      "Frasa yang digunakan untuk menyebut waktu pagi hari pada hari yang sama dengan saat berbicara atau menulis"
+    ],
+    "source": "jidict"
+  },
+  "19f270c68f": {
+    "meanings_id": [
+      "Menghapus atau menghilangkan sesuatu secara fisik atau visual",
+      "Mematikan atau memutus aliran listrik, gas, atau sumber energi lain dari alat atau perangkat",
+      "Memadamkan api, cahaya, atau nyala dari sumber yang menyala",
+      "Secara kiasan, membunuh atau mengakhiri keberadaan seseorang atau sesuatu secara figuratif"
+    ],
+    "source": "jidict"
+  },
+  "dd34250740": {
+    "meanings_id": [
+      "cukup baik, memuaskan, atau layak",
+      "menyatakan bahwa sesuatu sudah cukup atau tidak perlu lagi",
+      "dalam konteks arsitektur, merujuk pada konstruksi atau arsitektur"
+    ],
+    "source": "jidict"
+  },
+  "2eb252da72": {
+    "meanings_id": [
+      "Peristiwa atau keadaan di mana dua orang secara resmi hidup bersama sebagai pasangan suami istri; pernikahan",
+      "Hubungan resmi yang mengikat dua orang sebagai pasangan suami istri melalui upacara atau persetujuan hukum"
+    ],
+    "source": "jidict"
+  },
+  "04e80a2ba1": {
+    "meanings_id": [
+      "Hari dalam seminggu yang mengikuti hari Minggu dan biasanya dianggap sebagai hari kerja pertama dalam minggu"
+    ],
+    "source": "jidict"
+  },
+  "2e1642b248": {
+    "meanings_id": [
+      "Pintu utama yang terletak di bagian depan rumah yang berfungsi sebagai akses masuk dan keluar",
+      "Ruang atau area di dekat pintu depan yang digunakan sebagai tempat menyambut tamu atau sebagai area transisi dari luar ke dalam rumah",
+      "Kata dalam bahasa Jepang yang merujuk pada bagian depan rumah yang berfungsi sebagai pintu masuk utama"
+    ],
+    "source": "jidict"
+  },
+  "442c4aa1ca": {
+    "meanings_id": [
+      "Kondisi aktif, penuh semangat, dan energik pada seseorang; menunjukkan keceriaan dan vitalitas",
+      "Keadaan sehat dan bugar secara fisik maupun mental",
+      "Perilaku atau suasana yang mencerminkan semangat dan kehidupan yang tinggi"
+    ],
+    "source": "jidict"
+  },
+  "47c1fdbe2f": {
+    "meanings_id": [
+      "angka yang mengikuti angka empat dan mendahului angka enam dalam sistem bilangan"
+    ],
+    "source": "jidict"
+  },
+  "05cf590971": {
+    "meanings_id": [
+      "Tempat umum yang berupa area terbuka yang biasanya dilengkapi dengan taman, fasilitas rekreasi, dan tempat bermain bagi anak-anak, yang dirancang untuk digunakan masyarakat sebagai tempat bersantai dan beraktivitas di luar ruangan",
+      "Wilayah luas yang dilindungi secara alami, meliputi kawasan pegunungan, sungai, hutan, dan laut, yang dipertahankan keasliannya demi konservasi alam dan keanekaragaman hayati"
+    ],
+    "source": "jidict"
+  },
+  "8699b8bec2": {
+    "meanings_id": [
+      "Tempat di jalan di mana dua atau lebih jalan bertemu dan membentuk persimpangan",
+      "Titik pertemuan jalur lalu lintas yang memungkinkan peralihan arah kendaraan dan pejalan kaki",
+      "Area di persimpangan jalan yang biasanya dilengkapi dengan marka dan rambu lalu lintas untuk mengatur pergerakan"
+    ],
+    "source": "jidict"
+  },
+  "1288e600be": {
+    "meanings_id": [
+      "Minuman yang dibuat dari daun teh yang telah melalui proses fermentasi sehingga berwarna hitam pekat dan memiliki rasa khas; teh hitam"
+    ],
+    "source": "jidict"
+  },
+  "402eb0d21f": {
+    "meanings_id": [
+      "Kantor polisi kecil yang terletak di lingkungan tertentu dan digunakan sebagai pos pengawasan serta pelayanan masyarakat",
+      "Bentuk perubahan atau pergantian secara bergantian, seperti dalam arus listrik atau proses bergiliran"
+    ],
+    "source": "jidict"
+  },
+  "d890e45616": {
+    "meanings_id": [
+      "pendapat, pandangan, atau sikap yang diungkapkan secara lisan; opini",
+      "bunyi atau getaran yang dapat didengar",
+      "rasa atau sensasi yang dirasakan sebagai tanda kedatangan sesuatu",
+      "suara atau nada yang terdengar sebagai indikator atau isyarat"
+    ],
+    "source": "jidict"
+  },
+  "c552e79d34": {
+    "meanings_id": [
+      "Jaket atau pakaian luar yang dikenakan di atas pakaian lain untuk melindungi dari dingin, hujan, atau cuaca buruk",
+      "jas atau mantel yang dikenakan di luar sebagai pelindung dari cuaca dingin atau hujan",
+      "lapisan pelindung atau penutup yang diterapkan pada permukaan sesuatu",
+      "pakaian luar yang biasanya longgar dan digunakan untuk melindungi tubuh dari cuaca"
+    ],
+    "source": "jidict"
+  },
+  "67126059f1": {
+    "meanings_id": [
+      "Minuman berwarna gelap dan memiliki rasa dan aroma khas yang unik, dibuat dari biji kopi yang dipanggang dan digiling, kemudian diseduh dengan air panas atau dingin",
+      "Minuman yang biasanya dikonsumsi untuk menyegarkan diri dan meningkatkan kewaspadaan"
+    ],
+    "source": "jidict"
+  },
+  "05123676c2": {
+    "meanings_id": [
+      "tempat di dekat pembicara atau tempat yang sedang dibicarakan",
+      "bagian dari ruang yang sedang digunakan atau menjadi fokus perhatian",
+      "saat ini atau keadaan saat ini",
+      "periode waktu yang relatif singkat yang sedang berlangsung"
+    ],
+    "source": "jidict"
+  },
+  "9a7c962266": {
+    "meanings_id": [
+      "Waktu setelah tengah hari hingga malam hari; periode waktu mulai dari sekitar pukul 12.00 siang sampai menjelang malam; waktu sore hari",
+      "Kata benda dan kata keterangan yang digunakan untuk menyatakan waktu tersebut"
+    ],
+    "source": "jidict"
+  },
+  "f114f6f499": {
+    "meanings_id": [
+      "Hari ke sembilan dalam satu bulan kalender",
+      "Periode selama sembilan hari"
+    ],
+    "source": "jidict"
+  },
+  "cff3c57405": {
+    "meanings_id": [
+      "angka sembilan",
+      "usia sembilan tahun",
+      "waktu sekitar pukul dua belas siang menurut sistem waktu lama yang digunakan di masa lalu"
+    ],
+    "source": "jidict"
+  },
+  "c92dbe626a": {
+    "meanings_id": [
+      "Waktu antara tengah malam hingga sebelum tengah hari; pagi hari; waktu sebelum siang hari",
+      "Sebutan untuk periode waktu dari pukul 12:00 dini hari sampai pukul 12:00 siang"
+    ],
+    "source": "jidict"
+  },
+  "d5d8c608aa": {
+    "meanings_id": [
+      "menjawab atau memberi tanggapan terhadap pertanyaan, permintaan, atau pernyataan orang lain",
+      "membalas atau memberi jawaban terhadap sesuatu yang dikatakan atau diajukan",
+      "menanggapi atau bereaksi terhadap rangsangan atau panggilan dari orang lain"
+    ],
+    "source": "jidict"
+  },
+  "e9e492c68a": {
+    "meanings_id": [
+      "Kata yang digunakan untuk merujuk kepada arah yang dekat dengan diri sendiri atau yang menunjukkan pilihan yang paling mendekati diri sendiri di antara dua atau lebih opsi",
+      "Kata yang digunakan untuk menunjukkan sesuatu yang baru saja disebutkan dan menjadi pusat pembicaraan",
+      "Kata yang digunakan untuk menyebut diri sendiri (pihak yang berbicara) atau orang yang diajak bicara, dengan rasa hormat",
+      "Kata yang digunakan untuk menunjukkan arah ke tempat atau orang yang berada di depan atau di hadapan pembicara dan pendengar"
+    ],
+    "source": "jidict"
+  },
+  "be9b8bcb5e": {
+    "meanings_id": [
+      "kata yang digunakan untuk menunjuk arah dekat dengan diri sendiri atau pihak pembicara",
+      "kata yang digunakan untuk memilih atau menunjukkan sesuatu yang lebih dekat atau sesuai dengan diri sendiri dibandingkan yang lain",
+      "kata yang merujuk pada pihak sebelah kiri atau bagian yang dekat dengan diri sendiri dalam konteks tertentu",
+      "kata yang digunakan untuk menyatakan sesuatu yang berkaitan dengan diri sendiri atau dalam konteks percakapan sehari-hari"
+    ],
+    "source": "jidict"
+  },
+  "2da7034c1e": {
+    "meanings_id": [
+      "wadah berbentuk tabung yang digunakan untuk minum air atau cairan lain",
+      "gelas atau wadah kecil dari kaca, plastik, atau bahan lain yang digunakan untuk minum; tumbler",
+      "(slang) petugas polisi; cop (polisi)"
+    ],
+    "source": "jidict"
+  },
+  "0020b9ee4e": {
+    "meanings_id": [
+      "Tahun berjalan yang sedang berlangsung saat ini; tahun kalender yang dimulai dari Januari dan berakhir di Desember; tahun ini; tahun yang sedang berlangsung"
+    ],
+    "source": "jidict"
+  },
+  "491cfa69be": {
+    "meanings_id": [
+      "Kata atau rangkaian kata yang digunakan untuk mengungkapkan pikiran, perasaan, atau informasi secara lisan maupun tertulis dalam suatu bahasa atau dialek; unit bahasa yang bermakna dan dapat diucapkan atau dituliskan",
+      "Cara berbicara atau gaya berbahasa",
+      "Peristiwa atau pengalaman yang dijadikan bahan komunikasi atau ekspresi dalam bahasa",
+      "Proses belajar atau memperoleh kemampuan berbahasa"
+    ],
+    "source": "jidict"
+  },
+  "1f4bb6e503": {
+    "meanings_id": [
+      "Anak-anak yang belum mencapai usia dewasa; orang yang masih dalam masa kanak-kanak",
+      "Anak yang belum mampu berpikir dan bertindak secara matang",
+      "Anak yang belum mencapai usia remaja",
+      "Istilah umum untuk menyebut anak kecil atau anak yang masih dalam masa pertumbuhan"
+    ],
+    "source": "jidict"
+  },
+  "bd3a2ad2ad": {
+    "meanings_id": [
+      "Kata penunjuk yang digunakan untuk menunjukkan sesuatu yang dekat dengan pembicara atau yang sedang dibicarakan"
+    ],
+    "source": "jidict"
+  },
+  "a2694d259e": {
+    "meanings_id": [
+      "Nasi yang telah dimasak dan biasanya dikonsumsi sebagai makanan pokok"
+    ],
+    "source": "jidict"
+  },
+  "61994485cb": {
+    "meanings_id": [
+      "merasa bingung, tidak tahu harus berbuat apa dan merasa terbebani secara emosional",
+      "merasa terganggu atau terganggu karena sesuatu yang tidak menyenangkan",
+      "mengalami kesulitan keuangan atau keadaan yang sulit secara ekonomi"
+    ],
+    "source": "jidict"
+  },
+  "4a11eb5fb4": {
+    "meanings_id": [
+      "Ungkapan yang digunakan untuk menyatakan permintaan maaf secara sopan dan tulus",
+      "Kata yang diucapkan untuk mengungkapkan penyesalan atas kesalahan atau ketidaknyamanan yang telah dilakukan",
+      "Frasa yang digunakan untuk meminta pengertian dan maaf dari orang lain atas suatu kekeliruan atau kesalahan"
+    ],
+    "source": "jidict"
+  },
+  "6313cc9cb5": {
+    "meanings_id": [
+      "kata tunjuk untuk menunjukkan sesuatu yang dekat dengan pembicara",
+      "kata yang digunakan untuk menarik perhatian lawan bicara",
+      "kata seru untuk mengekspresikan keheranan atau ketidakpercayaan"
+    ],
+    "source": "jidict"
+  },
+  "7a27eadef1": {
+    "meanings_id": [
+      "Periode waktu yang berlangsung dari hari Senin hingga hari Minggu dalam satu minggu kalender",
+      "Waktu selama tujuh hari yang sedang berlangsung atau akan datang",
+      "Masa tertentu dalam minggu saat kegiatan tertentu dilakukan atau direncanakan"
+    ],
+    "source": "jidict"
+  },
+  "e1978f90df": {
+    "meanings_id": [
+      "Kata yang digunakan untuk menunjukkan sesuatu yang mirip atau sesuai dengan apa yang dibicarakan",
+      "Mengacu pada sesuatu yang dianggap sebagai contoh atau gambaran dari sesuatu yang lebih besar atau umum",
+      "Menunjukkan tingkat atau ukuran yang besar dari sesuatu yang sedang dibahas",
+      "jenis ini; seperti ini; demikian"
+    ],
+    "source": "jidict"
+  },
+  "0a65b39cf7": {
+    "meanings_id": [
+      "salam siang saat bertemu dan bertamu"
+    ],
+    "source": "jidict"
+  },
+  "eb1c9a5df9": {
+    "meanings_id": [
+      "waktu malam hari ini"
+    ],
+    "source": "jidict"
+  },
+  "6c0551dd8a": {
+    "meanings_id": [
+      "salam malam saat bertemu dan berkunjung"
+    ],
+    "source": "jidict"
+  },
+  "7ba7ba2434": {
+    "meanings_id": [
+      "ayo; mari; cepatlah",
+      "baiklah; siapa yang tahu; saya tidak tahu...; uh; hmm",
+      "baiklah sekarang; mari kita lihat; itu dia; baiklah",
+      "tentang itu; kamu lihat"
+    ],
+    "source": "jidict"
+  },
+  "a96e3a2b33": {
+    "meanings_id": [
+      "tempat untuk menyimpan uang yang biasanya berbentuk dompet kecil yang dapat dibawa ke saku atau tas",
+      "uang yang tersedia untuk digunakan",
+      "alat atau wadah untuk menyimpan uang secara fisik, biasanya terbuat dari kulit atau bahan lain dan dilengkapi dengan kantong atau tempat penyimpanan uang"
+    ],
+    "source": "jidict"
+  },
+  "dbd7cd319c": {
+    "meanings_id": [
+      "hewan bertulang belakang yang hidup di air, memiliki tubuh yang biasanya dilapisi sisik dan berfungsi sebagai makhluk yang berenang dan mencari makan di dalam air",
+      "makhluk hidup yang termasuk dalam kelas ikan, banyak digunakan sebagai sumber makanan manusia"
+    ],
+    "source": "jidict"
+  },
+  "20fcc4f54f": {
+    "meanings_id": [
+      "bagian paling depan atau paling awal dari sesuatu; ujung depan; ujung; ujung runcing dari sesuatu yang panjang; bagian yang mengarah ke luar atau ke depan; bagian yang akan datang atau yang akan dicapai di masa depan; tempat tujuan atau lokasi akhir; pihak lain dalam suatu hubungan atau perjanjian; posisi yang lebih dulu atau lebih utama dalam urutan waktu atau ruang; kondisi atau situasi sebelumnya; posisi atau kedudukan yang lebih dulu; bagian depan dari sebuah garis atau rangkaian; arah yang mengarah ke depan; masa yang akan datang; masa depan; pihak yang dihadapi atau lawan dalam suatu interaksi; bagian yang mengarah ke bagian lain; bagian paling depan dari sebuah garis atau barisan"
+    ],
+    "source": "jidict"
+  },
+  "4c39babf5f": {
+    "meanings_id": [
+      "(untuk bunga) mekar atau terbuka dari kuncupnya"
+    ],
+    "source": "jidict"
+  },
+  "c10cb3070d": {
+    "meanings_id": [
+      "Kegiatan menulis karangan atau teks naratif, seperti esai atau cerita, sebagai latihan atau untuk menunjukkan kemampuan menulis",
+      "Tulisan formal yang dibuat dengan tujuan tertentu, biasanya tidak mengandung makna mendalam atau pribadi"
+    ],
+    "source": "jidict"
+  },
+  "4e2aefb855": {
+    "meanings_id": [
+      "menyinari atau memancarkan cahaya dari sumbernya",
+      "tampak atau terlihat; muncul di permukaan atau bagian luar",
+      "berwarna atau berwarna kecoklatan karena pengaruh tertentu",
+      "naiknya permukaan air atau arus masuknya air ke suatu tempat"
+    ],
+    "source": "jidict"
+  },
+  "a371cc6a54": {
+    "meanings_id": [
+      "Majalah atau surat kabar yang diterbitkan secara berkala dan berisi artikel, gambar, serta foto tentang berbagai topik",
+      "Kumpulan tulisan dan gambar yang diterbitkan secara rutin dan biasanya berisi berita, artikel, iklan, dan hiburan",
+      "Media cetak yang memuat berbagai informasi dan hiburan yang diterbitkan secara berkala"
+    ],
+    "source": "jidict"
+  },
+  "8af5030b7a": {
+    "meanings_id": [
+      "Gula pasir yang digunakan sebagai bahan makanan dan minuman, biasanya berasal dari tebu atau bit"
+    ],
+    "source": "jidict"
+  },
+  "688bc67044": {
+    "meanings_id": [
+      "Merujuk pada suhu udara atau lingkungan yang rendah sehingga terasa dingin bagi tubuh",
+      "Digunakan untuk menggambarkan sesuatu yang membosankan, tidak menarik, atau tidak menyenangkan"
+    ],
+    "source": "jidict"
+  },
+  "0a1f511640": {
+    "meanings_id": [
+      "Ucapan selamat tinggal yang diucapkan saat berpisah"
+    ],
+    "source": "jidict"
+  },
+  "45c705d5b2": {
+    "meanings_id": [
+      "Tahun setelah tahun berikutnya dari tahun yang sedang dibicarakan; tahun yang dua tahun setelah tahun saat ini; tahun setelah tahun depan"
+    ],
+    "source": "jidict"
+  },
+  "5cb07674a3": {
+    "meanings_id": [
+      "angka tiga",
+      "angka yang menunjukkan jumlah tiga",
+      "istilah untuk menyebut angka tiga dalam sistem bilangan",
+      "dalam konteks musik tradisional Jepang, salah satu dari tiga senar pada alat musik shamisen yang menghasilkan nada tertinggi dan paling halus"
+    ],
+    "source": "jidict"
+  },
+  "e2695084c9": {
+    "meanings_id": [
+      "berjalan-jalan secara santai tanpa rencana tertentu, biasanya untuk bersenang-senang atau bersantai"
+    ],
+    "source": "jidict"
+  },
+  "da4b805e0b": {
+    "meanings_id": [
+      "angka empat"
+    ],
+    "source": "jidict"
+  },
+  "b366a3d677": {
+    "meanings_id": [
+      "Garam dapur yang diperoleh melalui proses pemurnian dari natrium klorida, berwarna putih seperti salju, dengan rasa asin; digunakan sebagai bumbu dan bahan pengawet makanan; dalam konteks budaya Jepang, juga digunakan untuk keperluan penyucian",
+      "Tingkat keasinan dalam rasa makanan atau minuman",
+      "Kesulitan, penderitaan, atau kerja keras yang berat",
+      "Rasa asin"
+    ],
+    "source": "jidict"
+  },
+  "2c41aedcba": {
+    "meanings_id": [
+      "Kata penghubung yang digunakan untuk menyatakan kontras atau pertentangan antara dua bagian kalimat",
+      "Ungkapan yang menunjukkan bahwa pernyataan berikutnya bertentangan atau berbeda dari apa yang telah disebutkan sebelumnya",
+      "Kata yang digunakan untuk menyampaikan penyanggahan atau penolakan terhadap pernyataan sebelumnya"
+    ],
+    "source": "jidict"
+  },
+  "d5c916ca85": {
+    "meanings_id": [
+      "Saat atau kesempatan tertentu yang bebas dari kewajiban; waktu luang",
+      "Saat yang telah ditetapkan secara khusus; waktu yang telah ditentukan"
+    ],
+    "source": "jidict"
+  },
+  "573bc15b1d": {
+    "meanings_id": [
+      "pekerjaan atau tugas yang harus diselesaikan",
+      "pekerjaan yang dilakukan di bidang produksi makanan atau minuman",
+      "usaha atau kegiatan yang memerlukan tenaga dan keahlian tertentu"
+    ],
+    "source": "jidict"
+  },
+  "8ec35978bd": {
+    "meanings_id": [
+      "Kumpulan kata-kata tertulis yang berfungsi sebagai referensi untuk mengetahui arti, ejaan, pelafalan, dan penggunaan kata dalam bahasa tertentu; kamus; leksikon",
+      "Data atau perangkat lunak yang berisi informasi tentang hubungan antara huruf kana dan kanji untuk memudahkan konversi tulisan dalam bahasa Jepang",
+      "Konsep mental atau pengetahuan yang berisi makna dan penggunaan kata-kata yang ada dalam pikiran manusia"
+    ],
+    "source": "jidict"
+  },
+  "178469ba7a": {
+    "meanings_id": [
+      "tenang dan tidak berisik; tidak ada suara atau kebisingan",
+      "tidak terburu-buru atau lambat dalam melakukan sesuatu",
+      "damai dan tenteram; tidak ada gangguan atau keributan"
+    ],
+    "source": "jidict"
+  },
+  "dd36cae3a9": {
+    "meanings_id": [
+      "bagian bawah dari sesuatu; dasar atau dasar dari suatu benda",
+      "setelah waktu atau kejadian tertentu; segera setelah"
+    ],
+    "source": "jidict"
+  },
+  "988db98632": {
+    "meanings_id": [
+      "angka tujuh",
+      "awalan untuk menyatakan angka heptad atau tujuh bagian"
+    ],
+    "source": "jidict"
+  },
+  "2c5c99977c": {
+    "meanings_id": [
+      "tindakan mengajukan pertanyaan atau permintaan informasi kepada orang lain; perbuatan bertanya",
+      "pertanyaan atau permintaan informasi yang diajukan; pertanyaan; inquiry"
+    ],
+    "source": "jidict"
+  },
+  "ebf194a316": {
+    "meanings_id": [
+      "Kendaraan roda dua yang digerakkan dengan mengayuh pedal yang dikayuh oleh pengendara untuk menggerakkan roda",
+      "Alat transportasi yang didorong oleh tenaga manusia dengan mengayuh pedal, biasanya digunakan untuk perjalanan jarak pendek"
+    ],
+    "source": "jidict"
+  },
+  "78fd1a0e8a": {
+    "meanings_id": [
+      "Kendaraan bermotor yang berfungsi untuk mengangkut penumpang di jalan raya; mobil; mobil penumpang; kendaraan bermotor yang didorong oleh mesin dan digunakan untuk transportasi pribadi"
+    ],
+    "source": "jidict"
+  },
+  "ec6fd2f845": {
+    "meanings_id": [
+      "Mati; berhenti berfungsi sebagai makhluk hidup, termasuk berhenti bernafas, berhenti detak jantung, dan berhenti aktivitas otak; meninggal dunia; kehilangan kehidupan",
+      "Kehilangan semangat, vitalitas, atau energi; tampak seperti tidak bernyawa atau tidak bersemangat",
+      "Berhenti atau tidak berlanjut; tidak berlangsung lagi; selesai; tidak aktif; berhenti beroperasi atau berfungsi"
+    ],
+    "source": "jidict"
+  },
+  "6156bfb418": {
+    "meanings_id": [
+      "Buku yang berisi daftar dan penjelasan tentang karakter kanji atau huruf dalam suatu bahasa, biasanya digunakan sebagai referensi untuk membaca dan menulis",
+      "Kamus yang memuat penjelasan tentang karakter huruf atau kanji, termasuk arti dan cara pembacaan",
+      "Sebuah buku referensi yang berfungsi sebagai panduan untuk mengenali, membaca, dan memahami karakter tulisan dalam bahasa tertentu"
+    ],
+    "source": "jidict"
+  },
+  "995a632b12": {
+    "meanings_id": [
+      "Diri sendiri, individu yang menjadi subjek pembicaraan atau pemikiran; orang yang merujuk pada dirinya sendiri; aku atau saya; kamu atau dirimu dalam konteks tertentu",
+      "Dalam konteks refleksi diri atau pemikiran pribadi, merujuk pada identitas atau keberadaan diri sendiri",
+      "Dalam penggunaan informal atau percakapan, dapat merujuk pada orang yang sedang berbicara atau orang yang dikenali secara dekat"
+    ],
+    "source": "jidict"
+  },
+  "01420cdf0f": {
+    "meanings_id": [
+      "tertutup rapat; tidak terbuka",
+      "tertutup rapat (pada pintu, jendela, atau benda lain)",
+      "terkunci",
+      "mengencang atau mengencangkan"
+    ],
+    "source": "jidict"
+  },
+  "8e6c15bef9": {
+    "meanings_id": [
+      "mengenakan (misalnya dasi, sabuk) dengan mengikatnya di sekitar tubuh",
+      "menjumlahkan atau menghitung total dari sejumlah angka",
+      "bersikap ketat atau disiplin terhadap sesuatu atau seseorang",
+      "menghemat atau mengurangi pengeluaran"
+    ],
+    "source": "jidict"
+  },
+  "95827b08e3": {
+    "meanings_id": [
+      "menutup atau mengamankan sesuatu agar tidak terbuka lagi",
+      "mengencangkan atau menutup bagian dari sesuatu agar tidak terbuka",
+      "melakukan tindakan menutup sesuatu secara aktif"
+    ],
+    "source": "jidict"
+  },
+  "091c8c0e07": {
+    "meanings_id": [
+      "Partikel dalam bahasa Jepang yang digunakan sebagai bentuk singkat dari \"ja\" untuk mengakhiri percakapan atau menyatakan penegasan secara santai",
+      "maka; baiklah; jadi; baiklah jika demikian",
+      "adalah; merupakan; menjadi"
+    ],
+    "source": "jidict"
+  },
+  "5101640e7e": {
+    "meanings_id": [
+      "Gambar yang diambil dengan kamera sebagai hasil dari merekam cahaya dan bayangan pada permukaan tertentu; foto; potret",
+      "Film atau karya sinematik yang dibuat dari rangkaian gambar bergerak yang diproyeksikan secara berurutan untuk menampilkan gerakan; film; movie"
+    ],
+    "source": "jidict"
+  },
+  "f71424e3ff": {
+    "meanings_id": [
+      "Kemeja berlengan panjang atau pendek yang dikenakan di bagian atas tubuh, biasanya terbuat dari kain ringan dan digunakan sebagai pakaian sehari-hari",
+      "Pakaian atasan yang dikenakan di bagian atas tubuh, biasanya berkerah dan memiliki kancing di bagian depan, seperti kemeja atau blouse",
+      "Kaos lengan pendek atau tanpa lengan yang dikenakan di bagian atas tubuh, biasanya sebagai pakaian dalam atau sebagai pakaian luar; singlet; kaos oblong"
+    ],
+    "source": "jidict"
+  },
+  "d9c88143a2": {
+    "meanings_id": [
+      "Proses membasuh tubuh dengan menyemprotkan air dari alat tersebut",
+      "shower; perangkat atau fasilitas yang menyemprotkan air untuk mandi"
+    ],
+    "source": "jidict"
+  },
+  "db9f5d4422": {
+    "meanings_id": [
+      "angka sepuluh",
+      "angka yang mengikuti angka sembilan dan sebelum angka sebelas",
+      "usia sepuluh tahun"
+    ],
+    "source": "jidict"
+  },
+  "5bae559507": {
+    "meanings_id": [
+      "kegiatan mengajar atau belajar yang dilakukan di kelas atau dalam rangka pembelajaran"
+    ],
+    "source": "jidict"
+  },
+  "4daa103d7d": {
+    "meanings_id": [
+      "pekerjaan rumah yang diberikan kepada pelajar untuk diselesaikan di luar jam pelajaran; tugas yang harus dikerjakan di rumah",
+      "masalah yang belum terselesaikan atau perlu penyelesaian di kemudian hari; masalah yang masih terbuka atau belum selesai"
+    ],
+    "source": "jidict"
+  },
+  "1763fc412a": {
+    "meanings_id": [
+      "Kemampuan atau keahlian dalam melakukan sesuatu secara terampil dan efektif; keahlian; kecakapan; kemampuan yang menunjukkan tingkat keterampilan tinggi dalam suatu bidang",
+      "Pujian terhadap seseorang yang menunjukkan bahwa orang tersebut pandai atau mahir dalam melakukan sesuatu",
+      "(Dalam konteks tertentu) penggunaan kata ini untuk menyatakan kemahiran atau kecakapan dalam berbuat sesuatu"
+    ],
+    "source": "jidict"
+  },
+  "50525927ee": {
+    "meanings_id": [
+      "Kuat secara fisik dan tidak mudah sakit; sehat dan bugar; tahan lama dan tidak mudah rusak atau pecah; kokoh; tahan banting; solid"
+    ],
+    "source": "jidict"
+  },
+  "dcc87a37fb": {
+    "meanings_id": [
+      "Ruang atau bangunan yang digunakan untuk makan bersama, seperti ruang makan di sekolah, kantor, atau tempat umum lainnya",
+      "Tempat usaha yang menyediakan makanan dan minuman untuk dikonsumsi di tempat",
+      "Tempat makan yang berfungsi sebagai tempat berkumpul dan bersosialisasi sambil menikmati makanan"
+    ],
+    "source": "jidict"
+  },
+  "1fcb2fece8": {
+    "meanings_id": [
+      "merasakan atau menyadari sesuatu secara langsung",
+      "memahami atau mengerti secara mendalam",
+      "mengenal atau akrab dengan seseorang atau sesuatu",
+      "mengalami atau melewati suatu pengalaman"
+    ],
+    "source": "jidict"
+  },
+  "98eace7008": {
+    "meanings_id": [
+      "warna putih; warna yang paling cerah; warna salju atau garam",
+      "keadaan tidak bersalah; orang yang tidak bersalah",
+      "ruang kosong tanpa tulisan atau gambar",
+      "batu go putih dalam permainan mahjong"
+    ],
+    "source": "jidict"
+  },
+  "8997f64f52": {
+    "meanings_id": [
+      "berwarna putih",
+      "tidak ternoda, bersih dari noda atau kotoran",
+      "berwarna putih secara umum, tidak berwarna lain"
+    ],
+    "source": "jidict"
+  },
+  "b8317395af": {
+    "meanings_id": [
+      "Koran yang berisi berita terbaru, artikel, dan informasi lain yang dicetak di atas kertas besar secara berkala",
+      "Kertas yang digunakan untuk mencetak koran",
+      "Media penyebaran berita dan informasi secara berkala melalui media cetak maupun daring"
+    ],
+    "source": "jidict"
+  },
+  "44d9d70862": {
+    "meanings_id": [
+      "Hari ketiga dalam minggu menurut kalender internasional",
+      "Hari kerja tengah minggu yang biasanya jatuh pada hari Rabu",
+      "Hari Rabu"
+    ],
+    "source": "jidict"
+  },
+  "e82727193e": {
+    "meanings_id": [
+      "Menghirup udara, asap, atau zat lain melalui mulut atau hidung; menarik napas; mengisap; menyedot; menghirup; menghirup udara atau asap; menyedot cairan atau zat dari sesuatu dengan mulut; menyerap zat melalui proses menghisap; mencium dengan bibir; mencium secara romantis"
+    ],
+    "source": "jidict"
+  },
+  "f0f5f6b29b": {
+    "meanings_id": [
+      "pakaian bawah pinggang yang dikenakan oleh wanita yang menutupi bagian pinggul dan paha, biasanya terbuat dari kain yang dijahit menjadi potongan berbentuk melingkar atau lurus",
+      "pakaian wanita yang dikenakan di bagian pinggang ke bawah dan menutupi sebagian atau seluruh paha",
+      "lapisan logam atau bahan pelindung yang dipasang di bagian bawah kendaraan untuk melindungi dari hambatan atau kerusakan"
+    ],
+    "source": "jidict"
+  },
+  "20cbecd474": {
+    "meanings_id": [
+      "Perasaan cinta atau ketertarikan romantis terhadap seseorang",
+      "Kegemaran terhadap sesuatu yang dianggap unik atau eksentrik",
+      "Cara atau gaya yang disukai atau sesuai dengan selera seseorang"
+    ],
+    "source": "jidict"
+  },
+  "ce75057c4c": {
+    "meanings_id": [
+      "Segera; tanpa menunggu lama; dalam waktu yang sangat dekat dengan saat ini",
+      "Langsung; tanpa jeda waktu; secara langsung",
+      "Hampir tidak ada jeda waktu antara suatu kejadian dan kejadian berikutnya"
+    ],
+    "source": "jidict"
+  },
+  "0d38b01113": {
+    "meanings_id": [
+      "Jumlah atau tingkat yang tidak mencapai jumlah atau tingkat yang banyak; jumlah yang sedikit; kuantitas yang terbatas; keadaan di mana sesuatu tidak cukup banyak atau cukup besar",
+      "Kondisi di mana sesuatu terjadi atau ada dalam jumlah yang jarang atau tidak sering",
+      "Dalam konteks tertentu, menunjukkan bahwa sesuatu kurang dari yang diharapkan atau diperlukan"
+    ],
+    "source": "jidict"
+  },
+  "a8722990f1": {
+    "meanings_id": [
+      "Segera; dalam waktu dekat; tanpa penundaan"
+    ],
+    "source": "jidict"
+  },
+  "c373555102": {
+    "meanings_id": [
+      "sedikit, jumlah yang kecil atau terbatas",
+      "selama sementara waktu",
+      "jarak yang pendek atau dekat"
+    ],
+    "source": "jidict"
+  },
+  "67f5908e10": {
+    "meanings_id": [
+      "tampak jernih, cerah, dan bersih, seperti mata yang terang dan berseri",
+      "bersih, jernih, dan tidak berawan, seperti air yang bening"
+    ],
+    "source": "jidict"
+  },
+  "8149d77689": {
+    "meanings_id": [
+      "alat pemanas ruangan yang menggunakan bahan bakar atau listrik untuk menghasilkan panas; kompor pemanas ruangan; stove",
+      "Alat yang menggunakan minyak tanah, gas, kayu bakar, atau bahan bakar lain untuk menghangatkan ruangan"
+    ],
+    "source": "jidict"
+  },
+  "938a169f6c": {
+    "meanings_id": [
+      "sendok; alat makan berbentuk pipih dan cekung yang digunakan untuk mengambil dan menyuapkan makanan atau cairan",
+      "Alat berbentuk cekung yang digunakan untuk mengambil, mengaduk, atau menyajikan makanan dan minuman berbentuk cair atau bubuk; sendok; spoon",
+      "Salah satu jenis klub dalam permainan golf yang menggunakan tongkat berbentuk seperti sendok",
+      "Perangkat umpan buatan yang berbentuk menyerupai sendok dan digunakan dalam memancing"
+    ],
+    "source": "jidict"
+  },
+  "0a33903ccf": {
+    "meanings_id": [
+      "kegiatan fisik yang dilakukan secara terorganisir dan kompetitif untuk hiburan, kebugaran, atau kompetisi",
+      "kegiatan fisik yang dilakukan untuk bersenang-senang, berlatih, atau kompetisi"
+    ],
+    "source": "jidict"
+  },
+  "10fe0704ca": {
+    "meanings_id": [
+      "celana panjang yang dikenakan pada bagian bawah tubuh untuk menutupi kaki",
+      "Pakaian yang dikenakan di bagian bawah tubuh, biasanya terbuat dari kain dan menutupi dari pinggang hingga ke kaki; celana panjang",
+      "Pakaian yang terdiri dari dua bagian yang terpisah di bagian tengahnya, biasanya dipakai oleh pria"
+    ],
+    "source": "jidict"
+  },
+  "d671097071": {
+    "meanings_id": [
+      "Tinggal di suatu tempat secara tetap sebagai tempat tinggal; menetap di suatu lokasi sebagai tempat tinggal utama",
+      "Menempati atau menghuni suatu tempat secara permanen atau sementara",
+      "Berada di suatu tempat sebagai bagian dari kehidupan sehari-hari"
+    ],
+    "source": "jidict"
+  },
+  "508131fe89": {
+    "meanings_id": [
+      "alas kaki kecil yang dipakai di dalam rumah atau ruangan sebagai pelindung kaki",
+      "Alas kaki ringan dan empuk yang dipakai di dalam rumah, biasanya berbentuk sandal kecil dengan bagian bawah datar dan terbuka di bagian depan"
+    ],
+    "source": "jidict"
+  },
+  "c4cdc162d7": {
+    "meanings_id": [
+      "melakukan suatu tindakan atau kegiatan",
+      "menjalankan atau melaksanakan suatu pekerjaan atau aktivitas",
+      "menunjukkan atau mengekspresikan suatu keadaan atau sifat",
+      "melakukan hubungan seksual"
+    ],
+    "source": "jidict"
+  },
+  "c9a15e8777": {
+    "meanings_id": [
+      "Duduk dengan membungkuk atau bersila di atas kursi atau permukaan datar",
+      "Mengadopsi posisi tertentu dengan duduk",
+      "Menetap atau tetap dalam posisi tertentu",
+      "Kapal atau perahu menyentuh dasar air dan tidak bergerak lagi"
+    ],
+    "source": "jidict"
+  },
+  "898b067287": {
+    "meanings_id": [
+      "punggung; bagian belakang tubuh manusia atau hewan",
+      "bagian belakang; sisi belakang suatu benda atau objek",
+      "tinggi badan; ukuran tinggi tubuh seseorang",
+      "punggungan; bagian tertinggi dari sebuah gunung atau bukit"
+    ],
+    "source": "jidict"
+  },
+  "af7459ef1e": {
+    "meanings_id": [
+      "orang yang belajar di sekolah seperti sekolah menengah pertama, sekolah menengah atas, atau sekolah kejuruan",
+      "siswa yang mengikuti proses pembelajaran di tempat pendidikan formal"
+    ],
+    "source": "jidict"
+  },
+  "4b0b49a42d": {
+    "meanings_id": [
+      "pakaian rajut yang dikenakan di atas bagian atas tubuh untuk menghangatkan; jumper; sweater",
+      "Pakaian atasan yang dikenakan di bagian atas tubuh, biasanya terbuat dari bahan rajutan dari benang wol, yang menutupi bagian kepala dan badan; sweater atau sweter"
+    ],
+    "source": "jidict"
+  },
+  "9d432ac114": {
+    "meanings_id": [
+      "jas jas formal pria yang biasanya dipakai dalam acara resmi atau di tempat kerja, berupa setelan jas, celana, dan dasi",
+      "Jas jas resmi pria yang biasanya dipakai dalam konteks bisnis atau formal"
+    ],
+    "source": "jidict"
+  },
+  "d12ee2e932": {
+    "meanings_id": [
+      "Berukuran kecil atau sempit dalam ruang atau jarak; terbatas secara fisik atau geografis",
+      "Bersifat sempit hati, berpikiran kecil, tidak terbuka terhadap pandangan atau pengalaman baru",
+      "Mengacu pada keadaan yang terbatas atau kurang luas dalam arti lain, seperti dalam hal kemampuan atau kesempatan"
+    ],
+    "source": "jidict"
+  },
+  "434707d737": {
+    "meanings_id": [
+      "Angka nol; angka yang menunjukkan tidak adanya sesuatu atau jumlah yang kosong",
+      "Kondisi tanpa isi atau tanpa keberadaan; keadaan yang benar-benar kosong atau tidak ada apa-apa"
+    ],
+    "source": "jidict"
+  },
+  "1729d60f09": {
+    "meanings_id": [
+      "angka yang menunjukkan jumlah seribu; angka 1.000",
+      "satuan angka dalam sistem bilangan yang setara dengan seribu"
+    ],
+    "source": "jidict"
+  },
+  "0eaa93c144": {
+    "meanings_id": [
+      "Bulan yang langsung mendahului bulan berjalan; bulan sebelumnya"
+    ],
+    "source": "jidict"
+  },
+  "b8c4cd80db": {
+    "meanings_id": [
+      "minggu yang telah berlalu satu minggu sebelum minggu ini; minggu sebelumnya"
+    ],
+    "source": "jidict"
+  },
+  "814bdc2cec": {
+    "meanings_id": [
+      "Orang yang mengajar atau membimbing dalam bidang ilmu pengetahuan, seni, atau keahlian tertentu; guru; pengajar; master",
+      "Sebutan hormat atau panggilan untuk orang yang memiliki keahlian atau kedudukan tertentu, seperti dokter, pengacara, atau pejabat tinggi",
+      "Bentuk panggilan akrab atau bercanda untuk orang yang lebih tua atau dihormati",
+      "Sebutan untuk orang yang lebih tua dalam konteks formal atau resmi"
+    ],
+    "source": "jidict"
+  },
+  "4d0ca7b320": {
+    "meanings_id": [
+      "mencuci pakaian atau kain menggunakan air dan sabun atau deterjen",
+      "bersantai atau beristirahat dari kegiatan rutin"
+    ],
+    "source": "jidict"
+  },
+  "acba6e07ba": {
+    "meanings_id": [
+      "Segala sesuatu secara keseluruhan atau dalam jumlah tertentu; semua bagian dari sesuatu; seluruhnya; seluruh bagian; seluruh; keseluruhan"
+    ],
+    "source": "jidict"
+  },
+  "501df34d31": {
+    "meanings_id": [
+      "tindakan membersihkan atau menyapu untuk menghilangkan kotoran, debu, atau sampah dari permukaan",
+      "proses menghilangkan kotoran atau noda dari suatu tempat atau benda agar menjadi bersih",
+      "usaha untuk membersihkan lingkungan atau masyarakat dari kejahatan atau hal buruk"
+    ],
+    "source": "jidict"
+  },
+  "e75777d218": {
+    "meanings_id": [
+      "Dengan demikian; oleh karena itu; kemudian; selanjutnya; sebagai langkah berikutnya"
+    ],
+    "source": "jidict"
+  },
+  "5ef867ff81": {
+    "meanings_id": [
+      "Kata yang digunakan untuk merujuk pada tempat atau posisi yang dekat dengan orang yang diajak bicara atau yang sedang dibicarakan",
+      "Kata yang menunjukkan lokasi yang sedikit menjauh dari tempat pembicara",
+      "Kata yang merujuk pada bagian tertentu dari percakapan atau kejadian yang sedang dibahas, sebagai titik acuan dalam percakapan atau narasi"
+    ],
+    "source": "jidict"
+  },
+  "105df79571": {
+    "meanings_id": [
+      "Kata yang digunakan untuk menunjuk ke arah yang lebih dekat atau lebih dekat dari pembicara, biasanya untuk merujuk kepada orang atau benda yang berada di sisi yang lebih dekat",
+      "Kata yang digunakan untuk merujuk kepada pihak lawan bicara atau pihak yang berada di sisi yang lebih jauh dari pembicara",
+      "Kata yang digunakan untuk menunjukkan arah atau posisi yang lebih dekat dari pembicara dalam konteks percakapan atau penunjukan",
+      "Kata yang digunakan untuk merujuk kepada arah atau posisi yang telah disebutkan sebelumnya dan tidak menjadi fokus utama dalam pembicaraan"
+    ],
+    "source": "jidict"
+  },
+  "80981fa136": {
+    "meanings_id": [
+      "kata ganti untuk menunjukkan arah yang dekat dengan lawan bicara atau yang sedang diajak bicara",
+      "kata yang digunakan untuk merujuk pada sesuatu yang dekat dengan lawan bicara dalam percakapan",
+      "kata yang menunjukkan arah atau lokasi yang dekat dengan orang yang diajak bicara",
+      "kata yang digunakan untuk merujuk pada sesuatu yang berada di dekat lawan bicara dalam konteks percakapan"
+    ],
+    "source": "jidict"
+  },
+  "68ad5f4363": {
+    "meanings_id": [
+      "bagian di luar bangunan atau batas tertentu; luar ruangan",
+      "udara terbuka; lingkungan luar",
+      "tempat lain; lokasi di luar kelompok, keluarga, atau organisasi tertentu"
+    ],
+    "source": "jidict"
+  },
+  "cb1c02a574": {
+    "meanings_id": [
+      "kata penunjuk yang digunakan untuk merujuk kepada sesuatu yang sudah diketahui atau telah disebutkan sebelumnya dalam percakapan atau teks"
+    ],
+    "source": "jidict"
+  },
+  "38c854e97f": {
+    "meanings_id": [
+      "tanaman yang dibudidayakan di ladang, menghasilkan tanaman berdaun dan batang yang digunakan sebagai bahan makanan atau pakan ternak",
+      "makanan yang terbuat dari tepung dari biji tanaman tersebut, biasanya dimasak dengan cara direbus dan disajikan dengan kuah atau bahan lainnya, seperti mie dari tepung terbuat dari biji tanaman tersebut",
+      "mie yang dibuat dari tepung tanaman tersebut, biasanya dimasak dengan cara direbus dan disajikan dengan berbagai lauk atau kuah"
+    ],
+    "source": "jidict"
+  },
+  "6ff51bace3": {
+    "meanings_id": [
+      "langit; udara; atmosfer; ruang di atas permukaan bumi",
+      "cuaca; kondisi atmosfer yang sedang berlangsung",
+      "tempat yang jauh; lokasi yang jauh dari tempat berbicara",
+      "keadaan pikiran; perasaan atau suasana hati"
+    ],
+    "source": "jidict"
+  },
+  "79d922e359": {
+    "meanings_id": [
+      "kata yang merujuk pada kejadian atau hal yang akan terjadi",
+      "kata yang menunjuk ke tempat tertentu yang telah diketahui bersama",
+      "kata yang digunakan untuk menarik perhatian atau memberi isyarat",
+      "kata seru yang digunakan saat memulai gerakan seperti berlari"
+    ],
+    "source": "jidict"
+  },
+  "799b7cabe0": {
+    "meanings_id": [
+      "Setelah peristiwa atau waktu tertentu; kemudian; selanjutnya",
+      "Selain itu; sebagai tambahan; dan seterusnya"
+    ],
+    "source": "jidict"
+  },
+  "46c1721526": {
+    "meanings_id": [
+      "Untuk mengakhiri percakapan atau pembicaraan, menunjukkan bahwa pembicaraan akan dilanjutkan atau berpindah ke topik lain",
+      "Sebagai ungkapan untuk menyimpulkan atau menutup suatu pembicaraan secara sopan",
+      "Menunjukkan bahwa suatu kondisi atau keadaan tertentu akan segera terjadi atau berlaku"
+    ],
+    "source": "jidict"
+  },
+  "5b303264b9": {
+    "meanings_id": [
+      "institusi pendidikan tinggi yang menyelenggarakan program studi lanjutan dan menghasilkan gelar akademik",
+      "universitas besar yang menawarkan berbagai program studi dan fasilitas pendidikan tingkat tinggi",
+      "istilah yang merujuk pada karya klasik filsafat Tiongkok, yaitu \"The Great Learning\""
+    ],
+    "source": "jidict"
+  },
+  "992fc07339": {
+    "meanings_id": [
+      "Gedung atau kantor kedutaan besar yang mewakili pemerintah suatu negara di negara lain"
+    ],
+    "source": "jidict"
+  },
+  "2f62b9db5e": {
+    "meanings_id": [
+      "aman, selamat, tidak ada masalah; tanpa kekhawatiran atau bahaya; dalam keadaan baik dan tidak mengalami gangguan",
+      "pasti, tentu; tanpa keraguan; dengan kepastian",
+      "tidak apa-apa, tidak perlu khawatir; menunjukkan bahwa tidak perlu merasa ragu atau takut",
+      "orang yang hebat atau tampan secara fisik; figur pria yang gagah dan menarik"
+    ],
+    "source": "jidict"
+  },
+  "9ee7cd3382": {
+    "meanings_id": [
+      "Sangat menyukai sesuatu atau seseorang; menunjukkan rasa suka yang besar dan mendalam"
+    ],
+    "source": "jidict"
+  },
+  "b3a8593e53": {
+    "meanings_id": [
+      "penting, diperlukan, tidak boleh diabaikan",
+      "berharga, disayangi, dihargai sebagai sesuatu yang sangat berharga atau dekat di hati",
+      "berhati-hati, penuh perhatian dan ketelitian dalam bertindak atau berbuat"
+    ],
+    "source": "jidict"
+  },
+  "1c0b0f77b6": {
+    "meanings_id": [
+      "Ruang di dalam rumah yang digunakan untuk memasak dan menyiapkan makanan; dapur",
+      "Kondisi keuangan atau pengelolaan keuangan; pengaturan keuangan"
+    ],
+    "source": "jidict"
+  },
+  "e04372c490": {
+    "meanings_id": [
+      "Sangat sulit atau memerlukan usaha besar; menuntut tenaga, waktu, atau sumber daya yang besar; berat; sulit untuk dilakukan atau diatasi; sering digunakan untuk menyatakan keadaan yang menimbulkan kesulitan atau tantangan yang besar"
+    ],
+    "source": "jidict"
+  },
+  "c74892f565": {
+    "meanings_id": [
+      "memiliki suara yang keras atau nyaring; keras",
+      "memiliki nada yang tinggi atau nyaring; tinggi",
+      "bernilai mahal; mahal"
+    ],
+    "source": "jidict"
+  },
+  "a7c72d9bb1": {
+    "meanings_id": [
+      "banyak jumlahnya",
+      "sudah cukup tak perlu lagi",
+      "keadaan banyak dan cukup di bawah kata benda"
+    ],
+    "source": "jidict"
+  },
+  "2d5a93eb11": {
+    "meanings_id": [
+      "kendaraan umum beroda empat yang disewa untuk mengangkut penumpang secara individual atau dalam kelompok kecil",
+      "Kendaraan bermotor yang digunakan untuk mengangkut penumpang dengan biaya tertentu",
+      "Kendaraan umum yang biasanya disewa untuk perjalanan jarak jauh atau tujuan tertentu",
+      "Kendaraan yang berfungsi sebagai transportasi umum di jalan raya yang dikemudikan oleh pengemudi profesional"
+    ],
+    "source": "jidict"
+  },
+  "6298cfc5d6": {
+    "meanings_id": [
+      "Mengeluarkan sesuatu dari dalam ke luar; menampilkan atau memamerkan sesuatu; mengungkapkan sesuatu; mengungkapkan isi atau informasi; mengirimkan surat atau dokumen; memproduksi suara atau bunyi; memulai atau menghidupkan sesuatu; menyajikan makanan atau minuman; melakukan atau menjalankan suatu tindakan; mengirim atau mengantarkan sesuatu kepada orang lain; memulai suatu kegiatan atau proses"
+    ],
+    "source": "jidict"
+  },
+  "932afda20b": {
+    "meanings_id": [
+      "berdiri; bangkit dari posisi duduk atau berbaring",
+      "menemukan diri sendiri dalam suatu keadaan tertentu, biasanya sulit atau tidak diinginkan",
+      "berangkat, misalnya dengan pesawat, kereta, atau kendaraan lain"
+    ],
+    "source": "jidict"
+  },
+  "e7ca1b2fd5": {
+    "meanings_id": [
+      "posisi yang tegak atau vertikal",
+      "arah yang sejajar dengan panjang sesuatu",
+      "bagian dari bangunan yang berdiri secara vertikal",
+      "dalam olahraga, urutan pertama atau posisi terdepan"
+    ],
+    "source": "jidict"
+  },
+  "372b08211e": {
+    "meanings_id": [
+      "Bangunan yang dibuat dari bahan seperti kayu, batu, logam, atau tanah, yang digunakan untuk tempat tinggal, bekerja, atau menyimpan barang",
+      "Struktur yang dibangun untuk menampung aktivitas manusia atau melindungi dari cuaca dan bahaya",
+      "Bangunan yang memiliki fungsi tertentu seperti sekolah, kantor, atau rumah ibadah"
+    ],
+    "source": "jidict"
+  },
+  "9b2d455dfe": {
+    "meanings_id": [
+      "menyenangkan dan membuat hati merasa bahagia atau riang"
+    ],
+    "source": "jidict"
+  },
+  "7e9d38afeb": {
+    "meanings_id": [
+      "meminta atau memohon kepada orang lain agar melakukan sesuatu",
+      "memanggil, memesan, atau mengatur agar seseorang melakukan sesuatu",
+      "mempercayakan atau menyerahkan sesuatu kepada orang lain",
+      "bergantung atau mengandalkan pada seseorang"
+    ],
+    "source": "jidict"
+  },
+  "80beed00bf": {
+    "meanings_id": [
+      "Daun tembakau yang dikeringkan dan digunakan untuk dihisap dengan cara dibakar; produk hasil proses pengeringan daun tembakau yang digunakan sebagai bahan merokok"
+    ],
+    "source": "jidict"
+  },
+  "d9eba03b7b": {
+    "meanings_id": [
+      "kata keterangan yang digunakan untuk menyatakan bahwa sesuatu kemungkinan besar benar tetapi tidak pasti"
+    ],
+    "source": "jidict"
+  },
+  "5c89b3094a": {
+    "meanings_id": [
+      "Makanan yang dikonsumsi melalui mulut untuk memenuhi kebutuhan nutrisi dan energi"
+    ],
+    "source": "jidict"
+  },
+  "86f67e2dc3": {
+    "meanings_id": [
+      "makan makanan dengan menggigit dan menelannya",
+      "menjalani kehidupan",
+      "memperoleh makanan atau kebutuhan hidup lainnya"
+    ],
+    "source": "jidict"
+  },
+  "4d66739694": {
+    "meanings_id": [
+      "Telur yang dihasilkan oleh ayam atau hewan lain yang berbentuk bulat dan biasanya digunakan sebagai bahan makanan",
+      "Telur ayam",
+      "Sesuatu yang masih dalam tahap awal atau belum berkembang sepenuhnya",
+      "Orang yang sedang dalam masa pelatihan atau belajar untuk menjadi ahli"
+    ],
+    "source": "jidict"
+  },
+  "3d2ca62c5f": {
+    "meanings_id": [
+      "Kata yang digunakan untuk menanyakan identitas orang yang tidak diketahui atau belum ditentukan",
+      "Kata tanya yang digunakan untuk menanyakan siapa orang yang dimaksud dalam suatu percakapan atau pertanyaan"
+    ],
+    "source": "jidict"
+  },
+  "2e610178ae": {
+    "meanings_id": [
+      "Hari kelahiran seseorang; hari ulang tahun; hari yang diperingati setiap tahun sebagai hari kelahiran seseorang"
+    ],
+    "source": "jidict"
+  },
+  "55dbb815ba": {
+    "meanings_id": [
+      "Secara bertahap; menunjukkan perubahan yang terjadi secara perlahan dan bertahap",
+      "Terima kasih (dialek dari wilayah Izumo di Prefektur Shimane)"
+    ],
+    "source": "jidict"
+  },
+  "d4779ac36c": {
+    "meanings_id": [
+      "Suara yang pelan atau lembut; suara yang tidak keras",
+      "Tidak penting atau remeh; hal yang sepele atau tidak berpengaruh",
+      "Masih muda atau remaja; anak-anak; muda; belum dewasa"
+    ],
+    "source": "jidict"
+  },
+  "38a8411ec3": {
+    "meanings_id": [
+      "Berukuran kecil atau berdiameter kecil; berukuran lebih kecil dari standar atau yang umum; kecil; mungil"
+    ],
+    "source": "jidict"
+  },
+  "a21ba677f2": {
+    "meanings_id": [
+      "berlangsung dalam waktu yang relatif singkat; tidak memakan waktu lama",
+      "memiliki hubungan yang akrab atau dekat secara emosional atau sosial",
+      "memiliki kaitan yang erat atau relevansi yang tinggi"
+    ],
+    "source": "jidict"
+  },
+  "35e9881c22": {
+    "meanings_id": [
+      "tidak dalam kondisi yang biasanya atau normal",
+      "tidak memenuhi janji atau komitmen yang telah dibuat"
+    ],
+    "source": "jidict"
+  },
+  "6d7293f7cf": {
+    "meanings_id": [
+      "dekat secara jarak atau posisi; tidak jauh dari lokasi tertentu",
+      "dekat secara waktu; tidak lama lagi; akan segera terjadi",
+      "mendekati jumlah atau tingkat tertentu; hampir mencapai jumlah atau tingkat tersebut"
+    ],
+    "source": "jidict"
+  },
+  "3134199c25": {
+    "meanings_id": [
+      "Kereta api yang berjalan di jalur bawah tanah yang dibangun di bawah permukaan tanah kota besar untuk transportasi umum; metro; subway"
+    ],
+    "source": "jidict"
+  },
+  "ffa3dda331": {
+    "meanings_id": [
+      "Gambar atau representasi visual dari permukaan bumi, yang menunjukkan lokasi dan fitur geografis seperti daratan, sungai, dan laut; peta"
+    ],
+    "source": "jidict"
+  },
+  "f9b377e253": {
+    "meanings_id": [
+      "Warna cokelat muda yang menyerupai warna teh atau kayu yang cerah; tawny",
+      "Warna yang menunjukkan campuran antara merah dan kuning yang menghasilkan warna cokelat muda",
+      "Warna yang biasanya digunakan untuk menggambarkan warna kulit, rambut, atau benda berwarna cokelat muda"
+    ],
+    "source": "jidict"
+  },
+  "9b08365493": {
+    "meanings_id": [
+      "tepat waktu atau sesuai dengan yang diharapkan atau direncanakan",
+      "secara tepat atau pas",
+      "pada waktu yang tepat atau sesuai dengan keadaan"
+    ],
+    "source": "jidict"
+  },
+  "602fdffbf2": {
+    "meanings_id": [
+      "Mengindikasikan sedikit atau dalam jumlah yang kecil",
+      "Menunjukkan ketidakpastian atau keraguan dalam suatu permintaan atau penolakan secara halus",
+      "Sebagai kata penghubung yang menyatakan bahwa sesuatu dilakukan secara singkat atau tidak lengkap",
+      "Sebagai kata yang digunakan saat mengajak atau meminta sesuatu secara sopan dan tidak memaksa"
+    ],
+    "source": "jidict"
+  },
+  "c88e0ba104": {
+    "meanings_id": [
+      "menggunakan sesuatu, alat, atau bahan untuk mencapai suatu tujuan; memanfaatkan; memakai",
+      "mengoperasikan, mengendalikan, atau mengelola sesuatu, seperti mesin, alat, atau sistem",
+      "menggunakan waktu, uang, atau sumber daya lain untuk keperluan tertentu",
+      "berbicara atau menulis dalam bahasa tertentu; menggunakan bahasa dalam komunikasi"
+    ],
+    "source": "jidict"
+  },
+  "156f17113e": {
+    "meanings_id": [
+      "merasa lelah atau kelelahan karena aktivitas fisik atau mental yang berat atau berulang-ulang",
+      "mengalami keausan atau kerusakan akibat penggunaan yang berlebihan",
+      "(kuno) mengalami kelaparan atau kekurangan makanan"
+    ],
+    "source": "jidict"
+  },
+  "d00ef0a9d5": {
+    "meanings_id": [
+      "yang mengikuti atau datang setelah sesuatu dalam urutan waktu, tempat, atau rangkaian",
+      "posisi atau tahap yang berada setelah posisi atau tahap sebelumnya",
+      "stasiun atau tempat pemberhentian dalam perjalanan"
+    ],
+    "source": "jidict"
+  },
+  "9d4a68ce12": {
+    "meanings_id": [
+      "sampai di suatu tempat atau lokasi; tiba di tempat tertentu",
+      "duduk di suatu tempat, seperti di meja",
+      "mencapai atau mencapai batas tertentu",
+      "menempel atau menyentuh sesuatu"
+    ],
+    "source": "jidict"
+  },
+  "672321bac9": {
+    "meanings_id": [
+      "Meja datar yang digunakan sebagai tempat menulis, membaca, atau melakukan pekerjaan lainnya di atasnya"
+    ],
+    "source": "jidict"
+  },
+  "6e922a750e": {
+    "meanings_id": [
+      "membuat sesuatu dari bahan-bahan tertentu; menghasilkan sesuatu dengan proses tertentu; memproduksi; membangun; mendirikan; menyusun; menyusun kata-kata; menulis; menyusun dokumen; menciptakan karya seni; mengarang; menciptakan; membentuk; mengembangkan; menumbuhkan; membudidayakan; menanam; mengasuh; melatih; mempersiapkan makanan; memasak; mengolah; memetik dan menyajikan ikan atau daging untuk dimakan; mengiris ikan sashimi; memberi tahu dengan suara; berperilaku seolah-olah; menyesuaikan penampilan; merias; melakukan persiapan; menyusun rencana; mengatur; mengatur keuangan; melakukan peran tertentu; berpura-pura; berbuat seolah-olah; membentuk barisan; mencatat rekor; melakukan dosa"
+    ],
+    "source": "jidict"
+  },
+  "edc22b8d98": {
+    "meanings_id": [
+      "Menempatkan sesuatu pada permukaan sesuatu lain atau melekatkan secara fisik; menempelkan; menancapkan; meneteskan; menambahkan sesuatu ke bagian tertentu dari sesuatu lain; memberi tambahan atau melengkapi sesuatu; mengoleskan; mengikatkan; memasang; menyalakan atau menyalurkan sesuatu ke tempat tertentu; memberi label atau tanda pada sesuatu; mengatur atau menetapkan sesuatu; mengarahkan perhatian atau perasaan kepada sesuatu; menentukan atau menetapkan keputusan; menyalurkan atau mengirimkan sesuatu kepada orang lain; mengasihi atau memberi perhatian khusus; menaruh atau menempatkan sesuatu di posisi tertentu; mengawinkan atau mengawinkan secara biologis; menyesuaikan atau menyelaraskan sesuatu agar cocok; mengisi atau menambahkan sesuatu ke dalam sesuatu lain; menyesuaikan atau mengatur agar sesuai; mengikatkan atau menghubungkan secara fisik atau konseptual; menambahkan sesuatu ke dalam daftar atau catatan; mengikatkan atau menempelkan sesuatu secara permanen atau sementara; menyesuaikan diri dengan keadaan atau situasi tertentu; menimbulkan atau menanamkan perasaan atau pikiran; memberi atau menyalurkan sesuatu kepada orang lain; mengatur atau mengelola sesuatu secara sistematis"
+    ],
+    "source": "jidict"
+  },
+  "ba6c46f68c": {
+    "meanings_id": [
+      "bekerja untuk memperoleh penghasilan sesuai dengan pekerjaan yang telah ditentukan",
+      "menjabat atau menjalankan posisi tertentu dalam organisasi atau institusi",
+      "menjalankan upacara keagamaan atau kegiatan keagamaan tertentu"
+    ],
+    "source": "jidict"
+  },
+  "3a94b5e981": {
+    "meanings_id": [
+      "Tidak menarik atau membosankan sehingga tidak menimbulkan minat atau rasa ingin tahu"
+    ],
+    "source": "jidict"
+  },
+  "a23d308800": {
+    "meanings_id": [
+      "Merujuk pada sensasi dingin saat menyentuh sesuatu seperti es atau salju; dingin; beku; membeku",
+      "Merujuk pada keadaan emosional yang tidak hangat, tidak ramah, tidak peduli, dingin secara perasaan; tidak menunjukkan kehangatan atau perhatian; acuh tak acuh; tidak bersahabat"
+    ],
+    "source": "jidict"
+  },
+  "d99745fbb6": {
+    "meanings_id": [
+      "intensitas atau tingkat yang tinggi; kuat; keras; hebat; fierce",
+      "dapat dipercaya dan dapat diandalkan; handal; terpercaya; dependable"
+    ],
+    "source": "jidict"
+  },
+  "5b9670420a": {
+    "meanings_id": [
+      "tenaga, kemampuan, atau usaha yang dilakukan untuk mencapai sesuatu",
+      "cara, metode, atau teknik dalam melakukan sesuatu",
+      "tulisan tangan atau hasil tulisan yang dibuat dengan tangan",
+      "jenis, tipe, atau ragam dari sesuatu"
+    ],
+    "source": "jidict"
+  },
+  "0cf2b43e9c": {
+    "meanings_id": [
+      "pita rekaman yang digunakan untuk merekam suara atau data lain",
+      "pita tipis dan panjang yang terbuat dari bahan yang fleksibel, biasanya digunakan untuk menyambung, menempel, atau menandai",
+      "bahan yang dilapisi dengan bahan magnetik yang digunakan untuk merekam suara atau data, seperti pita kaset atau pita rekaman magnetik"
+    ],
+    "source": "jidict"
+  },
+  "ff161262dd": {
+    "meanings_id": [
+      "meja datar yang digunakan untuk meletakkan barang, makan, belajar, atau bekerja",
+      "Meja dengan permukaan datar yang digunakan untuk menyusun makanan, menulis, atau kegiatan lainnya; meja makan",
+      "Permukaan datar yang digunakan sebagai tempat kerja atau kegiatan lain yang memerlukan permukaan datar",
+      "Lembaran atau daftar yang berisi informasi tertulis atau tertata secara sistematis"
+    ],
+    "source": "jidict"
+  },
+  "dc0ae29019": {
+    "meanings_id": [
+      "alat elektronik yang digunakan untuk merekam dan memutar suara menggunakan pita magnetik",
+      "Alat yang digunakan untuk merekam dan memutar suara menggunakan pita magnetik",
+      "Perangkat elektronik yang menyimpan rekaman suara dalam bentuk pita magnetik dan dapat diputar kembali",
+      "Mesin yang merekam suara secara analog dengan pita magnetik dan dapat memutar ulang rekaman tersebut"
+    ],
+    "source": "jidict"
+  },
+  "375cfbefdd": {
+    "meanings_id": [
+      "pergi keluar rumah atau tempat lain, biasanya untuk beraktivitas di luar rumah",
+      "berangkat dari tempat tinggal menuju ke suatu tempat",
+      "akan segera keluar atau meninggalkan tempat",
+      "pergi keluar untuk beraktivitas di luar rumah, seperti berbelanja, bersenang-senang, atau berpergian"
+    ],
+    "source": "jidict"
+  },
+  "218ea67735": {
+    "meanings_id": [
+      "Surat tertulis yang dikirim dari satu orang kepada orang lain untuk menyampaikan pikiran, perasaan, atau pesan tertentu; surat; kiriman tulisan yang dikirim melalui pos"
+    ],
+    "source": "jidict"
+  },
+  "151fd72164": {
+    "meanings_id": [
+      "Pintu atau jalan yang digunakan untuk keluar dari suatu tempat; pintu keluar; jalan keluar",
+      "Tempat atau saluran yang digunakan untuk mengeluarkan sesuatu, seperti udara, cairan, atau gas; lubang ventilasi; saluran pembuangan"
+    ],
+    "source": "jidict"
+  },
+  "90e9410bff": {
+    "meanings_id": [
+      "ujian atau pemeriksaan yang dilakukan untuk menilai pengetahuan, kemampuan, atau kualitas seseorang atau sesuatu; tes; kuis; ujian",
+      "percobaan atau percobaan coba-coba untuk menguji sesuatu; percobaan; ujicoba",
+      "latihan atau latihan ulang dalam proses pembuatan film atau produksi lain; latihan; uji coba produksi",
+      "Ujian atau tes yang dilakukan untuk mengevaluasi kemampuan, pengetahuan, atau keterampilan seseorang atau sesuatu"
+    ],
+    "source": "jidict"
+  },
+  "d33540fe8e": {
+    "meanings_id": [
+      "maka; baiklah; jadi; baiklah kalau begitu",
+      "jika tidak ...; kecuali ..",
+      "jika tidak ...; kecuali"
+    ],
+    "source": "jidict"
+  },
+  "0144505953": {
+    "meanings_id": [
+      "toko serba ada yang besar dan menjual berbagai macam barang, biasanya terletak di pusat perbelanjaan atau pusat kota",
+      "Bangunan besar yang menjual berbagai macam barang dari berbagai bidang, biasanya berupa toko serba ada yang menyediakan berbagai produk untuk kebutuhan sehari-hari dan barang-barang mewah",
+      "Istilah untuk toko besar yang menawarkan berbagai jenis barang dan layanan, sering kali berupa pusat perbelanjaan yang lengkap",
+      "Sebuah tempat perbelanjaan besar yang menyediakan berbagai macam produk dari berbagai kategori dalam satu lokasi"
+    ],
+    "source": "jidict"
+  },
+  "3f71089c32": {
+    "meanings_id": [
+      "tetapi; namun; meskipun; walaupun; tetap; bahkan; juga; sama sekali",
+      "bahkan",
+      "bagaimanapun juga; tidak peduli seberapa; meskipun",
+      "... atau semacamnya"
+    ],
+    "source": "jidict"
+  },
+  "5ef4f7dde9": {
+    "meanings_id": [
+      "keluar dari suatu tempat atau ruang; meninggalkan tempat",
+      "mulai perjalanan atau berangkat dari suatu lokasi",
+      "bergerak maju atau ke depan",
+      "mencapai atau sampai ke suatu tempat; mengarah ke"
+    ],
+    "source": "jidict"
+  },
+  "c7e14d8454": {
+    "meanings_id": [
+      "perangkat elektronik yang menampilkan gambar dan suara secara visual dan auditori untuk menyiarkan berita, hiburan, pendidikan, dan informasi lainnya; televisi; TV",
+      "alat elektronik yang digunakan untuk menampilkan gambar bergerak dan suara melalui siaran gelombang radio atau kabel; televisi",
+      "gambar yang muncul pada layar televisi",
+      "program yang disiarkan melalui televisi"
+    ],
+    "source": "jidict"
+  },
+  "679e34031e": {
+    "meanings_id": [
+      "kondisi atmosfer yang berkaitan dengan keadaan cuaca di suatu tempat dan waktu tertentu; kondisi cuaca; iklim; atmosfer; cuaca",
+      "keadaan cuaca yang cerah dan menyenangkan; cuaca cerah dan baik"
+    ],
+    "source": "jidict"
+  },
+  "a7c36fdb70": {
+    "meanings_id": [
+      "energi yang digunakan untuk menghasilkan cahaya, panas, atau untuk menggerakkan benda melalui pergerakan elektron yang mengalir dalam kawat atau bahan lain",
+      "kekuatan atau daya yang bekerja dalam sistem listrik atau perangkat elektronik",
+      "cahaya yang dihasilkan oleh sumber listrik seperti lampu listrik"
+    ],
+    "source": "jidict"
+  },
+  "62b5c13164": {
+    "meanings_id": [
+      "Kendaraan yang berjalan di atas rel dan menggunakan tenaga listrik untuk mengangkut penumpang atau barang; kereta listrik"
+    ],
+    "source": "jidict"
+  },
+  "3c039918ba": {
+    "meanings_id": [
+      "perangkat yang digunakan untuk melakukan komunikasi suara jarak jauh melalui sinyal listrik atau gelombang elektromagnetik; telepon; alat komunikasi jarak jauh",
+      "panggilan suara yang dilakukan melalui perangkat tersebut; panggilan telepon",
+      "singkatan dari \"telepon\" yang merujuk pada perangkat komunikasi tersebut"
+    ],
+    "source": "jidict"
+  },
+  "6f4691297f": {
+    "meanings_id": [
+      "Pintu yang digunakan untuk menutup dan membuka akses ke dalam bangunan atau ruangan",
+      "Penutup yang berfungsi sebagai penghalang pada jendela atau ventilasi",
+      "Pintu masuk ke sebuah rumah atau bangunan yang biasanya berupa struktur arsitektur",
+      "Bagian sempit yang berfungsi sebagai penghubung atau pintu gerbang"
+    ],
+    "source": "jidict"
+  },
+  "677d3c5fac": {
+    "meanings_id": [
+      "Pintu yang digunakan untuk membuka dan menutup akses ke ruangan, kendaraan, atau bangunan",
+      "Pintu yang digunakan untuk menutup atau membuka jalan masuk atau keluar ruangan, bangunan, atau kendaraan"
+    ],
+    "source": "jidict"
+  },
+  "e1e7c2d290": {
+    "meanings_id": [
+      "kamar kecil atau ruangan yang dilengkapi fasilitas untuk buang air besar dan kecil; toilet; kamar kecil; restroom; bathroom; lavatory",
+      "Tempat atau ruangan yang digunakan untuk buang air kecil dan besar; toilet; kamar kecil; WC",
+      "Fasilitas umum atau pribadi yang disediakan untuk keperluan buang air; fasilitas toilet"
+    ],
+    "source": "jidict"
+  },
+  "d0fb41651f": {
+    "meanings_id": [
+      "dengan tepat; secara akurat; secara tepat waktu; sepenuhnya; sangat; sangat banyak",
+      "sial; bodoh; terkutuk",
+      "Kata tanya yang digunakan untuk menanyakan keadaan atau situasi sesuatu",
+      "Ekspresi yang digunakan untuk menyatakan kekagetan, ketidakpercayaan, atau ketidakmengertian terhadap sesuatu"
+    ],
+    "source": "jidict"
+  },
+  "a891b73f8b": {
+    "meanings_id": [
+      "kata tanya yang digunakan untuk menanyakan alasan atau sebab dari suatu keadaan atau peristiwa",
+      "ungkapan yang digunakan untuk mengekspresikan keheranan, ketidakpercayaan, atau penolakan terhadap sesuatu yang dikatakan atau dilakukan",
+      "ekspresi yang digunakan untuk menegaskan penolakan terhadap sesuatu yang dianggap tidak masuk akal atau tidak benar"
+    ],
+    "source": "jidict"
+  },
+  "a71cbc3ce4": {
+    "meanings_id": [
+      "tolong; silakan; saya mohon;",
+      "dengan segala cara; silakan; Anda dipersilakan",
+      "ini dia; silakan ambil",
+      "tolong; silakan; saya mohon"
+    ],
+    "source": "jidict"
+  },
+  "03d03cf25d": {
+    "meanings_id": [
+      "Makhluk hidup yang termasuk dalam kingdom Animalia, mampu bergerak bebas, dan memakan makhluk hidup lain untuk memperoleh energi, termasuk manusia dan hewan lain",
+      "Kata yang digunakan untuk menyebut makhluk hidup yang memiliki ciri-ciri tersebut dalam bahasa Jepang"
+    ],
+    "source": "jidict"
+  },
+  "d2cb14f88a": {
+    "meanings_id": [
+      "terima kasih",
+      "sangat (terima kasih)",
+      "cukup",
+      "entah bagaimana"
+    ],
+    "source": "jidict"
+  },
+  "f840779b9e": {
+    "meanings_id": [
+      "Jauh secara waktu; terjadi di masa lalu yang lama; sudah berlalu",
+      "Sulit didengar; suara sangat pelan atau tidak jelas",
+      "Rabun jauh; penglihatan yang kabur untuk melihat benda yang jauh"
+    ],
+    "source": "jidict"
+  },
+  "e8579084ba": {
+    "meanings_id": [
+      "Hari ke-10 dalam satu bulan",
+      "Sepuluh hari secara umum"
+    ],
+    "source": "jidict"
+  },
+  "978a2cefa5": {
+    "meanings_id": [
+      "kadang-kadang; pada waktu tertentu secara tidak rutin atau tidak tetap"
+    ],
+    "source": "jidict"
+  },
+  "e3ad76810f": {
+    "meanings_id": [
+      "Alat untuk mengukur dan menunjukkan waktu, biasanya berupa perangkat mekanis, elektronik, atau kombinasi keduanya",
+      "Waktu yang diukur atau ditunjukkan oleh alat tersebut",
+      "Jam tangan atau jam dinding yang digunakan untuk mengetahui waktu secara akurat"
+    ],
+    "source": "jidict"
+  },
+  "ad884a3b70": {
+    "meanings_id": [
+      "Tempat atau lokasi tertentu",
+      "Titik tertentu dalam suatu proses, tahap, atau keadaan",
+      "Bagian tertentu dari sesuatu yang menunjukkan posisi atau lokasi"
+    ],
+    "source": "jidict"
+  },
+  "ca332ac7b4": {
+    "meanings_id": [
+      "Alamat atau tempat tinggal seseorang",
+      "Bagian atau aspek tertentu dari sesuatu; sisi atau sudut pandang",
+      "Tempat atau bagian dalam teks; bagian teks",
+      "Ruang atau area yang tersedia; ruang kosong"
+    ],
+    "source": "jidict"
+  },
+  "358fc382cb": {
+    "meanings_id": [
+      "usia seseorang yang dihitung berdasarkan tahun sejak kelahirannya",
+      "masa tertentu yang berkaitan dengan tahun tertentu",
+      "masa hidup atau periode usia seseorang"
+    ],
+    "source": "jidict"
+  },
+  "de5a452667": {
+    "meanings_id": [
+      "Tempat di mana buku, dokumen, rekaman, dan bahan bacaan lainnya dikumpulkan, diatur, disimpan, dan disediakan untuk umum baik dengan cara dipinjamkan maupun dipajang; perpustakaan"
+    ],
+    "source": "jidict"
+  },
+  "5480c153dc": {
+    "meanings_id": [
+      "Kata yang digunakan untuk menanyakan atau menunjukkan pilihan antara dua hal yang saling bertentangan atau berbeda",
+      "Kata yang digunakan untuk menunjukkan salah satu dari dua kemungkinan yang ada",
+      "Kata yang digunakan untuk menanyakan arah atau posisi dari dua pilihan yang ada"
+    ],
+    "source": "jidict"
+  },
+  "e8a4843059": {
+    "meanings_id": [
+      "kata yang digunakan untuk menanyakan pilihan antara dua hal"
+    ],
+    "source": "jidict"
+  },
+  "a3679ee665": {
+    "meanings_id": [
+      "Sangat; dalam tingkat yang sangat tinggi atau melebihi batas biasa"
+    ],
+    "source": "jidict"
+  },
+  "c597c353cb": {
+    "meanings_id": [
+      "Tempat atau posisi yang bersebelahan secara langsung dengan tempat lain; berdekatan secara fisik atau posisi",
+      "Rumah atau bangunan yang bersebelahan dengan rumah lain; tetangga dekat",
+      "Dalam konteks hubungan atau kedekatan secara sosial atau konseptual, menunjukkan hubungan yang dekat atau berdekatan"
+    ],
+    "source": "jidict"
+  },
+  "cd4b8c6381": {
+    "meanings_id": [
+      "Kata tanya yang digunakan untuk menanyakan pilihan dari beberapa opsi yang tersedia"
+    ],
+    "source": "jidict"
+  },
+  "397b682fa7": {
+    "meanings_id": [
+      "melompat atau meloncat dari satu tempat ke tempat lain",
+      "bergerak dengan cepat atau terburu-buru",
+      "melarikan diri atau kabur dari suatu tempat",
+      "menghilang atau menghilang secara perlahan"
+    ],
+    "source": "jidict"
+  },
+  "9d1aa046d6": {
+    "meanings_id": [
+      "berhenti keluar atau mengalir (mis. darah)",
+      "berhenti berlangsung; reda (mis. napas, tawa, hujan)",
+      "berhenti datang; terputus (mis. listrik, air leding)",
+      "hinggap dan diam di suatu tempat (mis. burung di pohon)"
+    ],
+    "source": "jidict"
+  },
+  "72c525f37a": {
+    "meanings_id": [
+      "orang yang memiliki hubungan dekat dan saling membantu satu sama lain; teman; sahabat",
+      "orang yang dikenal dan sering berinteraksi dalam kegiatan sehari-hari",
+      "orang yang menjadi rekan dalam suatu kegiatan atau kelompok"
+    ],
+    "source": "jidict"
+  },
+  "86e7fb81c6": {
+    "meanings_id": [
+      "hari dalam seminggu yang keenam menurut kalender Gregorian, dikenal sebagai Sabtu"
+    ],
+    "source": "jidict"
+  },
+  "7e4fccba7f": {
+    "meanings_id": [
+      "Burung yang memiliki sayap dan bulu, biasanya dapat terbang",
+      "Daging burung tersebut, terutama ayam, yang digunakan sebagai bahan makanan",
+      "Jenis burung domestik yang sering dipelihara untuk diambil daging dan telurnya"
+    ],
+    "source": "jidict"
+  },
+  "3669c65744": {
+    "meanings_id": [
+      "daging ayam; bagian dari tubuh ayam yang digunakan sebagai bahan makanan"
+    ],
+    "source": "jidict"
+  },
+  "4cc27797ba": {
+    "meanings_id": [
+      "mengambil gambar atau foto dengan kamera",
+      "merekam suara atau video",
+      "membuat catatan tertulis atau dokumen sebagai bentuk pencatatan"
+    ],
+    "source": "jidict"
+  },
+  "1313ed47fb": {
+    "meanings_id": [
+      "mengambil sesuatu dengan tangan; memungut; memetik; menuai; memperoleh; mendapatkan; memenangkan; memilih; memetik hasil panen atau hasil tangkapan; mengurangi atau menghapus sesuatu dari tempatnya; mengangkat atau memegang sesuatu; mengurusi atau melakukan suatu kegiatan; mengatur atau mengelola; mengurangi jumlah atau tingkat sesuatu; menyingkirkan atau menghilangkan; menyalin atau mereproduksi; menghitung; menyambut atau mengumpulkan orang; memanggil atau mengumpulkan; membawa dari tempat asal; melakukan suatu usaha atau tindakan; membunuh; mengeluarkan dari permainan atau kompetisi; memahami sesuatu melalui proses belajar atau pengalaman"
+    ],
+    "source": "jidict"
+  },
+  "b21477c7db": {
+    "meanings_id": [
+      "Kata tanya yang digunakan untuk menunjukkan pilihan dari beberapa benda, orang, atau hal yang ada dalam pikiran atau situasi tertentu"
+    ],
+    "source": "jidict"
+  },
+  "3ae88c29c4": {
+    "meanings_id": [
+      "pisau yang digunakan untuk memotong makanan atau bahan lain",
+      "alat tajam berbentuk bilah yang digunakan sebagai alat atau senjata",
+      "benda tajam berbentuk bilah yang digunakan untuk memotong",
+      "Pisau kecil yang digunakan untuk memotong makanan di meja makan"
+    ],
+    "source": "jidict"
+  },
+  "5d32281da9": {
+    "meanings_id": [
+      "Bagian tengah atau pusat dari sesuatu; pusat; tengah",
+      "Di antara dua atau lebih hal; di tengah-tengah; di antara",
+      "Selama waktu tertentu; selama; dalam periode waktu tertentu",
+      "Suasana hati atau keadaan batin seseorang; isi hati; perasaan internal"
+    ],
+    "source": "jidict"
+  },
+  "fcea29f192": {
+    "meanings_id": [
+      "Memiliki jarak yang jauh dari ujung ke ujung atau dari awal ke akhir; panjang; jauh",
+      "Memiliki durasi waktu yang lama; berlangsung dalam waktu yang panjang; panjang waktu"
+    ],
+    "source": "jidict"
+  },
+  "07a4101167": {
+    "meanings_id": [
+      "Mengeluarkan suara, biasanya dilakukan oleh burung atau hewan lain; bersuara; bernyanyi; menjerit; bersiul; mengeluarkan suara khas hewan"
+    ],
+    "source": "jidict"
+  },
+  "04015c3825": {
+    "meanings_id": [
+      "kehilangan sesuatu karena tidak sengaja atau tidak sadar",
+      "menghilangkan atau menghapus sesuatu secara sengaja",
+      "mengurangi atau menghapus sesuatu dari suatu kumpulan atau daftar"
+    ],
+    "source": "jidict"
+  },
+  "641ddbf693": {
+    "meanings_id": [
+      "Musim panas; musim yang biasanya berlangsung dari bulan Juni hingga Agustus, ditandai dengan suhu tinggi dan cuaca cerah"
+    ],
+    "source": "jidict"
+  },
+  "e09167a3d4": {
+    "meanings_id": [
+      "Liburan panjang selama musim panas yang biasanya diambil oleh pelajar sekolah; masa liburan musim panas; liburan musim panas"
+    ],
+    "source": "jidict"
+  },
+  "cf58476318": {
+    "meanings_id": [
+      "Kata yang digunakan untuk menyatakan perasaan ragu atau ketidakpastian",
+      "Kata yang digunakan untuk memperkuat makna penolakan atau penyanggahan"
+    ],
+    "source": "jidict"
+  },
+  "e65bf7ad23": {
+    "meanings_id": [
+      "angka yang menunjukkan jumlah tujuh",
+      "usia tujuh tahun",
+      "waktu sekitar pukul empat sore dalam sistem waktu lama yang digunakan di masa lalu"
+    ],
+    "source": "jidict"
+  },
+  "75ed3c3b2b": {
+    "meanings_id": [
+      "Hari ketujuh dalam satu bulan",
+      "Periode selama tujuh hari"
+    ],
+    "source": "jidict"
+  },
+  "a812b1ac7f": {
+    "meanings_id": [
+      "Kata yang digunakan untuk menyebutkan identitas seseorang, tempat, atau benda; nama",
+      "Nama pribadi atau nama depan seseorang; nama yang diberikan kepada individu"
+    ],
+    "source": "jidict"
+  },
+  "a95b0a87ad": {
+    "meanings_id": [
+      "belajar melalui mengikuti pelajaran atau mendapatkan pengajaran dari seorang guru atau instruktur"
+    ],
+    "source": "jidict"
+  },
+  "1227b20370": {
+    "meanings_id": [
+      "berbaris atau tersusun secara berurutan sesuai dengan urutan tertentu",
+      "berdiri berjejer dalam satu baris",
+      "bersaing atau setara dalam tingkat, kualitas, atau kemampuan"
+    ],
+    "source": "jidict"
+  },
+  "1635de1a94": {
+    "meanings_id": [
+      "Menyusun atau menempatkan benda-benda secara berjejer dalam satu baris; menata secara berurutan; mengatur agar tersusun rapi dalam garis",
+      "Mengurutkan atau menyusun daftar secara berurutan; menomori atau mencantumkan secara berurutan",
+      "Membandingkan atau menilai kesamaan antara dua hal agar setara atau sepadan"
+    ],
+    "source": "jidict"
+  },
+  "e05de4981d": {
+    "meanings_id": [
+      "mencapai, sampai pada tingkat, jumlah, atau kondisi tertentu",
+      "menjadi, berfungsi sebagai, atau dianggap sebagai sesuatu",
+      "mencapai hasil atau keadaan tertentu melalui proses"
+    ],
+    "source": "jidict"
+  },
+  "558866ef86": {
+    "meanings_id": [
+      "kata tanya yang digunakan untuk menanyakan sesuatu yang tidak diketahui",
+      "kata yang menunjukkan jumlah yang tidak pasti atau banyak",
+      "kata yang digunakan untuk menyatakan sesuatu yang tidak spesifik, seperti \"itu\" atau \"yang disebutkan\"",
+      "kata yang digunakan sebagai pengisi atau untuk mengekspresikan keheranan, ketidakpastian, atau perhatian"
+    ],
+    "source": "jidict"
+  },
+  "34108268e1": {
+    "meanings_id": [
+      "angka yang menunjukkan jumlah dua",
+      "bilangan yang menyatakan dua unit",
+      "bagian kedua dari sesuatu yang berurutan atau berpasangan"
+    ],
+    "source": "jidict"
+  },
+  "c17f97fafc": {
+    "meanings_id": [
+      "Suasana yang ramai dan penuh kegiatan, di mana banyak orang berbicara, bergerak, dan terdengar suara langkah kaki sehingga menciptakan suasana yang gaduh dan hidup",
+      "Suasana yang penuh semangat dan energi, biasanya di tempat umum seperti pasar, festival, atau acara sosial, yang menimbulkan kesan ramai dan meriah"
+    ],
+    "source": "jidict"
+  },
+  "efac1fc502": {
+    "meanings_id": [
+      "daging; bagian dari tubuh hewan atau manusia yang dapat dimakan dan berisi otot dan lemak",
+      "tubuh fisik manusia sebagai lawan dari roh atau jiwa",
+      "ketebalan atau lapisan yang tebal, misalnya pada kain atau bahan lain",
+      "tinta yang digunakan untuk cap atau stempel"
+    ],
+    "source": "jidict"
+  },
+  "436f1c3c65": {
+    "meanings_id": [
+      "arah mata angin yang berlawanan dengan timur; barat",
+      "arah mata angin yang berada di sebelah kiri saat menghadap ke utara; barat",
+      "bagian barat dari suatu lokasi atau wilayah; bagian barat"
+    ],
+    "source": "jidict"
+  },
+  "d8c3a3f0d0": {
+    "meanings_id": [
+      "Hari dalam seminggu yang secara tradisional dianggap sebagai hari libur utama dalam budaya Jepang dan banyak budaya lain, biasanya jatuh pada hari Minggu"
+    ],
+    "source": "jidict"
+  },
+  "2e6c7d2d9d": {
+    "meanings_id": [
+      "Barang bawaan yang dibawa saat bepergian, seperti koper, tas, atau paket",
+      "Beban atau tanggungan yang harus dipikul atau ditanggung",
+      "Muatan yang dikirimkan melalui alat transportasi atau komunikasi"
+    ],
+    "source": "jidict"
+  },
+  "b824bec2c5": {
+    "meanings_id": [
+      "berita yang berisi informasi terkini tentang kejadian atau peristiwa",
+      "Berita terbaru tentang peristiwa atau kejadian yang disampaikan melalui media massa"
+    ],
+    "source": "jidict"
+  },
+  "9ef6c9d703": {
+    "meanings_id": [
+      "Tempat di dalam atau di sekitar bangunan yang ditanami pohon atau tanaman lain, biasanya digunakan untuk bersantai atau berkebun",
+      "Halaman atau area terbuka yang berada di dalam kompleks bangunan, sering digunakan sebagai tempat berkumpul atau kegiatan luar ruangan",
+      "Tempat yang digunakan untuk kegiatan tertentu, seperti tempat berlatih atau bekerja",
+      "Tempat yang diketahui secara menyeluruh, sebagai gambaran dari pengetahuan yang luas tentang suatu lokasi"
+    ],
+    "source": "jidict"
+  },
+  "3af80b5b2a": {
+    "meanings_id": [
+      "melepas pakaian, sepatu, atau barang yang menempel pada tubuh",
+      "tidak lagi mengenakan pakaian atau penutup tubuh"
+    ],
+    "source": "jidict"
+  },
+  "2f01adebd7": {
+    "meanings_id": [
+      "Suhu yang tidak terlalu panas maupun tidak terlalu dingin, biasanya sekitar suhu ruangan atau hangat secara umum",
+      "Bersifat tidak ketat atau tidak tegas, cenderung lunak atau longgar dalam aturan, sikap, atau pengaturan",
+      "Bersifat lambat, tidak cepat, atau kurang gesit dalam tindakan atau proses"
+    ],
+    "source": "jidict"
+  },
+  "18046e46a1": {
+    "meanings_id": [
+      "dasi leher yang dikenakan oleh pria sebagai bagian dari pakaian formal atau semi formal",
+      "kain panjang yang dililitkan di leher dan dikenakan sebagai aksesoris pakaian formal atau resmi; dasi; syal leher"
+    ],
+    "source": "jidict"
+  },
+  "cbbfc8cad6": {
+    "meanings_id": [
+      "seni pertunjukan tradisional Jepang yang dikenal sebagai geisha",
+      "alat musik gesek tradisional Jepang yang disebut shamisen",
+      "alat pemanas dari tanah liat yang dikenal sebagai 猫火鉢 (neko-bon)"
+    ],
+    "source": "jidict"
+  },
+  "0c6e923ef9": {
+    "meanings_id": [
+      "tidur, biasanya dengan berbaring di tempat tidur",
+      "berdiam diri atau tidak melakukan kegiatan",
+      "keadaan di mana sesuatu menjadi dalam posisi horizontal atau condong",
+      "keadaan di mana sesuatu menjadi tidak aktif atau tidak bergerak"
+    ],
+    "source": "jidict"
+  },
+  "278c1e0e04": {
+    "meanings_id": [
+      "catatan; tulisan yang dibuat untuk mengingat atau merekam sesuatu",
+      "nada; bunyi tertentu dalam musik",
+      "komputer buku catatan; laptop"
+    ],
+    "source": "jidict"
+  },
+  "7817fc9d64": {
+    "meanings_id": [
+      "pergi ke ibu kota atau tempat yang lebih tinggi secara geografis",
+      "mendapatkan promosi atau kenaikan jabatan",
+      "jumlahnya bertambah atau mencapai angka tertentu",
+      "harga barang atau saham yang mengalami kenaikan"
+    ],
+    "source": "jidict"
+  },
+  "5e8fc8669c": {
+    "meanings_id": [
+      "Minuman yang dikonsumsi melalui mulut dan biasanya berisi cairan"
+    ],
+    "source": "jidict"
+  },
+  "e0bcec9bd9": {
+    "meanings_id": [
+      "Mengisap atau menghisap tembakau",
+      "Menerima atau menyetujui sesuatu, seperti permintaan atau syarat",
+      "Menganggap enteng atau menyembunyikan sesuatu secara tidak serius"
+    ],
+    "source": "jidict"
+  },
+  "822c5e11a6": {
+    "meanings_id": [
+      "mencapai suatu tempat tertentu; melewati batas tertentu; melintasi",
+      "mengambil bagian; berpartisipasi; bergabung",
+      "tertipu; terperdaya",
+      "terbawa; tersebar; tersebar luas"
+    ],
+    "source": "jidict"
+  },
+  "390ac6443d": {
+    "meanings_id": [
+      "Bagian keras berwarna putih dan rapat yang berada di dalam mulut manusia dan hewan, berfungsi untuk menggigit dan mengunyah makanan",
+      "Bagian keras berwarna putih yang tersusun dari mineral dan berfungsi dalam proses menggigit, mengunyah, serta membantu pengucapan kata pada manusia",
+      "Struktur berwarna putih dan keras yang tersusun di dalam mulut sebagai bagian dari sistem pencernaan dan komunikasi"
+    ],
+    "source": "jidict"
+  },
+  "28111455cd": {
+    "meanings_id": [
+      "kelompok orang yang berpartisipasi dalam suatu kegiatan atau acara",
+      "kelompok politik atau organisasi yang memiliki tujuan tertentu",
+      "acara berkumpul bersama untuk bersenang-senang, seperti pesta",
+      "pertemuan yang diadakan untuk merayakan sesuatu atau bersosialisasi"
+    ],
+    "source": "jidict"
+  },
+  "542f39c93d": {
+    "meanings_id": [
+      "ya; itu benar",
+      "mengerti; saya paham; baik",
+      "hadir; di sini",
+      "permisi?; apa itu?; ulangi"
+    ],
+    "source": "jidict"
+  },
+  "5cc1dad1e8": {
+    "meanings_id": [
+      "Tempat untuk menampung abu dan puntung rokok yang dibuang dari rokok",
+      "Alat berbentuk wadah kecil yang digunakan untuk mengumpulkan abu dan puntung rokok",
+      "Wadah yang biasanya ditempatkan di meja atau tempat umum untuk membuang abu dan puntung rokok"
+    ],
+    "source": "jidict"
+  },
+  "c428d02d43": {
+    "meanings_id": [
+      "masuk ke dalam suatu tempat atau ruang",
+      "dimasukkan ke dalam sesuatu, seperti benda atau wadah",
+      "mulai berfungsi atau bekerja",
+      "mendapatkan atau menerima sesuatu"
+    ],
+    "source": "jidict"
+  },
+  "645e1e3b4d": {
+    "meanings_id": [
+      "Kartu pos yang digunakan untuk mengirim pesan singkat melalui pos; surat berukuran kecil yang biasanya berisi pesan atau ucapan dan dikirim melalui layanan pos",
+      "Kartu pos yang digunakan untuk mengirim pesan singkat melalui pos; postcard;",
+      "Memo atau catatan singkat yang biasanya digunakan sebagai pengingat; note; catatan kecil"
+    ],
+    "source": "jidict"
+  },
+  "4729cc56f4": {
+    "meanings_id": [
+      "putih",
+      "cemerlang dan terang",
+      "polos suci dan bersih",
+      "jelas dan menjelaskan"
+    ],
+    "source": "jidict"
+  },
+  "658b912df8": {
+    "meanings_id": [
+      "Kotak khusus untuk menyimpan alat musik shamisen; kotak shamisen",
+      "kotak untuk shamisen, alat musik tradisional Jepang",
+      "bangunan umum atau fasilitas komunitas",
+      "orang yang membawa shamisen milik geisha"
+    ],
+    "source": "jidict"
+  },
+  "8f663254b0": {
+    "meanings_id": [
+      "Struktur yang dibangun untuk melintasi sungai, jalan, atau lembah agar orang atau kendaraan dapat melewati dari satu sisi ke sisi lain"
+    ],
+    "source": "jidict"
+  },
+  "8fea1e3f3c": {
+    "meanings_id": [
+      "mulai; terjadi atau berlangsungnya suatu peristiwa atau kegiatan; munculnya sesuatu yang baru; munculnya kebiasaan atau pola yang baru"
+    ],
+    "source": "jidict"
+  },
+  "e5b36d7b24": {
+    "meanings_id": [
+      "waktu atau saat awal mula sesuatu terjadi atau dimulai; masa permulaan; tahap awal",
+      "bagian pertama dari urutan atau rangkaian; posisi paling depan dalam garis atau antrean",
+      "asal-usul atau sumber dari sesuatu; titik awal keberadaan atau asal mula",
+      "ungkapan yang digunakan untuk menyatakan sesuatu yang pertama kali dilakukan atau terjadi dalam konteks tertentu"
+    ],
+    "source": "jidict"
+  },
+  "3f18999e09": {
+    "meanings_id": [
+      "Untuk pertama kalinya; pada saat yang pertama kali terjadi atau dilakukan",
+      "Hanya setelah kondisi tertentu terpenuhi, barulah terjadi atau dilakukan sesuatu",
+      "(Sebagai kata keterangan) menunjukkan bahwa sesuatu dilakukan atau dialami untuk pertama kalinya"
+    ],
+    "source": "jidict"
+  },
+  "244e138920": {
+    "meanings_id": [
+      "bergerak cepat menuju suatu tempat; bergegas",
+      "mundur dari pertempuran; melarikan diri",
+      "kabur dari rumah; melarikan diri secara diam-diam",
+      "pergi bersama pasangan tanpa menikah resmi; kabur dari rumah"
+    ],
+    "source": "jidict"
+  },
+  "bd7df6c7a2": {
+    "meanings_id": [
+      "kendaraan umum berbentuk kotak yang berjalan di jalan dan digunakan untuk mengangkut penumpang",
+      "Suara bass atau bagian terendah dari suara dalam musik",
+      "Penyanyi yang mampu menyanyikan bagian suara bass",
+      "Suara terendah yang dihasilkan oleh alat musik atau suara manusia"
+    ],
+    "source": "jidict"
+  },
+  "4385616659": {
+    "meanings_id": [
+      "mentega; bahan makanan yang diperoleh dari lemak susu yang dilelehkan dan dikeras kembali, biasanya digunakan sebagai olesan atau bahan memasak",
+      "Lemak yang diperoleh dari susu yang telah diproses dan didinginkan, biasanya digunakan sebagai bahan memasak dan olesan"
+    ],
+    "source": "jidict"
+  },
+  "c65a346458": {
+    "meanings_id": [
+      "usia dua puluh tahun"
+    ],
+    "source": "jidict"
+  },
+  "9ea671262d": {
+    "meanings_id": [
+      "melakukan pekerjaan atau aktivitas yang memerlukan usaha atau tenaga; bekerja",
+      "berfungsi atau beroperasi sesuai dengan tugas atau peranannya; berfungsi",
+      "melakukan tindakan tertentu, seperti melakukan kejahatan atau tindakan lain; bertindak",
+      "mengalami perubahan bentuk melalui konjugasi dalam tata bahasa; berkonjugasi"
+    ],
+    "source": "jidict"
+  },
+  "6eeff514e0": {
+    "meanings_id": [
+      "angka delapan"
+    ],
+    "source": "jidict"
+  },
+  "153de06669": {
+    "meanings_id": [
+      "Hari ke-20 dalam satu bulan",
+      "Dua puluh hari secara total dalam suatu periode waktu tertentu"
+    ],
+    "source": "jidict"
+  },
+  "6485c3c2a7": {
+    "meanings_id": [
+      "keindahan atau pesona yang menonjol dan menarik perhatian",
+      "proses mekar atau berbunga, terutama pada bunga sakura",
+      "seni merangkai bunga (ikebana)",
+      "sesuatu yang terbaik atau paling menonjol"
+    ],
+    "source": "jidict"
+  },
+  "8b5843f7fb": {
+    "meanings_id": [
+      "bagian tubuh manusia dan beberapa hewan yang terletak di tengah wajah, berfungsi sebagai saluran pernapasan dan penciuman",
+      "bagian dari kendaraan yang menonjol di bagian depan untuk mengarahkan atau melindungi bagian dalam",
+      "bagian dari kapal atau pesawat yang menonjol di bagian depan sebagai penunjuk atau pelindung"
+    ],
+    "source": "jidict"
+  },
+  "1ed0362cc3": {
+    "meanings_id": [
+      "pembicaraan; percakapan antara dua orang atau lebih",
+      "topik atau pokok pembahasan",
+      "diskusi atau negosiasi mengenai suatu hal",
+      "rumor atau gosip yang beredar"
+    ],
+    "source": "jidict"
+  },
+  "9d5bde24ec": {
+    "meanings_id": [
+      "Mengucapkan kata-kata secara lisan untuk menyampaikan pikiran, perasaan, kejadian, atau hal lain kepada orang lain; berbicara; berkomunikasi secara lisan",
+      "Menyampaikan informasi, cerita, atau penjelasan melalui percakapan",
+      "Menggunakan bahasa tertentu untuk berkomunikasi secara lisan"
+    ],
+    "source": "jidict"
+  },
+  "4db42e0181": {
+    "meanings_id": [
+      "Cepat dalam melakukan sesuatu atau bergerak; tidak lambat; gesit; tangkas",
+      "Terjadi atau muncul lebih awal dari waktu yang biasanya atau yang diharapkan; dini; prematur",
+      "Terjadi atau selesai dalam waktu yang singkat; mudah dan tidak memakan waktu lama; cepat dan sederhana",
+      "Terlalu cepat atau terlalu dini sehingga belum waktunya; terlalu cepat; terlalu dini"
+    ],
+    "source": "jidict"
+  },
+  "406d15f6e9": {
+    "meanings_id": [
+      "Cepat dalam bergerak, berpindah, atau melakukan sesuatu; memiliki kecepatan tinggi; tidak lambat",
+      "Dilakukan atau terjadi dalam waktu yang relatif singkat; tidak memakan waktu lama",
+      "Mudah atau tidak sulit dalam pelaksanaan atau pencapaian; sederhana dan tidak memerlukan banyak usaha"
+    ],
+    "source": "jidict"
+  },
+  "f16244c585": {
+    "meanings_id": [
+      "Masa puncak kehidupan seseorang, seperti masa muda atau masa terbaik",
+      "Masa remaja dan pubertas",
+      "Seksualitas atau hasrat seksual"
+    ],
+    "source": "jidict"
+  },
+  "f47c4aee42": {
+    "meanings_id": [
+      "menempelkan sesuatu secara permanen atau sementara ke permukaan lain",
+      "menempelkan sesuatu secara hati-hati atau rapi",
+      "menempelkan atau melekatkan sesuatu pada permukaan tertentu"
+    ],
+    "source": "jidict"
+  },
+  "9edf8548bb": {
+    "meanings_id": [
+      "Cuaca cerah dan tidak berawan; langit tampak bersih dan terang",
+      "Situasi formal, resmi, atau upacara yang bersifat sakral atau khidmat",
+      "Kondisi di mana sesuatu telah terbebas dari keraguan atau kecurigaan"
+    ],
+    "source": "jidict"
+  },
+  "3be88666ba": {
+    "meanings_id": [
+      "menjadi cerah dan tidak berawan, biasanya mengenai cuaca",
+      "merasa segar dan lega setelah kekhawatiran atau beban hilang",
+      "terbebas dari keraguan, kecurigaan, atau prasangka",
+      "hilang atau terhapusnya sesuatu yang menghalangi atau menutupi"
+    ],
+    "source": "jidict"
+  },
+  "9cd7c780c3": {
+    "meanings_id": [
+      "Bagian dari sesuatu yang terbagi menjadi dua bagian yang sama atau hampir sama besar; setengah; separuh",
+      "Waktu yang menunjukkan setengah dari jam tertentu, biasanya disebut sebagai \"setengah\" dari jam tersebut",
+      "Angka ganjil",
+      "Satuan pengukuran tanah di Jepang yang setara dengan 595,8 meter persegi"
+    ],
+    "source": "jidict"
+  },
+  "532c73de5d": {
+    "meanings_id": [
+      "waktu setelah matahari terbenam hingga malam hari",
+      "makan malam atau hidangan malam",
+      "satuan hitungan untuk malam"
+    ],
+    "source": "jidict"
+  },
+  "098e9e7e67": {
+    "meanings_id": [
+      "Roti; produk roti seperti croissant dan pastry lainnya; produk berbasis pastry",
+      "Wajan; alat masak berbentuk datar dan lebar untuk menggoreng atau memasak makanan",
+      "Panning; proses pengambilan gambar dengan kamera bergerak mengikuti objek",
+      "roti yang terbuat dari adonan tepung, air, dan ragi yang dipanggang"
+    ],
+    "source": "jidict"
+  },
+  "ee3206bb3f": {
+    "meanings_id": [
+      "kain kecil yang digunakan untuk menyeka wajah atau tangan, biasanya terbuat dari kain lembut dan dapat dilipat",
+      "kain kecil berbentuk persegi yang digunakan untuk menyeka muka atau tangan, sering kali dibawa dalam saku atau tas",
+      "kain kecil yang digunakan untuk menyeka keringat, noda, atau wajah, biasanya terbuat dari bahan yang lembut dan tipis"
+    ],
+    "source": "jidict"
+  },
+  "67775e3b25": {
+    "meanings_id": [
+      "angka atau deretan angka yang menunjukkan urutan atau posisi dalam suatu rangkaian",
+      "angka yang digunakan untuk mengidentifikasi atau membedakan suatu benda, orang, atau tempat, seperti nomor telepon atau nomor identifikasi",
+      "urutan atau posisi dalam suatu sistem atau daftar"
+    ],
+    "source": "jidict"
+  },
+  "246b5ae84d": {
+    "meanings_id": [
+      "Makanan utama yang dikonsumsi pada malam hari",
+      "Waktu makan malam",
+      "Acara makan malam yang biasanya dilakukan di malam hari"
+    ],
+    "source": "jidict"
+  },
+  "a1cda8cb11": {
+    "meanings_id": [
+      "Bagian dari sesuatu yang terbagi menjadi dua bagian yang sama besar atau setengah dari keseluruhan; setengah bagian; separuh",
+      "Kondisi atau keadaan di mana sesuatu berada dalam posisi setengah",
+      "Perasaan atau sikap yang setengah hati atau tidak sepenuhnya yakin"
+    ],
+    "source": "jidict"
+  },
+  "0a38c65004": {
+    "meanings_id": [
+      "arah mata angin yang berada di sebelah timur",
+      "bagian dari kompas yang menunjukkan arah timur",
+      "arah matahari terbit",
+      "istilah dalam agama tertentu yang merujuk pada bagian timur atau arah ke timur"
+    ],
+    "source": "jidict"
+  },
+  "5b84039234": {
+    "meanings_id": [
+      "mengajak perhatian, simpati, atau minat orang lain; menarik perhatian",
+      "menggambar garis, rencana, atau sketsa dengan alat tulis",
+      "mengalami pilek atau flu",
+      "memainkan alat musik bertali atau tuts"
+    ],
+    "source": "jidict"
+  },
+  "23911a0718": {
+    "meanings_id": [
+      "memainkan alat musik bertali atau keyboard dengan cara menekan atau memetik"
+    ],
+    "source": "jidict"
+  },
+  "e25cf6ed2f": {
+    "meanings_id": [
+      "memiliki tingkat, posisi, atau nilai yang lebih rendah dibandingkan dengan yang lain; rendah",
+      "berada dekat dengan tanah atau permukaan dasar",
+      "memiliki tinggi badan yang pendek",
+      "suara yang dalam, rendah nada, atau volume yang kecil"
+    ],
+    "source": "jidict"
+  },
+  "a81612169c": {
+    "meanings_id": [
+      "Pesawat terbang yang dilengkapi mesin penggerak dan digunakan untuk terbang di udara; pesawat udara"
+    ],
+    "source": "jidict"
+  },
+  "ec5bd86b72": {
+    "meanings_id": [
+      "Arah yang berada di sisi kirinya; sisi kiri; bagian kiri",
+      "Sebuah posisi atau lokasi yang terletak di sebelah kiri",
+      "Dalam konteks sosial atau politik, merujuk pada kelompok atau pihak yang dianggap berhaluan kiri"
+    ],
+    "source": "jidict"
+  },
+  "d91ee7a9ed": {
+    "meanings_id": [
+      "orang; individu dalam masyarakat",
+      "karakter atau kepribadian seseorang",
+      "orang yang berbakat atau memiliki keunggulan tertentu",
+      "orang lain; pihak yang bukan diri sendiri"
+    ],
+    "source": "jidict"
+  },
+  "537f8af3d6": {
+    "meanings_id": [
+      "satu buah atau satu unit dari sesuatu",
+      "digunakan untuk menunjukkan jumlah satu benda tertentu",
+      "menunjukkan bahwa hanya ada satu hal atau satu pilihan",
+      "digunakan untuk menyatakan bahwa sesuatu tidak lebih dari satu"
+    ],
+    "source": "jidict"
+  },
+  "3554fb81b8": {
+    "meanings_id": [
+      "Periode waktu yang berlangsung selama satu bulan kalender",
+      "Bulan pertama dalam tahun kalender",
+      "Nama bulan dalam kalender Jepang yang jatuh pada Januari"
+    ],
+    "source": "jidict"
+  },
+  "3fb1b70809": {
+    "meanings_id": [
+      "satu orang; individu tunggal; orang yang tidak didampingi orang lain",
+      "status lajang; keadaan tidak menikah atau tidak berpasangan",
+      "secara sendiri; melakukan sesuatu tanpa bantuan orang lain",
+      "hanya; semata-mata; sekadar; tanpa tambahan lain"
+    ],
+    "source": "jidict"
+  },
+  "7a9ce8e2df": {
+    "meanings_id": [
+      "waktu libur atau cuti dari pekerjaan atau kegiatan resmi",
+      "masa berhenti dari pekerjaan atau aktivitas tertentu",
+      "waktu luang; waktu senggang; masa bebas dari pekerjaan atau kewajiban",
+      "waktu yang diperlukan untuk melakukan sesuatu"
+    ],
+    "source": "jidict"
+  },
+  "13696bc9b5": {
+    "meanings_id": [
+      "angka yang menunjukkan jumlah seratus; angka yang mengikuti sembilan puluh sembilan dan sebelum seribu",
+      "jumlah yang setara dengan seratus unit",
+      "istilah untuk menyatakan angka seratus dalam sistem angka Jepang dan angka Arab"
+    ],
+    "source": "jidict"
+  },
+  "734d275fd9": {
+    "meanings_id": [
+      "Fasilitas atau bangunan yang digunakan untuk merawat dan menyembuhkan orang yang sakit atau terluka; rumah sakit"
+    ],
+    "source": "jidict"
+  },
+  "c551bc3f7c": {
+    "meanings_id": [
+      "Penyakit atau kondisi tubuh yang tidak sehat, biasanya disertai gejala seperti demam, nyeri, dan ketidaknyamanan; penyakit secara umum; kondisi fisik atau mental yang terganggu akibat gangguan kesehatan",
+      "Perilaku atau kebiasaan buruk yang menyimpang dari norma atau kebiasaan umum; kelainan atau perilaku aneh yang tidak sesuai dengan norma sosial"
+    ],
+    "source": "jidict"
+  },
+  "5d7a8d133b": {
+    "meanings_id": [
+      "tengah hari; waktu antara pagi dan sore ketika matahari berada di puncaknya",
+      "siang hari; waktu antara pagi dan sore",
+      "makan siang; waktu untuk makan di tengah hari"
+    ],
+    "source": "jidict"
+  },
+  "0b492c3209": {
+    "meanings_id": [
+      "makan siang",
+      "makanan yang dimakan pada waktu siang",
+      "hidangan yang biasanya disajikan antara sarapan dan makan malam"
+    ],
+    "source": "jidict"
+  },
+  "230d5c7343": {
+    "meanings_id": [
+      "luas; besar; lebar",
+      "keadaan yang memiliki ruang yang banyak atau jangkauan yang luas",
+      "tidak terikat pada perasaan kecil dan tidak terlalu mempermasalahkan hal-hal sepele"
+    ],
+    "source": "jidict"
+  },
+  "ef9babb012": {
+    "meanings_id": [
+      "film; bahan transparan yang digunakan untuk merekam gambar atau video",
+      "Film yang digunakan dalam produksi film atau karya visual"
+    ],
+    "source": "jidict"
+  },
+  "d156402900": {
+    "meanings_id": [
+      "wadah berbentuk datar yang digunakan untuk memasukkan dan mengirimkan surat atau dokumen"
+    ],
+    "source": "jidict"
+  },
+  "55c1439239": {
+    "meanings_id": [
+      "kolam renang",
+      "permainan biliar",
+      "berkumpul bersama",
+      "tempat untuk mengumpulkan atau menampung air"
+    ],
+    "source": "jidict"
+  },
+  "71e2aefb9d": {
+    "meanings_id": [
+      "garpu; alat makan yang memiliki beberapa cabang untuk menusuk dan mengangkat makanan",
+      "lagu rakyat; lagu tradisional yang berasal dari masyarakat tertentu",
+      "elang; burung pemangsa bersayap besar yang dikenal karena kemampuan terbang dan penglihatannya yang tajam",
+      "Musik folk yang berasal dari suatu daerah dan telah diwariskan secara turun-temurun"
+    ],
+    "source": "jidict"
+  },
+  "15f4136421": {
+    "meanings_id": [
+      "mengeluarkan udara atau angin dengan kuat dari mulut",
+      "tertawa dengan tiba-tiba atau tidak terduga",
+      "memainkan alat musik tiup",
+      "mengeluarkan asap, api, atau cairan dengan kuat"
+    ],
+    "source": "jidict"
+  },
+  "68571540e1": {
+    "meanings_id": [
+      "pakaian",
+      "baju, khususnya pakaian Barat",
+      "kata hitung untuk dosis obat, tegukan teh, hisapan rokok, dan sebagainya"
+    ],
+    "source": "jidict"
+  },
+  "0c1dbd4838": {
+    "meanings_id": [
+      "angka dua",
+      "jumlah yang lebih dari satu tetapi kurang dari tiga",
+      "bentuk kedua dari sesuatu",
+      "usia dua tahun"
+    ],
+    "source": "jidict"
+  },
+  "c518fb9116": {
+    "meanings_id": [
+      "Daging babi",
+      "Daging yang berasal dari hewan babi",
+      "Istilah yang digunakan dalam masakan untuk merujuk pada daging babi"
+    ],
+    "source": "jidict"
+  },
+  "94c2076821": {
+    "meanings_id": [
+      "dua orang",
+      "sepasang",
+      "pasangan"
+    ],
+    "source": "jidict"
+  },
+  "750786cc55": {
+    "meanings_id": [
+      "hari kedua dalam bulan",
+      "dua hari"
+    ],
+    "source": "jidict"
+  },
+  "4162724f9a": {
+    "meanings_id": [
+      "gemuk; tebal (terutama untuk benda panjang seperti tali, batang, atau kawat)",
+      "dalam (suara); tebal; sonor",
+      "berani; tanpa malu; berani; audacious",
+      "tampak berani; tidak tahu malu"
+    ],
+    "source": "jidict"
+  },
+  "eb9acca7ba": {
+    "meanings_id": [
+      "Musim dingin yang datang setelah musim gugur, biasanya berlangsung selama tiga bulan, yaitu bulan Desember, Januari, dan Februari",
+      "Istilah yang merujuk pada periode waktu dengan suhu yang rendah dan sering kali disertai dengan salju",
+      "Dalam konteks budaya Jepang, musim ini sering dikaitkan dengan berbagai tradisi dan festival"
+    ],
+    "source": "jidict"
+  },
+  "5791e248f1": {
+    "meanings_id": [
+      "jatuh (seperti hujan, salju, abu, dll.) dari langit",
+      "turun dari atas",
+      "memancarkan (seperti sinar matahari atau cahaya bulan)",
+      "datang atau tiba (seperti keberuntungan atau nasib buruk)"
+    ],
+    "source": "jidict"
+  },
+  "aa60dd4a11": {
+    "meanings_id": [
+      "tua; berumur; kuno; antik; usang; zaman dahulu",
+      "sudah lama; sejak lama; tradisional",
+      "dari masa lalu yang jauh; lama sekali",
+      "basi; usang; klise; ketinggalan zaman"
+    ],
+    "source": "jidict"
+  },
+  "79ddbb2b98": {
+    "meanings_id": [
+      "Teks yang ditulis untuk mengekspresikan pemikiran atau perasaan",
+      "Kumpulan kalimat yang menyampaikan suatu isi yang terorganisir",
+      "Gaya tulisan atau prosa yang digunakan dalam penulisan",
+      "Sebuah kalimat dalam konteks yang lebih luas"
+    ],
+    "source": "jidict"
+  },
+  "f8fc73bd75": {
+    "meanings_id": [
+      "lembar buku",
+      "tampilan layar situs"
+    ],
+    "source": "jidict"
+  },
+  "619dae70e9": {
+    "meanings_id": [
+      "tidak terampil; buruk; canggung",
+      "tidak bijaksana; tidak peka",
+      "keadaan yang tidak hati-hati; cara yang buruk",
+      "hasil yang kurang baik"
+    ],
+    "source": "jidict"
+  },
+  "91cf4ea2fd": {
+    "meanings_id": [
+      "tempat tidur yang biasanya digunakan untuk tidur",
+      "tempat tidur yang biasanya terdiri dari rangka dan kasur untuk berbaring atau tidur",
+      "tempat tidur dalam konteks umum, sering digunakan dalam pengertian modern"
+    ],
+    "source": "jidict"
+  },
+  "db38ebd955": {
+    "meanings_id": [
+      "hewan peliharaan",
+      "singkatan dari trumpet (terompet)",
+      "Hewan peliharaan yang dirawat dengan kasih sayang",
+      "Individu muda yang disukai atau menjadi favorit"
+    ],
+    "source": "jidict"
+  },
+  "e78074927c": {
+    "meanings_id": [
+      "ruangan atau kamar di dalam rumah yang dipisahkan untuk tempat tinggal",
+      "apartemen atau flat",
+      "istilah singkatan untuk tempat tinggal pegulat sumo"
+    ],
+    "source": "jidict"
+  },
+  "71c372d7b2": {
+    "meanings_id": [
+      "daerah; lingkungan; wilayah",
+      "sisi; tepi",
+      "keadaan; situasi",
+      "garis lurus yang mengelilingi poligon"
+    ],
+    "source": "jidict"
+  },
+  "dd1183b005": {
+    "meanings_id": [
+      "alat tulis berbentuk tabung yang digunakan untuk menulis atau menggambar dengan tinta cair",
+      "Alat tulis yang digunakan untuk menulis dengan tinta, terdiri dari badan pena dan ujung pena",
+      "Ujung pena",
+      "Kegiatan menulis atau berkarya dalam bentuk tulisan"
+    ],
+    "source": "jidict"
+  },
+  "65783b95dd": {
+    "meanings_id": [
+      "usaha untuk memperoleh kemampuan atau pengetahuan melalui belajar atau studi",
+      "ketekunan",
+      "pengurangan harga"
+    ],
+    "source": "jidict"
+  },
+  "84887dde48": {
+    "meanings_id": [
+      "mudah digunakan; praktis; bermanfaat"
+    ],
+    "source": "jidict"
+  },
+  "cfc75623ae": {
+    "meanings_id": [
+      "Penutup kepala yang dikenakan untuk melindungi dari panas, dingin, debu, atau sebagai bagian dari penampilan",
+      "Barang yang dipakai di atas kepala yang biasanya terbuat dari kain, kulit, atau bahan lain, berbentuk menutup kepala"
+    ],
+    "source": "jidict"
+  },
+  "785a997045": {
+    "meanings_id": [
+      "alat tulis berbentuk tabung kecil berisi tinta yang digunakan untuk menulis dengan cara menggerakkan ujungnya di atas kertas",
+      "alat tulis berbentuk tabung yang berisi tinta dan dilengkapi bola kecil di ujungnya yang berputar saat digunakan untuk menulis"
+    ],
+    "source": "jidict"
+  },
+  "f71c69492e": {
+    "meanings_id": [
+      "tempat lain selain itu",
+      "orang benda dan hal lain selain itu",
+      "luar jangkauan kadar dan perkara"
+    ],
+    "source": "jidict"
+  },
+  "ab9f2792c4": {
+    "meanings_id": [
+      "saku pada pakaian atau tas yang digunakan untuk menyimpan barang",
+      "Ruang yang sempit dan dikelilingi untuk menampung sesuatu"
+    ],
+    "source": "jidict"
+  },
+  "418493d941": {
+    "meanings_id": [
+      "Menginginkan sesuatu yang diharapkan atau diidamkan; merasa perlu atau ingin memiliki sesuatu",
+      "(Dalam konteks orang ketiga) menunjukkan keinginan atau harapan agar seseorang melakukan sesuatu",
+      "(Dalam bahasa tidak resmi atau percakapan) menyatakan keinginan pribadi terhadap sesuatu yang diinginkan"
+    ],
+    "source": "jidict"
+  },
+  "2dbe65ee1d": {
+    "meanings_id": [
+      "tempat untuk memasukkan surat atau paket pos; kotak surat",
+      "tempat untuk menerima surat yang dikirim melalui pos; kotak surat",
+      "benda berbentuk tiang atau kolom; tiang",
+      "istilah untuk tugas atau tugas tertentu; misi"
+    ],
+    "source": "jidict"
+  },
+  "785adc4f9d": {
+    "meanings_id": [
+      "Tipis, ramping, atau halus dalam ketebalan atau ukuran",
+      "Kurang lebar atau tidak cukup besar",
+      "Tidak menguntungkan atau membawa keberuntungan",
+      "Dalam konteks tertentu, menunjukkan keadaan yang tidak beruntung atau sial"
+    ],
+    "source": "jidict"
+  },
+  "04ab635f4b": {
+    "meanings_id": [
+      "Bagian kecil berbentuk bulat atau lain-lain yang digunakan untuk menutup, menghias, atau mengikat bagian tertentu dari pakaian seperti bagian depan atau lengan; kancing",
+      "Bagian kecil berbentuk bulat yang digunakan sebagai pengontrol atau pengganti tombol pada perangkat mekanis atau elektronik, yang ditekan dengan jari untuk mengoperasikan alat tersebut"
+    ],
+    "source": "jidict"
+  },
+  "23ec5a0b3d": {
+    "meanings_id": [
+      "bangunan atau fasilitas yang menyediakan penginapan dan layanan lain untuk tamu yang membayar",
+      "Bangunan atau tempat yang disediakan untuk menginap dan beristirahat bagi tamu dengan membayar biaya"
+    ],
+    "source": "jidict"
+  },
+  "0e8f798dbf": {
+    "meanings_id": [
+      "Naskah atau skrip",
+      "Kata ganti untuk menunjuk diri sendiri",
+      "Kata penunjuk waktu saat ini",
+      "Kata untuk menyatakan sesuatu yang asli atau nyata"
+    ],
+    "source": "jidict"
+  },
+  "3839786bac": {
+    "meanings_id": [
+      "Perabot atau struktur yang digunakan untuk menyimpan dan menaruh buku-buku; rak buku; lemari buku",
+      "Tempat atau bangku yang digunakan untuk menyusun buku secara vertikal dan memudahkan pengambilan buku"
+    ],
+    "source": "jidict"
+  },
+  "a59ba12bc5": {
+    "meanings_id": [
+      "Waktu setiap pagi hari; pagi hari setiap hari; waktu di pagi hari yang berulang setiap hari"
+    ],
+    "source": "jidict"
+  },
+  "771fbe6b4d": {
+    "meanings_id": [
+      "setiap bulan; setiap bulan; bulanan"
+    ],
+    "source": "jidict"
+  },
+  "fd1c93832f": {
+    "meanings_id": [
+      "Setiap minggu; dengan frekuensi satu kali dalam setiap minggu"
+    ],
+    "source": "jidict"
+  },
+  "039a696225": {
+    "meanings_id": [
+      "setiap hari; hari-hari yang berurutan tanpa jeda; rutinitas harian yang dilakukan secara berulang setiap hari"
+    ],
+    "source": "jidict"
+  },
+  "83700909d4": {
+    "meanings_id": [
+      "Setiap tahun; periode waktu yang berlangsung selama satu tahun kalendar"
+    ],
+    "source": "jidict"
+  },
+  "319e218950": {
+    "meanings_id": [
+      "bagian yang berada di depan atau menghadap ke arah tertentu; bagian depan; sisi yang menghadap ke depan",
+      "waktu yang terjadi sebelumnya; masa lalu; periode sebelum waktu sekarang",
+      "posisi di bagian depan sesuatu; bagian depan dari suatu benda atau struktur",
+      "bagian tubuh yang berada di depan; bagian tubuh bagian depan; alat kelamin bagian depan"
+    ],
+    "source": "jidict"
+  },
+  "ae3e0a705f": {
+    "meanings_id": [
+      "membengkokkan, melengkungkan, melipat, berbelok",
+      "berbalik arah, berpaling",
+      "menyimpang dari posisi yang benar atau lurus",
+      "menjadi bengkok atau melengkung; berbelok; menyimpang dari garis lurus"
+    ],
+    "source": "jidict"
+  },
+  "b19034ded1": {
+    "meanings_id": [
+      "Tidak enak rasanya, biasanya digunakan untuk makanan atau minuman yang rasanya tidak lezat",
+      "Tidak menyenangkan atau tidak memuaskan dalam suatu situasi atau hubungan",
+      "Tidak baik atau tidak memuaskan dalam hal kualitas atau performa"
+    ],
+    "source": "jidict"
+  },
+  "162e00c6ef": {
+    "meanings_id": [
+      "lagi; kembali; untuk menyatakan pengulangan atau kejadian yang berulang kali terjadi",
+      "juga; selain itu; digunakan untuk menghubungkan dua pernyataan atau hal yang berkaitan",
+      "secara bersamaan; pada waktu yang sama; menunjukkan dua kejadian atau keadaan yang berlangsung bersamaan",
+      "di antara; menunjukkan adanya sesuatu yang berada di tengah-tengah dua hal atau waktu tertentu"
+    ],
+    "source": "jidict"
+  },
+  "6a7163f5f7": {
+    "meanings_id": [
+      "Belum; menunjukkan bahwa sesuatu masih berlangsung, belum selesai, atau belum terjadi",
+      "Masih; menyatakan bahwa keadaan tertentu tetap sama seperti sebelumnya dan belum berubah",
+      "Masih belum; menunjukkan bahwa sesuatu belum tercapai, belum cukup, atau belum dilakukan",
+      "Lebih; digunakan untuk menyatakan bahwa sesuatu lebih dari yang lain atau dalam konteks membandingkan keadaan"
+    ],
+    "source": "jidict"
+  },
+  "4d76d06d84": {
+    "meanings_id": [
+      "Satuan jarak yang setara dengan sekitar 109 meter",
+      "Luas area yang setara dengan 0,99 hektar"
+    ],
+    "source": "jidict"
+  },
+  "6a39701228": {
+    "meanings_id": [
+      "menunggu; menanti; berada dalam keadaan menunggu sesuatu yang akan terjadi atau datang",
+      "menantikan dengan harapan atau antisipasi terhadap sesuatu yang akan datang",
+      "bergantung pada; membutuhkan; bergantung pada sesuatu atau seseorang"
+    ],
+    "source": "jidict"
+  },
+  "27f9d40392": {
+    "meanings_id": [
+      "korek api yang digunakan untuk menyalakan api",
+      "pertandingan dalam kompetisi",
+      "cocok atau sesuai dengan; cocok; sesuai",
+      "Pemantik kecil berbentuk batang yang digunakan untuk menyalakan api dengan menggosokkan bagian yang kasar pada ujungnya"
+    ],
+    "source": "jidict"
+  },
+  "7734194821": {
+    "meanings_id": [
+      "Lubang pada dinding atau atap bangunan yang dilengkapi dengan bingkai atau penutup, berfungsi untuk memasukkan cahaya dan udara ke dalam ruangan",
+      "Jendela yang terbuka pada bangunan yang memungkinkan pengamatan kondisi luar ruangan"
+    ],
+    "source": "jidict"
+  },
+  "ab36109960": {
+    "meanings_id": [
+      "Berbentuk bulat atau melingkar; memiliki bentuk yang menyerupai lingkaran; spherical",
+      "Halus dan tanpa sudut tajam",
+      "Harmonious, tenang, damai, ramah, atau bersahabat",
+      "Menunjukkan keadaan yang selesai atau selesai dengan baik, seperti dalam ungkapan \"丸く収まる\" (berakhir secara damai atau memuaskan)"
+    ],
+    "source": "jidict"
+  },
+  "a0ff0f67c8": {
+    "meanings_id": [
+      "angka sepuluh ribu",
+      "jumlah yang sangat besar atau tak terhitung",
+      "segala sesuatu; seluruhnya",
+      "berbagai macam; beragam"
+    ],
+    "source": "jidict"
+  },
+  "6318b0423a": {
+    "meanings_id": [
+      "Alat tulis yang menggunakan mekanisme katup dan tinta yang tersimpan di dalamnya, memungkinkan pengguna menulis secara lancar dan berkelanjutan"
+    ],
+    "source": "jidict"
+  },
+  "7309a238e8": {
+    "meanings_id": [
+      "Menggosok atau menggosok-gosok sesuatu agar menjadi bersih, mengilap, atau halus",
+      "Mengasah, mengasah-ulang, atau memperhalus suatu permukaan atau benda agar menjadi tajam, bersih, atau halus",
+      "Meningkatkan kualitas, kemampuan, atau keahlian melalui latihan, latihan intensif, atau usaha terus-menerus"
+    ],
+    "source": "jidict"
+  },
+  "f1046f3190": {
+    "meanings_id": [
+      "Arah yang berada di sisi kanan atau sebelah kanan dari posisi tertentu; sisi kanan; kanan",
+      "Istilah yang digunakan dalam tulisan vertikal Jepang untuk merujuk pada bagian yang disebutkan sebelumnya atau yang tertera di atas",
+      "Sebutan untuk tangan kanan; sisi kanan tubuh"
+    ],
+    "source": "jidict"
+  },
+  "8568eded6e": {
+    "meanings_id": [
+      "Berukuran kecil dari ujung ke ujung atau dari bagian ke bagian lain; tidak panjang",
+      "Memiliki durasi atau jarak waktu yang singkat",
+      "Tidak berlangsung lama atau berlangsung dalam waktu yang relatif singkat"
+    ],
+    "source": "jidict"
+  },
+  "69a792520f": {
+    "meanings_id": [
+      "cairan bening, tidak berwarna, tidak berbau, dan tidak berasa yang terdapat di alam dan sangat penting bagi kehidupan",
+      "cairan yang bersifat cair dan mengalir, biasanya terdapat dalam jaringan makhluk hidup atau sebagai bagian dari proses alam",
+      "banjir atau air yang meluap ke daratan akibat hujan deras atau pencairan salju",
+      "air yang disediakan untuk keperluan olahraga, seperti latihan atau pertandingan, biasanya diberikan kepada atlet sebelum bertanding"
+    ],
+    "source": "jidict"
+  },
+  "0c8a588e53": {
+    "meanings_id": [
+      "Tempat di mana barang dipajang dan dijual kepada pelanggan; toko; warung; kedai",
+      "Tempat usaha yang menyediakan jasa atau layanan kepada pelanggan; kedai jasa; restoran",
+      "Bangunan atau ruang yang digunakan untuk kegiatan perdagangan atau usaha komersial"
+    ],
+    "source": "jidict"
+  },
+  "db35a99e28": {
+    "meanings_id": [
+      "memberi contoh atau teladan yang patut diikuti",
+      "melakukan sesuatu yang mengejutkan atau mengesankan orang lain"
+    ],
+    "source": "jidict"
+  },
+  "dc29195f18": {
+    "meanings_id": [
+      "jalan atau jalur yang digunakan untuk kendaraan atau pejalan kaki; jalan raya; jalan umum; jalan setapak; jalur",
+      "rute atau jalur yang diambil untuk mencapai suatu tempat; perjalanan; lintasan",
+      "jarak tempuh atau perjalanan dari satu tempat ke tempat lain; perjalanan; jarak",
+      "jalur atau rute menuju kemenangan atau keberhasilan; jalan menuju keberhasilan; jalan kemenangan"
+    ],
+    "source": "jidict"
+  },
+  "1713d0bbe8": {
+    "meanings_id": [
+      "Hari ketiga dalam satu bulan kalender",
+      "Periode selama tiga hari"
+    ],
+    "source": "jidict"
+  },
+  "b36b221d33": {
+    "meanings_id": [
+      "Angka yang menunjukkan jumlah tiga",
+      "Kata untuk menyebutkan jumlah tiga benda atau hal",
+      "Usia tiga tahun"
+    ],
+    "source": "jidict"
+  },
+  "85e4ba2f28": {
+    "meanings_id": [
+      "Warna hijau yang biasanya terlihat pada daun, rumput, atau tanaman lainnya; warna yang menyerupai daun segar",
+      "Kehijauan yang meliputi area atau benda yang ditumbuhi tanaman hijau",
+      "Istilah yang merujuk pada warna hijau secara umum dalam konteks warna atau warna alami"
+    ],
+    "source": "jidict"
+  },
+  "d2b9c47656": {
+    "meanings_id": [
+      "Kata yang digunakan untuk menyapa atau merujuk kepada semua orang yang sedang diajak bicara atau disebutkan, termasuk keluarga, teman, atau orang banyak",
+      "Kata hormat yang dipakai untuk menyapa sekelompok orang secara sopan",
+      "Kata yang digunakan untuk menyebut semua anggota suatu kelompok atau masyarakat secara umum"
+    ],
+    "source": "jidict"
+  },
+  "84e465b526": {
+    "meanings_id": [
+      "arah yang berada di sebelah selatan",
+      "bagian dari kompas yang menunjukkan arah selatan",
+      "arah mata angin yang menunjukkan ke arah matahari terbenam di belahan bumi utara"
+    ],
+    "source": "jidict"
+  },
+  "e8cdf8b85a": {
+    "meanings_id": [
+      "organ tubuh yang terletak di sisi kepala yang berfungsi untuk mendengar suara dan merasakan suara; bentuknya menyerupai bentuk telinga",
+      "kemampuan mendengar atau proses mendengar",
+      "bagian tepi atau pinggiran dari suatu benda datar seperti kertas atau kain yang dipotong dari bagian tepinya"
+    ],
+    "source": "jidict"
+  },
+  "85b37b6884": {
+    "meanings_id": [
+      "mengawasi atau mengurus sesuatu atau seseorang; menjaga; mengawasi",
+      "mencoba melakukan sesuatu; memberi usaha; mencoba"
+    ],
+    "source": "jidict"
+  },
+  "bf44ddad08": {
+    "meanings_id": [
+      "Hari keenam dalam satu bulan kalender",
+      "Periode waktu yang berlangsung selama enam hari"
+    ],
+    "source": "jidict"
+  },
+  "8e862f05f0": {
+    "meanings_id": [
+      "sisi yang berlawanan; arah yang berlawanan",
+      "di sana; arah itu; jauh; di luar",
+      "pihak lain; orang lain",
+      "masa depan (mulai dari sekarang)"
+    ],
+    "source": "jidict"
+  },
+  "0a3894175f": {
+    "meanings_id": [
+      "sulit; keras; merepotkan; rumit; serius (penyakit, masalah, dll)",
+      "tidak mungkin; tidak dapat dilaksanakan",
+      "rewel; pilih-pilih; sulit untuk menyenangkan; tidak senang",
+      "suram; muram; cemberut; serius (ekspresi)"
+    ],
+    "source": "jidict"
+  },
+  "7ecc2c4bfc": {
+    "meanings_id": [
+      "angka enam",
+      "usia enam tahun",
+      "pukul enam (dalam sistem waktu lama)"
+    ],
+    "source": "jidict"
+  },
+  "5028971b39": {
+    "meanings_id": [
+      "Sebuah kawasan pemukiman yang terdiri dari kumpulan rumah dan tanah yang terorganisir",
+      "Salah satu unit administrasi dalam pembagian wilayah pemerintahan",
+      "Masyarakat desa atau komunitas yang memiliki ikatan sosial tertentu"
+    ],
+    "source": "jidict"
+  },
+  "ae534d4ca8": {
+    "meanings_id": [
+      "mata; bola mata",
+      "penglihatan; visi",
+      "tatapan; pandangan",
+      "perhatian; observasi"
+    ],
+    "source": "jidict"
+  },
+  "eb5450490b": {
+    "meanings_id": [
+      "satuan panjang dalam sistem metrik yang setara dengan 100 sentimeter atau 1/1000 kilometer"
+    ],
+    "source": "jidict"
+  },
+  "72eb77e07a": {
+    "meanings_id": [
+      "kacamata",
+      "penilaian",
+      "diskriminasi",
+      "wawasan"
+    ],
+    "source": "jidict"
+  },
+  "c5b7ad76fd": {
+    "meanings_id": [
+      "Keadaan yang sudah terwujud atau tercapai",
+      "Keadaan yang telah mencapai tingkat yang cukup",
+      "Keadaan yang terjadi lebih cepat dari yang diperkirakan",
+      "Keadaan yang menunjukkan tidak ada kelonggaran hingga batas tertentu"
+    ],
+    "source": "jidict"
+  },
+  "3ae16ad93a": {
+    "meanings_id": [
+      "sekali lagi",
+      "untuk yang kedua kalinya"
+    ],
+    "source": "jidict"
+  },
+  "d10bb92f3e": {
+    "meanings_id": [
+      "Hari keempat dalam minggu"
+    ],
+    "source": "jidict"
+  },
+  "16fda19d79": {
+    "meanings_id": [
+      "memegang (dalam tangan); mengambil; membawa",
+      "memiliki; mempunyai; memiliki hak milik",
+      "mempertahankan; menjaga",
+      "bertahan; tahan lama; terus ada"
+    ],
+    "source": "jidict"
+  },
+  "a8f5f4c59e": {
+    "meanings_id": [
+      "Lebih lanjut; lebih banyak",
+      "lebih",
+      "bahkan lebih",
+      "lebih lama"
+    ],
+    "source": "jidict"
+  },
+  "782272bfda": {
+    "meanings_id": [
+      "benda; objek; artikel; substansi; bahan",
+      "barang milik; kepemilikan; harta",
+      "segala sesuatu; sesuatu; apapun; segalanya; tidak ada",
+      "kualitas"
+    ],
+    "source": "jidict"
+  },
+  "5b92758003": {
+    "meanings_id": [
+      "gerbang atau pintu masuk yang menjadi struktur untuk akses ke suatu bangunan atau area",
+      "cabang ilmu yang berdasarkan ajaran seorang guru tunggal",
+      "divisi dalam taksonomi biologi, berada di bawah 'kerajaan' dan di atas 'kelas'",
+      "kata hitung untuk meriam"
+    ],
+    "source": "jidict"
+  },
+  "4f0f6b6ae7": {
+    "meanings_id": [
+      "pertanyaan yang diajukan untuk pemikiran atau analisis",
+      "hal yang menjadi objek diskusi atau perdebatan",
+      "masalah yang perlu diselesaikan",
+      "hal yang menjadi sasaran kritik atau hukuman"
+    ],
+    "source": "jidict"
+  },
+  "8d29f60b23": {
+    "meanings_id": [
+      "toko yang menjual sayuran dan buah-buahan",
+      "pedagang sayur",
+      "orang yang memiliki pengetahuan luas dalam berbagai bidang"
+    ],
+    "source": "jidict"
+  },
+  "936289666e": {
+    "meanings_id": [
+      "Sayuran yang umumnya digunakan sebagai makanan pendamping, biasanya ditanam di kebun atau ladang",
+      "Tumbuhan yang termasuk dalam kategori sayuran, termasuk jamur",
+      "Istilah yang merujuk pada sayuran hijau dan jenis-jenisnya"
+    ],
+    "source": "jidict"
+  },
+  "ead1ae2736": {
+    "meanings_id": [
+      "mudah; sederhana",
+      "dalam keadaan segera",
+      "tidak sulit"
+    ],
+    "source": "jidict"
+  },
+  "33b86212ca": {
+    "meanings_id": [
+      "murah",
+      "tidak berharga",
+      "tenang; damai; sepi"
+    ],
+    "source": "jidict"
+  },
+  "d4a1d27d3b": {
+    "meanings_id": [
+      "istirahat; waktu luang; jeda",
+      "liburan; hari libur; ketidakhadiran; penangguhan",
+      "masa dormansi (seperti pada ulat sutra sebelum mengganti kulit)"
+    ],
+    "source": "jidict"
+  },
+  "3e3efcb45f": {
+    "meanings_id": [
+      "tidak hadir; mengambil cuti",
+      "beristirahat; mengambil waktu istirahat",
+      "pergi tidur; berbaring untuk tidur; pensiun"
+    ],
+    "source": "jidict"
+  },
+  "62c4216674": {
+    "meanings_id": [
+      "angka delapan",
+      "usia delapan tahun",
+      "pukul dua (dalam sistem waktu lama)"
+    ],
+    "source": "jidict"
+  },
+  "e8a5cbdf0a": {
+    "meanings_id": [
+      "gunung; bukit",
+      "tambang (misalnya, tambang batu bara)",
+      "tumpukan; timbunan",
+      "puncak; klimaks; titik kritis"
+    ],
+    "source": "jidict"
+  },
+  "f81d503d6f": {
+    "meanings_id": [
+      "mengizinkan atau menyebabkan seseorang pergi atau melakukan sesuatu",
+      "menggerakkan atau memindahkan sesuatu ke tempat tertentu",
+      "memberikan manfaat atau keuntungan kepada diri sendiri atau orang lain",
+      "bentuk kasual dari kata \"melakukan\""
+    ],
+    "source": "jidict"
+  },
+  "285b008622": {
+    "meanings_id": [
+      "waktu antara senja dan malam hari",
+      "suasana saat hari mulai gelap",
+      "waktu menjelang malam"
+    ],
+    "source": "jidict"
+  },
+  "ae2b9f6d7e": {
+    "meanings_id": [
+      "makanan yang disajikan pada malam hari",
+      "makan malam",
+      "hidangan yang biasanya dimakan setelah sore hari"
+    ],
+    "source": "jidict"
+  },
+  "8b86921749": {
+    "meanings_id": [
+      "kantor pos yang menangani layanan pengiriman surat, tabungan, dan asuransi"
+    ],
+    "source": "jidict"
+  },
+  "39fff8fc4b": {
+    "meanings_id": [
+      "malam sebelumnya",
+      "malam kemarin",
+      "waktu antara sore dan malam pada hari sebelumnya"
+    ],
+    "source": "jidict"
+  },
+  "50b217ed0b": {
+    "meanings_id": [
+      "terkenal",
+      "memiliki nama yang baik dan dikenal luas",
+      "keadaan atau sifat yang menunjukkan ketenaran"
+    ],
+    "source": "jidict"
+  },
+  "78c044b951": {
+    "meanings_id": [
+      "butiran putih yang jatuh dari langit saat musim dingin, terdiri dari kristal es yang membeku",
+      "cuaca yang ditandai dengan turunnya salju",
+      "proses turunnya salju",
+      "perumpamaan untuk sesuatu yang berwarna putih"
+    ],
+    "source": "jidict"
+  },
+  "4f8e83945d": {
+    "meanings_id": [
+      "hari kedelapan dalam bulan",
+      "periode waktu selama delapan hari"
+    ],
+    "source": "jidict"
+  },
+  "1907b6fc38": {
+    "meanings_id": [
+      "Pakaian bergaya Barat, seperti kemeja, jaket, gaun, celana, dan rok",
+      "Pakaian yang berbeda dari pakaian tradisional Jepang"
+    ],
+    "source": "jidict"
+  },
+  "19db29fbbb": {
+    "meanings_id": [
+      "dengan baik, dengan lancar atau secara memuaskan",
+      "sering, sering kali",
+      "secara umum, biasanya",
+      "dengan hati-hati, dengan teliti"
+    ],
+    "source": "jidict"
+  },
+  "4cb7c969c4": {
+    "meanings_id": [
+      "sisi dari suatu benda, seperti kotak atau wadah",
+      "posisi yang bersebelahan atau di samping; dekat dengan",
+      "tidak terkait langsung atau tidak saling terhubung",
+      "dari sisi ke sisi; lebar; jarak antara dua sisi suatu benda"
+    ],
+    "source": "jidict"
+  },
+  "222ae96df7": {
+    "meanings_id": [
+      "hari keempat dalam satu bulan",
+      "periode selama empat hari"
+    ],
+    "source": "jidict"
+  },
+  "1000ee441a": {
+    "meanings_id": [
+      "empat",
+      "usia empat tahun",
+      "sistem waktu lama yang menunjukkan pukul sepuluh",
+      "istilah untuk pegangan silang dalam olahraga bela diri"
+    ],
+    "source": "jidict"
+  },
+  "76f05a0739": {
+    "meanings_id": [
+      "mengundang seseorang untuk datang ke suatu tempat atau acara",
+      "menamai atau memberi nama pada sesuatu",
+      "mengumpulkan atau menarik perhatian orang atau dukungan",
+      "secara arkais, mengambil sebagai istri"
+    ],
+    "source": "jidict"
+  },
+  "eb7e675902": {
+    "meanings_id": [
+      "Membaca teks tertulis dengan melihat dan memahami isi tulisan tersebut",
+      "Menghitung atau menilai jumlah atau nilai sesuatu berdasarkan bacaan",
+      "Menebak, memprediksi, atau memahami pikiran orang lain melalui pengamatan atau intuisi"
+    ],
+    "source": "jidict"
+  },
+  "6c214111ea": {
+    "meanings_id": [
+      "Kata penghubung yang menyatakan sebab, alasan, atau dasar dari sesuatu",
+      "Kata yang digunakan untuk menunjukkan pilihan atau alternatif",
+      "daripada",
+      "dari; keluar dari; sejak; pada; di"
+    ],
+    "source": "jidict"
+  },
+  "1a0aec6793": {
+    "meanings_id": [
+      "waktu setelah matahari terbenam hingga muncul kembali keesokan harinya, biasanya gelap dan digunakan untuk berbagai aktivitas malam hari",
+      "waktu malam hari",
+      "makan malam"
+    ],
+    "source": "jidict"
+  },
+  "83da293775": {
+    "meanings_id": [
+      "Kurang kuat atau tahan terhadap tekanan, beban, atau gangguan; tidak kokoh; lemah; rapuh; mudah rusak atau patah",
+      "Tidak memiliki kekuatan atau daya tahan yang cukup dalam melakukan sesuatu; tidak mampu bertahan lama; tidak stabil",
+      "Tidak mampu melakukan atau mencapai sesuatu dengan efektif karena kekurangan kekuatan, kemampuan, atau keberanian",
+      "Dalam konteks minuman, menunjukkan tingkat alkohol yang rendah atau rasa yang tidak kuat"
+    ],
+    "source": "jidict"
+  },
+  "61fd50f12e": {
+    "meanings_id": [
+      "Bulan setelah bulan ini; bulan berikutnya dalam urutan kalender"
+    ],
+    "source": "jidict"
+  },
+  "7a4ef637be": {
+    "meanings_id": [
+      "minggu yang mengikuti minggu ini"
+    ],
+    "source": "jidict"
+  },
+  "c68f2caa2f": {
+    "meanings_id": [
+      "Tahun setelah tahun berjalan saat ini; tahun berikutnya; tahun yang akan datang"
+    ],
+    "source": "jidict"
+  },
+  "670f2dd0dc": {
+    "meanings_id": [
+      "perangkat elektronik yang digunakan untuk menerima siaran radio",
+      "siaran radio sebagai media penyiaran",
+      "radio",
+      "isi siaran yang disiarkan melalui alat tersebut"
+    ],
+    "source": "jidict"
+  },
+  "924572e50c": {
+    "meanings_id": [
+      "perangkat elektronik yang berfungsi sebagai radio dan pemutar kaset yang dapat dibawa dan digunakan secara portabel",
+      "Perangkat yang menggabungkan radio dan pemutar kaset pita menjadi satu unit"
+    ],
+    "source": "jidict"
+  },
+  "dc7d39c7af": {
+    "meanings_id": [
+      "orang yang belajar di luar negeri, biasanya untuk tujuan pendidikan"
+    ],
+    "source": "jidict"
+  },
+  "0139a208fe": {
+    "meanings_id": [
+      "Orang tua; ayah dan ibu secara bersamaan"
+    ],
+    "source": "jidict"
+  },
+  "ee85169acd": {
+    "meanings_id": [
+      "Proses memasak bahan makanan dan menyajikannya agar dapat dimakan saat makan",
+      "Penanganan atau pengelolaan sesuatu, termasuk urusan administrasi atau pengelolaan"
+    ],
+    "source": "jidict"
+  },
+  "2ba96bef9a": {
+    "meanings_id": [
+      "Perbuatan bepergian dari tempat tinggal untuk tujuan rekreasi, pendidikan, atau keperluan lainnya; perjalanan; wisata; perjalanan jarak jauh; perjalanan wisata; perjalanan ke tempat lain; perjalanan yang dilakukan untuk bersenang-senang atau mengunjungi tempat baru; perjalanan yang dilakukan dengan sengaja untuk berlibur atau berwisata"
+    ],
+    "source": "jidict"
+  },
+  "92b3bb727e": {
+    "meanings_id": [
+      "Angka nol yang menunjukkan tidak adanya jumlah atau nilai",
+      "Simbol atau angka yang mewakili angka nol dalam sistem penomoran",
+      "Konsep kekosongan atau ketiadaan dalam pengukuran atau perhitungan"
+    ],
+    "source": "jidict"
+  },
+  "f7a15687a1": {
+    "meanings_id": [
+      "Alat listrik berbentuk kotak yang digunakan untuk menyimpan makanan dan minuman dengan suhu dingin agar tetap segar dan awet"
+    ],
+    "source": "jidict"
+  },
+  "0455201fe6": {
+    "meanings_id": [
+      "rekaman (misalnya LP atau kaset)",
+      "catatan hasil pencapaian atau prestasi dalam olahraga atau kompetisi",
+      "struktur data yang menyimpan informasi dalam komputer",
+      "rekaman suara yang disimpan dalam bentuk piringan tersebut"
+    ],
+    "source": "jidict"
+  },
+  "31893e4378": {
+    "meanings_id": [
+      "tempat atau bangunan di mana makanan dan minuman disajikan untuk dinikmati oleh pelanggan",
+      "Tempat makan yang menyajikan berbagai jenis masakan, terutama masakan Barat"
+    ],
+    "source": "jidict"
+  },
+  "d23f06249a": {
+    "meanings_id": [
+      "kegiatan mengulang-ulang untuk meningkatkan kemampuan atau keahlian",
+      "proses latihan yang dilakukan secara berulang-ulang untuk mencapai tingkat keahlian tertentu",
+      "latihan atau latihan fisik yang dilakukan secara rutin untuk memperbaiki keterampilan atau kekuatan"
+    ],
+    "source": "jidict"
+  },
+  "5fc0f979e6": {
+    "meanings_id": [
+      "lorong atau jalan sempit yang menghubungkan ruangan-ruangan dalam sebuah bangunan; koridor; jalan di dalam gedung"
+    ],
+    "source": "jidict"
+  },
+  "f9ccc7bfdf": {
+    "meanings_id": [
+      "angka yang mengikuti lima dalam sistem angka Jepang",
+      "bilangan yang menunjukkan jumlah enam",
+      "angka yang dilambangkan dengan karakter kanji 六 dan dibaca ろく"
+    ],
+    "source": "jidict"
+  },
+  "38249a2dd2": {
+    "meanings_id": [
+      "Kemeja berkerah yang dikenakan oleh pria, biasanya berwarna putih dan digunakan sebagai pakaian resmi atau formal; sering dipakai di bawah jas jas dan dikenakan dalam acara resmi atau kantor; memiliki kerah yang dapat dilengkapi dengan pengait atau kancing, dan biasanya memiliki lengan panjang dengan manset"
+    ],
+    "source": "jidict"
+  },
+  "640761cb8b": {
+    "meanings_id": [
+      "muda; berusia muda; belum mencapai usia dewasa",
+      "belum matang; belum sepenuhnya berkembang",
+      "jumlah kecil; sedikit; rendah jumlahnya"
+    ],
+    "source": "jidict"
+  },
+  "ecee43eb04": {
+    "meanings_id": [
+      "memahami atau mengerti sesuatu secara benar dan jelas; mengetahui arti atau maksud sesuatu",
+      "menjadi jelas atau diketahui, misalnya setelah dipelajari atau diselidiki; terungkap atau ditemukan",
+      "menyatakan persetujuan atau pengertian terhadap sesuatu; menyatakan bahwa seseorang memahami atau setuju dengan apa yang dikatakan atau dilakukan"
+    ],
+    "source": "jidict"
+  },
+  "0ca0de9dea": {
+    "meanings_id": [
+      "lupa terhadap sesuatu yang pernah diketahui atau dialami; kehilangan ingatan terhadap sesuatu",
+      "secara tidak sengaja melupakan atau tidak menyadari sesuatu; tidak ingat akan sesuatu karena kelalaian",
+      "meninggalkan atau tidak membawa sesuatu secara tidak sengaja",
+      "tidak mengingat atau tidak menyadari keberadaan atau keberlangsungan sesuatu"
+    ],
+    "source": "jidict"
+  },
+  "d5c2e69813": {
+    "meanings_id": [
+      "Kata ganti orang pertama yang digunakan untuk merujuk kepada diri sendiri; aku atau saya",
+      "Kata yang berfungsi sebagai penanda subjek dalam kalimat yang menunjukkan orang yang berbicara",
+      "Konsep yang berkaitan dengan individu secara pribadi, termasuk urusan pribadi dan kepentingan sendiri",
+      "Sikap atau sifat yang menunjukkan kecenderungan untuk memprioritaskan kepentingan sendiri dan bersifat egois"
+    ],
+    "source": "jidict"
+  },
+  "b1d440d4e1": {
+    "meanings_id": [
+      "Mengangkut atau membawa sesuatu dari satu tempat ke tempat lain, terutama melintasi air seperti sungai atau laut; menyeberangkan; mengantar dengan perahu atau kapal",
+      "Menyerahkan atau memberikan sesuatu dari satu orang kepada orang lain secara langsung; menyerahkan secara fisik atau simbolis",
+      "Menyusun atau meletakkan sesuatu secara melintang atau melintang di atas sesuatu yang lain",
+      "Mengalihkan atau memindahkan sesuatu dari satu posisi ke posisi lain; mentransfer; berpindah tangan"
+    ],
+    "source": "jidict"
+  },
+  "78255b9860": {
+    "meanings_id": [
+      "Melintasi atau melewati suatu tempat, seperti jalan, sungai, atau batas wilayah; menyeberang; berpindah dari satu sisi ke sisi lain",
+      "Meluas, menjangkau, atau mencakup suatu wilayah, periode waktu, atau ruang tertentu; meliputi; tersebar",
+      "Berfungsi sebagai penghubung atau perantara antara dua tempat atau keadaan",
+      "Berlangsung secara berkelanjutan dari satu titik ke titik lain; meliputi rentang waktu atau ruang tertentu"
+    ],
+    "source": "jidict"
+  },
+  "13b6dbec03": {
+    "meanings_id": [
+      "buruk, tidak baik, tidak memuaskan",
+      "berkualitas rendah, tidak memenuhi standar",
+      "jahat, berdosa, tidak bermoral",
+      "tidak menarik secara visual atau estetis"
+    ],
+    "source": "jidict"
+  }
+}

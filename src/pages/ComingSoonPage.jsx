@@ -40,14 +40,22 @@ export default function ComingSoonPage() {
 
       <section className="roadmap-grid" aria-label="Daftar fitur yang direncanakan">
         {PLANNED_FEATURES.map((feat) => (
-          <article key={feat.id} className="roadmap-card">
+          <article
+            key={feat.id}
+            className={`roadmap-card ${feat.isPartiallyCompleted ? 'is-partial-done' : ''}`}
+          >
             <div>
               <div className="roadmap-card-top">
                 <div className="roadmap-kanji-stamp" lang="ja" aria-hidden="true">
                   {feat.kanjiMark}
                 </div>
                 <div>
-                  <span className="level-tag">{feat.tag}</span>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', flexWrap: 'wrap' }}>
+                    <span className="level-tag">{feat.tag}</span>
+                    {feat.statusBadge && (
+                      <span className="roadmap-status-badge">✓ {feat.statusBadge}</span>
+                    )}
+                  </div>
                   <h2 className="roadmap-title">{feat.title}</h2>
                 </div>
               </div>
@@ -65,8 +73,8 @@ export default function ComingSoonPage() {
         <Link to="/" className="btn btn-primary">
           Kembali ke Dashboard
         </Link>
-        <Link to="/kotoba" className="btn btn-secondary">
-          Mulai belajar Kotoba
+        <Link to="/kotoba?level=N5" className="btn btn-secondary">
+          Coba Kotoba N5 (Arti Indonesia)
         </Link>
       </div>
     </div>

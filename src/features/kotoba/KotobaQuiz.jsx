@@ -1,5 +1,11 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { getVocabList, hasKanjiCharacter } from '../../data/dataset';
+import {
+  formatVocabQuizGloss,
+  getIndonesianMeaningsList,
+  hasIndonesianMeaning,
+  resolveVocabMeaning,
+} from '../../data/meaningsId';
 import { JLPT_LEVELS, getMeaningsList } from '../../config/features';
 import { checkVocabRomaji } from '../../utils/romaji';
 import { useProgress } from '../../context/ProgressContext';
@@ -15,21 +21,42 @@ const ROUND_LENGTH = 10;
 
 const KOTOBA_MODES = [
   {
+    id: 'ja-id',
+    title: 'Jepang → Indonesia',
+    badge: 'Arti Indonesia',
+    requiresIdOverlay: true,
+    description:
+      'Lihat kosakata Jepang beserta bacaannya, lalu pilih arti Bahasa Indonesia yang tepat.',
+  },
+  {
+    id: 'id-ja',
+    title: 'Indonesia → Jepang',
+    badge: 'Ingat dari Indonesia',
+    requiresIdOverlay: true,
+    description:
+      'Lihat arti Bahasa Indonesia dan temukan kosakata bahasa Jepang yang sesuai.',
+  },
+  {
     id: 'ja-en',
     title: 'Jepang → Inggris',
-    badge: 'Arti kata',
-    description: 'Lihat kosakata Jepang beserta bacaannya, lalu pilih arti bahasa Inggris yang tepat.',
+    badge: 'Arti Inggris',
+    requiresIdOverlay: false,
+    description:
+      'Lihat kosakata Jepang beserta bacaannya, lalu pilih arti bahasa Inggris yang tepat.',
   },
   {
     id: 'en-ja',
     title: 'Inggris → Jepang',
-    badge: 'Ingat kosakata',
-    description: 'Lihat arti bahasa Inggris dan temukan kosakata bahasa Jepang yang sesuai.',
+    badge: 'Ingat dari Inggris',
+    requiresIdOverlay: false,
+    description:
+      'Lihat arti bahasa Inggris dan temukan kosakata bahasa Jepang yang sesuai.',
   },
   {
     id: 'romaji',
     title: 'Ketik Romaji',
     badge: 'Toleran salah ketik',
+    requiresIdOverlay: false,
     description:
       'Ketik bacaan romaji dari kata Jepang yang muncul. Kesalahan ketik kecil dan variasi ejaan tetap diterima.',
   },
@@ -37,23 +64,40 @@ const KOTOBA_MODES = [
     id: 'kanji-read',
     title: 'Baca Kanji',
     badge: 'Tanpa furigana',
+    requiresIdOverlay: false,
     description:
       'Uji kemampuan membaca kosakata ber-kanji tanpa bantuan furigana dan pilih bacaan kana yang benar.',
   },
 ];
 
-function formatMeaningText(item) {
-  return getMeaningsList(item).slice(0, 3).join('; ');
+function formatEnglishText(item) {
+  return formatVocabQuizGloss(getMeaningsList(item));
 }
 
-function buildKotobaQuestions(modeId, level, onlyFavoritesSet = null) {
+function formatIndonesianText(item) {
+  return formatVocabQuizGloss(getIndonesianMeaningsList(item));
+}
+
+function formatPreferredHint(item, preferredLocale) {
+  const resolved = resolveVocabMeaning(item, preferredLocale);
+  const text = formatVocabQuizGloss(resolved.meanings);
+  return resolved.isFallbackEn ? `${text} [EN]` : text;
+}
+
+export function buildKotobaQuestions(modeId, level, onlyFavoritesSet = null) {
   const fullLevelList = getVocabList(level);
   let candidatePool = fullLevelList;
 
-  if (modeId === 'kanji-read') {
+  if (modeId === 'ja-id' || modeId === 'id-ja') {
+    candidatePool = fullLevelList.filter(hasIndonesianMeaning);
+  } else if (modeId === 'kanji-read') {
     candidatePool = fullLevelList.filter(
       (v) => hasKanjiCharacter(v.word) && v.reading && v.word !== v.reading
     );
+  }
+
+  if (candidatePool.length < 4) {
+    return [];
   }
 
   let targetSource = candidatePool;
@@ -75,11 +119,37 @@ function buildKotobaQuestions(modeId, level, onlyFavoritesSet = null) {
       };
     }
 
-    if (modeId === 'ja-en') {
-      const distractors = pickDistractors(candidatePool, item, 3, (v) => formatMeaningText(v));
+    if (modeId === 'ja-id') {
+      const distractors = pickDistractors(candidatePool, item, 3, (v) =>
+        formatIndonesianText(v)
+      );
       const options = shuffleArray([item, ...distractors]).map((opt) => ({
         value: opt.id,
-        label: formatMeaningText(opt),
+        label: formatIndonesianText(opt),
+      }));
+      return { item, kind: 'choice', options };
+    }
+
+    if (modeId === 'id-ja') {
+      const distractors = pickDistractors(candidatePool, item, 3, (v) => v.word);
+      const options = shuffleArray([item, ...distractors]).map((opt) => ({
+        value: opt.id,
+        label:
+          opt.reading && opt.reading !== opt.word
+            ? `${opt.word}（${opt.reading}）`
+            : opt.word,
+        isJp: true,
+      }));
+      return { item, kind: 'choice', options };
+    }
+
+    if (modeId === 'ja-en') {
+      const distractors = pickDistractors(candidatePool, item, 3, (v) =>
+        formatEnglishText(v)
+      );
+      const options = shuffleArray([item, ...distractors]).map((opt) => ({
+        value: opt.id,
+        label: formatEnglishText(opt),
       }));
       return { item, kind: 'choice', options };
     }
@@ -98,7 +168,6 @@ function buildKotobaQuestions(modeId, level, onlyFavoritesSet = null) {
     }
 
     // modeId === 'kanji-read'
-    // Pilih pengecoh dengan panjang bacaan mirip agar lebih bermutu
     const similarLengthPool = candidatePool.filter(
       (v) => Math.abs((v.reading?.length || 0) - (item.reading?.length || 0)) <= 1
     );
@@ -114,10 +183,18 @@ function buildKotobaQuestions(modeId, level, onlyFavoritesSet = null) {
 }
 
 export default function KotobaQuiz({ level, onChangeLevel }) {
-  const { progress, recordVocabAnswer, recordQuizRound } = useProgress();
+  const { progress, meaningLocale, recordVocabAnswer, recordQuizRound } = useProgress();
   const [useFavoritesOnly, setUseFavoritesOnly] = useState(false);
   const [activeMode, setActiveMode] = useState(null);
-  const [previewHistoryMode, setPreviewHistoryMode] = useState('ja-en');
+
+  const idPoolCount = useMemo(
+    () => getVocabList(level).filter(hasIndonesianMeaning).length,
+    [level]
+  );
+
+  const [previewHistoryMode, setPreviewHistoryMode] = useState(() =>
+    meaningLocale === 'id' && idPoolCount >= 4 ? 'ja-id' : 'ja-en'
+  );
 
   const [questions, setQuestions] = useState([]);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -148,6 +225,7 @@ export default function KotobaQuiz({ level, onChangeLevel }) {
       level,
       useFavoritesOnly && favInLevelSet.size >= 4 ? favInLevelSet : null
     );
+    if (qs.length === 0) return;
     setActiveMode(modeId);
     setQuestions(qs);
     setCurrentIndex(0);
@@ -165,39 +243,45 @@ export default function KotobaQuiz({ level, onChangeLevel }) {
     }
   }, [activeMode, questions, currentIndex, answered, roundSummary]);
 
+  const getAnswerGlossForMode = (item, modeId) => {
+    if (modeId === 'ja-id' || modeId === 'id-ja') return formatIndonesianText(item);
+    if (modeId === 'ja-en' || modeId === 'en-ja') return formatEnglishText(item);
+    return formatPreferredHint(item, meaningLocale);
+  };
+
   const finalizeQuestion = ({ isCorrect, isNearMatch = false, userAnswerLabel, item }) => {
     if (answered) return;
     setScore((s) => (isCorrect ? s + 1 : s));
     recordVocabAnswer(item.id, item.level, isCorrect);
 
-    const expectedSummary =
-      activeMode === 'ja-en'
-        ? formatMeaningText(item)
-        : activeMode === 'en-ja'
+    const glossText = getAnswerGlossForMode(item, activeMode);
+
+    const expectedLabel =
+      activeMode === 'ja-id' || activeMode === 'ja-en'
+        ? glossText
+        : activeMode === 'id-ja' || activeMode === 'en-ja'
           ? `${item.word} (${item.reading})`
           : activeMode === 'kanji-read'
-            ? `${item.reading} (${item.romaji}) — ${formatMeaningText(item)}`
-            : `${item.romaji} (${formatMeaningText(item)})`;
+            ? item.reading
+            : item.romaji;
 
     setAnswered({
       isCorrect,
       isNearMatch,
       userAnswer: userAnswerLabel,
-      expected: expectedSummary,
+      glossText,
     });
 
     setAnswerLog((prev) => [
       ...prev,
       {
-        prompt: activeMode === 'en-ja' ? formatMeaningText(item) : item.word,
-        expected:
-          activeMode === 'ja-en'
-            ? formatMeaningText(item)
+        prompt:
+          activeMode === 'id-ja'
+            ? formatIndonesianText(item)
             : activeMode === 'en-ja'
-              ? `${item.word} (${item.reading})`
-              : activeMode === 'kanji-read'
-                ? item.reading
-                : item.romaji,
+              ? formatEnglishText(item)
+              : item.word,
+        expected: expectedLabel,
         userAnswer: userAnswerLabel,
         isCorrect,
       },
@@ -314,19 +398,30 @@ export default function KotobaQuiz({ level, onChangeLevel }) {
           {KOTOBA_MODES.map((m) => {
             const mKey = getModeKey(m.id, level);
             const hist = progress.quizHistory?.[mKey];
+            const isModeUnavailable = m.requiresIdOverlay && idPoolCount < 4;
+
             return (
               <div key={m.id} className="mode-card">
                 <div>
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.4rem' }}>
                     <span className="level-tag">{m.badge}</span>
-                    {hist?.bestScore > 0 && (
+                    {hist?.bestScore > 0 ? (
                       <span style={{ fontSize: '0.78rem', color: 'var(--sumi-slate)', fontWeight: 600 }}>
                         Rekor {level}: {hist.bestScore}/10
                       </span>
-                    )}
+                    ) : isModeUnavailable ? (
+                      <span style={{ fontSize: '0.76rem', color: 'var(--sumi-slate)', fontWeight: 600 }}>
+                        Tersedia di N5
+                      </span>
+                    ) : null}
                   </div>
                   <h2 className="mode-card-title">{m.title}</h2>
-                  <p className="mode-card-desc">{m.description}</p>
+                  <p className="mode-card-desc">
+                    {m.description}
+                    {isModeUnavailable
+                      ? ` (Arti Bahasa Indonesia untuk ${level} menyusul di versi berikutnya.)`
+                      : ''}
+                  </p>
                 </div>
 
                 <div className="mode-card-footer">
@@ -340,9 +435,10 @@ export default function KotobaQuiz({ level, onChangeLevel }) {
                   <button
                     type="button"
                     className="btn btn-primary btn-sm"
+                    disabled={isModeUnavailable}
                     onClick={() => startRound(m.id)}
                   >
-                    Mulai 10 soal
+                    {isModeUnavailable ? 'Khusus N5 dulu' : 'Mulai 10 soal'}
                   </button>
                 </div>
               </div>
@@ -404,6 +500,27 @@ export default function KotobaQuiz({ level, onChangeLevel }) {
         </div>
 
         <div className="quiz-prompt-box">
+          {activeMode === 'ja-id' && (
+            <>
+              <p className="quiz-prompt-instruction">Pilih arti Bahasa Indonesia yang tepat:</p>
+              <div className="quiz-prompt-jp-xl" lang="ja">
+                {item.word}
+              </div>
+              {item.reading && item.reading !== item.word && (
+                <p className="quiz-prompt-hint jp" lang="ja">
+                  {item.reading}
+                </p>
+              )}
+            </>
+          )}
+
+          {activeMode === 'id-ja' && (
+            <>
+              <p className="quiz-prompt-instruction">Pilih kosakata Jepang yang berarti:</p>
+              <div className="quiz-prompt-en">{formatIndonesianText(item)}</div>
+            </>
+          )}
+
           {activeMode === 'ja-en' && (
             <>
               <p className="quiz-prompt-instruction">Pilih arti bahasa Inggris yang tepat:</p>
@@ -421,7 +538,7 @@ export default function KotobaQuiz({ level, onChangeLevel }) {
           {activeMode === 'en-ja' && (
             <>
               <p className="quiz-prompt-instruction">Pilih kosakata Jepang yang berarti:</p>
-              <div className="quiz-prompt-en">{formatMeaningText(item)}</div>
+              <div className="quiz-prompt-en">{formatEnglishText(item)}</div>
             </>
           )}
 
@@ -437,7 +554,7 @@ export default function KotobaQuiz({ level, onChangeLevel }) {
                     <span className="jp" lang="ja">{item.reading}</span> —{' '}
                   </>
                 ) : null}
-                <span>{formatMeaningText(item)}</span>
+                <span>{formatPreferredHint(item, meaningLocale)}</span>
               </p>
             </>
           )}
@@ -450,7 +567,9 @@ export default function KotobaQuiz({ level, onChangeLevel }) {
               <div className="quiz-prompt-jp-xl" lang="ja">
                 {item.word}
               </div>
-              <p className="quiz-prompt-hint">Arti: {formatMeaningText(item)}</p>
+              <p className="quiz-prompt-hint">
+                Arti: {formatPreferredHint(item, meaningLocale)}
+              </p>
             </>
           )}
         </div>
@@ -517,7 +636,7 @@ export default function KotobaQuiz({ level, onChangeLevel }) {
               </p>
               <p className="quiz-feedback-detail">
                 <strong className="jp" lang="ja">{item.word}</strong> ({item.reading} /{' '}
-                <strong>{item.romaji}</strong>) = {formatMeaningText(item)}
+                <strong>{item.romaji}</strong>) = {answered.glossText}
               </p>
             </div>
             <button

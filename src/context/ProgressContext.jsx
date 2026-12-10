@@ -52,6 +52,18 @@ export function ProgressProvider({ children }) {
     }));
   }, []);
 
+  const setMeaningLocale = useCallback((locale) => {
+    if (locale !== 'id' && locale !== 'en') return;
+    setProgress((prev) => ({
+      ...prev,
+      preferences: {
+        ...(prev.preferences || {}),
+        meaningLocale: locale,
+        meaningLocaleReady: true,
+      },
+    }));
+  }, []);
+
   const toggleFavorite = useCallback((category, itemId) => {
     if (!['vocab', 'kanji', 'grammar'].includes(category) || !itemId) return;
     setProgress((prev) => {
@@ -327,12 +339,16 @@ export function ProgressProvider({ children }) {
     };
   }, [progress]);
 
+  const meaningLocale = progress.preferences?.meaningLocale === 'en' ? 'en' : 'id';
+
   const value = useMemo(
     () => ({
       progress,
+      meaningLocale,
       ...derived,
       setLastStudied,
       updateDailyGoal,
+      setMeaningLocale,
       toggleFavorite,
       toggleVocabMasteredManual,
       recordVocabAnswer,
@@ -341,9 +357,11 @@ export function ProgressProvider({ children }) {
     }),
     [
       progress,
+      meaningLocale,
       derived,
       setLastStudied,
       updateDailyGoal,
+      setMeaningLocale,
       toggleFavorite,
       toggleVocabMasteredManual,
       recordVocabAnswer,

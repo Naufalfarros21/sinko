@@ -1,4 +1,42 @@
-/* Kotoba Page — Warm Washi Cards, Crimson Accents & Clean Search */
+/* Kotoba Page — Warm Washi Cards, Crimson Accents, ID/EN Switch & Clean Search */
+
+.kotoba-header-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  width: 100%;
+}
+
+.lang-switch-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.lang-switch-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--sumi-slate);
+}
+
+.lang-fallback-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.07rem 0.36rem;
+  margin-left: 0.42rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.03em;
+  border-radius: 3px;
+  border: 1px solid var(--keisen-strong);
+  background-color: var(--washi-inset);
+  color: var(--sumi-slate);
+  vertical-align: middle;
+}
 
 .kotoba-controls-panel {
   background-color: var(--sheet-white);

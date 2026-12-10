@@ -1,50 +1,47 @@
 /**
  * Konfigurasi fitur & jalur ekspansi untuk versi SinKo berikutnya.
- * Dirancang agar penambahan terjemahan Indonesia, audio, lencana, mode gelap,
- * latihan tulis kanji, dan sinkronisasi akun tidak perlu membongkar komponen utama.
+ * Dirancang agar penambahan terjemahan Indonesia level lanjutan, audio, lencana,
+ * mode gelap, latihan tulis kanji, dan sinkronisasi akun tidak membongkar komponen utama.
  */
 
-export const APP_VERSION = '3.0.0';
+export const APP_VERSION = '3.1.0';
 export const STORAGE_KEY_CURRENT = 'sinko-v3';
 export const STORAGE_KEYS_LEGACY = ['sinko-v2', 'sinko-v1', 'sinko'];
 
 export const JLPT_LEVELS = ['N5', 'N4', 'N3'];
+export const MEANING_LOCALES = ['id', 'en'];
 
 /**
- * Helper lokalisasi arti kata/kanji/grammar.
- * Saat ini menggunakan bahasa Inggris sesuai spesifikasi v3,
- * namun siap membaca field `meanings_id` atau `meaning_id` pada versi mendatang.
+ * Helper pembaca arti bahasa Inggris bawaan dataset OpenJLPT (untuk Kanji, Bunpou, & fallback Kotoba).
  */
-export function getMeaningsList(item, locale = 'en') {
+export function getMeaningsList(item) {
   if (!item) return [];
-  if (locale === 'id' && Array.isArray(item.meanings_id) && item.meanings_id.length > 0) {
-    return item.meanings_id;
-  }
   return Array.isArray(item.meanings) ? item.meanings : [];
 }
 
-export function getPrimaryMeaning(item, locale = 'en') {
+export function getPrimaryMeaning(item) {
   if (!item) return '';
   if (typeof item.meaning === 'string') {
-    if (locale === 'id' && item.meaning_id) return item.meaning_id;
     return item.meaning;
   }
-  const list = getMeaningsList(item, locale);
+  const list = getMeaningsList(item);
   return list[0] || '';
 }
 
 /**
- * Daftar resmi fitur yang direncanakan untuk halaman Coming Soon.
+ * Daftar resmi fitur pada halaman Coming Soon.
  */
 export const PLANNED_FEATURES = [
   {
     id: 'id-translation',
     title: 'Terjemahan arti ke bahasa Indonesia',
     tag: 'Konten & Kamus',
+    statusBadge: 'Selesai untuk Kotoba N5',
+    isPartiallyCompleted: true,
     kanjiMark: '訳',
     description:
-      'Pilihan menampilkan arti kosakata, kanji, dan pola kalimat langsung dalam bahasa Indonesia berdampingan dengan bahasa Inggris.',
-    readinessNote: 'Struktur pembaca arti multibahasa sudah disiapkan pada lapisan data.',
+      'Terjemahan Bahasa Indonesia kini sudah aktif untuk Kotoba N5 (640 kata dari kamus JIDict + saklar ID/EN dan mode latihan Indonesia). Tahap berikutnya akan memperluas cakupan ke Kotoba N4 & N3, Kanji, Bunpou, serta contoh kalimat.',
+    readinessNote: 'Overlay modular src/data/meanings-id/ siap diperluas ke N4 dan N3.',
   },
   {
     id: 'listening-mode',

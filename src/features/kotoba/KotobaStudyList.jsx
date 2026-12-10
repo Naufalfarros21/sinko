@@ -1,5 +1,10 @@
 import React, { useMemo, useState } from 'react';
 import { DATASET_COUNTS, getVocabList } from '../../data/dataset';
+import {
+  getIndonesianMeaningsList,
+  MEANINGS_ID_STATS,
+  resolveVocabMeaning,
+} from '../../data/meaningsId';
 import { JLPT_LEVELS, getMeaningsList } from '../../config/features';
 import { useProgress } from '../../context/ProgressContext';
 import FuriganaText from '../../components/FuriganaText';
@@ -8,7 +13,12 @@ import { IconSearch } from '../../components/Icons';
 const PAGE_STEP = 30;
 
 export default function KotobaStudyList({ level, onChangeLevel }) {
-  const { progress, toggleFavorite, toggleVocabMasteredManual } = useProgress();
+  const {
+    progress,
+    meaningLocale,
+    toggleFavorite,
+    toggleVocabMasteredManual,
+  } = useProgress();
   const [query, setQuery] = useState('');
   const [filterMode, setFilterMode] = useState('all'); // all | fav | unmastered | mastered | review
   const [showFurigana, setShowFurigana] = useState(true);
@@ -22,6 +32,7 @@ export default function KotobaStudyList({ level, onChangeLevel }) {
 
   const rawList = useMemo(() => getVocabList(level), [level]);
 
+  // Pencarian berjalan di dua bahasa sekaligus: Jepang, bacaan kana, romaji, arti Indonesia, dan arti Inggris
   const filteredList = useMemo(() => {
     const q = query.trim().toLowerCase();
 
@@ -41,6 +52,9 @@ export default function KotobaStudyList({ level, onChangeLevel }) {
       if (item.word.toLowerCase().includes(q)) return true;
       if (item.reading && item.reading.toLowerCase().includes(q)) return true;
       if (item.romaji && item.romaji.toLowerCase().includes(q)) return true;
+      if (getIndonesianMeaningsList(item).some((m) => m.toLowerCase().includes(q))) {
+        return true;
+      }
       return getMeaningsList(item).some((m) => m.toLowerCase().includes(q));
     });
   }, [rawList, query, filterMode, progress.vocabProgress, favSet]);
@@ -63,6 +77,7 @@ export default function KotobaStudyList({ level, onChangeLevel }) {
   };
 
   const displayedItems = filteredList.slice(0, visibleCount);
+  const levelIdStats = MEANINGS_ID_STATS[level];
 
   return (
     <div>
@@ -90,13 +105,13 @@ export default function KotobaStudyList({ level, onChangeLevel }) {
             <input
               type="search"
               className="text-input kotoba-search-input"
-              placeholder="Cari kata Jepang, romaji, atau arti Inggris..."
+              placeholder="Cari kata Jepang, romaji, arti Indonesia, atau Inggris..."
               value={query}
               onChange={(e) => {
                 setQuery(e.target.value);
                 setVisibleCount(PAGE_STEP);
               }}
-              aria-label="Cari kosakata"
+              aria-label="Cari kosakata dalam bahasa Jepang, romaji, Indonesia, atau Inggris"
             />
             {query && (
               <button
@@ -155,6 +170,14 @@ export default function KotobaStudyList({ level, onChangeLevel }) {
           Menampilkan <strong>{displayedItems.length.toLocaleString('id-ID')}</strong> dari{' '}
           <strong>{filteredList.length.toLocaleString('id-ID')}</strong> kata di level {level}
         </span>
+
+        {meaningLocale === 'id' && (
+          <span>
+            {levelIdStats
+              ? `Terjemahan ID: ${levelIdStats.jidictCovered}/${levelIdStats.totalWords} kata (JIDict) • sisanya fallback EN`
+              : `Terjemahan ID untuk ${level} menyusul — menampilkan arti Inggris (EN)`}
+          </span>
+        )}
       </div>
 
       {displayedItems.length === 0 ? (
@@ -187,6 +210,7 @@ export default function KotobaStudyList({ level, onChangeLevel }) {
               const examples = Array.isArray(item.examples) ? item.examples : [];
               const isExpanded = Boolean(expandedExamples[item.id]);
               const shownExamples = isExpanded ? examples : examples.slice(0, 1);
+              const resolvedMeaning = resolveVocabMeaning(item, meaningLocale);
 
               return (
                 <article
@@ -245,7 +269,17 @@ export default function KotobaStudyList({ level, onChangeLevel }) {
                     <span className="vocab-romaji">{item.romaji}</span>
                   </div>
 
-                  <p className="vocab-meanings">{getMeaningsList(item).join('; ')}</p>
+                  <p className="vocab-meanings">
+                    <span>{resolvedMeaning.meanings.join('; ')}</span>
+                    {resolvedMeaning.isFallbackEn && (
+                      <span
+                        className="lang-fallback-badge"
+                        title="Arti Bahasa Indonesia belum tersedia — menampilkan arti Bahasa Inggris"
+                      >
+                        EN
+                      </span>
+                    )}
+                  </p>
 
                   {shownExamples.length > 0 && (
                     <div className="vocab-example-box">

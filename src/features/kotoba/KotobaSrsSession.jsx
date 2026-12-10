@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { ALL_VOCAB, getVocabList } from '../../data/dataset';
-import { getMeaningsList } from '../../config/features';
+import { formatVocabQuizGloss, resolveVocabMeaning } from '../../data/meaningsId';
 import { checkVocabRomaji } from '../../utils/romaji';
 import { SRS_GRADUATION_STREAK, useProgress } from '../../context/ProgressContext';
 import { IconRepeat } from '../../components/Icons';
@@ -15,13 +15,14 @@ import {
 const MAX_ROUND_STEPS = 10;
 const SRS_MODE_KEY = 'kotoba:srs:all';
 
-function formatMeaningText(item) {
-  return getMeaningsList(item).slice(0, 3).join('; ');
+function formatMeaningText(item, locale = 'id') {
+  const resolved = resolveVocabMeaning(item, locale);
+  return formatVocabQuizGloss(resolved.meanings);
 }
 
-function createSrsQuestionStep(vocabItem, stepIndex) {
+function createSrsQuestionStep(vocabItem, stepIndex, locale = 'id') {
   const levelPool = getVocabList(vocabItem.level) || ALL_VOCAB;
-  // Variasikan bentuk uji: 0 = Jepang->Inggris, 1 = Inggris->Jepang, 2 = Ketik Romaji
+  // Variasikan bentuk uji: 0 = Jepang->Arti, 1 = Arti->Jepang, 2 = Ketik Romaji
   const formatCycle = stepIndex % 3;
 
   if (formatCycle === 2) {
@@ -51,10 +52,12 @@ function createSrsQuestionStep(vocabItem, stepIndex) {
     };
   }
 
-  const distractors = pickDistractors(levelPool, vocabItem, 3, (v) => formatMeaningText(v));
+  const distractors = pickDistractors(levelPool, vocabItem, 3, (v) =>
+    formatMeaningText(v, locale)
+  );
   const options = shuffleArray([vocabItem, ...distractors]).map((opt) => ({
     value: opt.id,
-    label: formatMeaningText(opt),
+    label: formatMeaningText(opt, locale),
     isJp: false,
   }));
   return {
@@ -68,6 +71,7 @@ function createSrsQuestionStep(vocabItem, stepIndex) {
 export default function KotobaSrsSession({ onSwitchToPractice }) {
   const {
     progress,
+    meaningLocale,
     frequentMistakes,
     recordVocabAnswer,
     recordQuizRound,
@@ -108,7 +112,7 @@ export default function KotobaSrsSession({ onSwitchToPractice }) {
     const firstItem = sessionItems[0];
     setDeckQueue(sessionItems.slice(1));
     setLocalStreaks(streakMap);
-    setCurrentQuestion(createSrsQuestionStep(firstItem, 0));
+    setCurrentQuestion(createSrsQuestionStep(firstItem, 0, meaningLocale));
     setStepCount(0);
     setScore(0);
     setGraduatedIds([]);
@@ -163,7 +167,7 @@ export default function KotobaSrsSession({ onSwitchToPractice }) {
       ...prev,
       {
         prompt: item.word,
-        expected: `${item.reading} (${item.romaji}) — ${formatMeaningText(item)}`,
+        expected: `${item.reading} (${item.romaji}) — ${formatMeaningText(item, meaningLocale)}`,
         userAnswer: userAnswerLabel,
         isCorrect,
       },
@@ -221,7 +225,7 @@ export default function KotobaSrsSession({ onSwitchToPractice }) {
 
     const [nextItem, ...restQueue] = deckQueue;
     setDeckQueue(restQueue);
-    setCurrentQuestion(createSrsQuestionStep(nextItem, nextStepIndex));
+    setCurrentQuestion(createSrsQuestionStep(nextItem, nextStepIndex, meaningLocale));
     setStepCount(nextStepIndex);
     setTypedValue('');
     setAnswered(null);
@@ -276,6 +280,7 @@ export default function KotobaSrsSession({ onSwitchToPractice }) {
             <div className="mistakes-list">
               {frequentMistakes.map((item) => {
                 const curStreak = item.stats?.correctStreak || 0;
+                const resolved = resolveVocabMeaning(item, meaningLocale);
                 return (
                   <div key={item.id} className="mistake-item">
                     <div>
@@ -287,7 +292,12 @@ export default function KotobaSrsSession({ onSwitchToPractice }) {
                           {item.reading} ({item.romaji})
                         </span>
                       </div>
-                      <p className="mistake-meaning">{formatMeaningText(item)}</p>
+                      <p className="mistake-meaning">
+                        <span>{formatVocabQuizGloss(resolved.meanings)}</span>
+                        {resolved.isFallbackEn && (
+                          <span className="lang-fallback-badge">EN</span>
+                        )}
+                      </p>
                     </div>
 
                     <div className="mistake-meta">
@@ -379,7 +389,7 @@ export default function KotobaSrsSession({ onSwitchToPractice }) {
         <div className="quiz-prompt-box">
           {promptType === 'ja-en' && (
             <>
-              <p className="quiz-prompt-instruction">Pilih arti bahasa Inggris yang tepat:</p>
+              <p className="quiz-prompt-instruction">Pilih arti yang tepat:</p>
               <div className="quiz-prompt-jp-xl" lang="ja">{item.word}</div>
               {item.reading && item.reading !== item.word && (
                 <p className="quiz-prompt-hint jp" lang="ja">{item.reading}</p>
@@ -390,7 +400,12 @@ export default function KotobaSrsSession({ onSwitchToPractice }) {
           {promptType === 'en-ja' && (
             <>
               <p className="quiz-prompt-instruction">Pilih kosakata Jepang yang sesuai:</p>
-              <div className="quiz-prompt-en">{formatMeaningText(item)}</div>
+              <div className="quiz-prompt-en">
+                <span>{formatMeaningText(item, meaningLocale)}</span>
+                {resolveVocabMeaning(item, meaningLocale).isFallbackEn && (
+                  <span className="lang-fallback-badge">EN</span>
+                )}
+              </div>
             </>
           )}
 
@@ -398,7 +413,12 @@ export default function KotobaSrsSession({ onSwitchToPractice }) {
             <>
               <p className="quiz-prompt-instruction">Ketik bacaan romaji untuk mengunci hafalan:</p>
               <div className="quiz-prompt-jp-xl" lang="ja">{item.word}</div>
-              <p className="quiz-prompt-hint">{formatMeaningText(item)}</p>
+              <p className="quiz-prompt-hint">
+                <span>{formatMeaningText(item, meaningLocale)}</span>
+                {resolveVocabMeaning(item, meaningLocale).isFallbackEn && (
+                  <span className="lang-fallback-badge">EN</span>
+                )}
+              </p>
             </>
           )}
         </div>
@@ -465,7 +485,7 @@ export default function KotobaSrsSession({ onSwitchToPractice }) {
               </p>
               <p className="quiz-feedback-detail">
                 <strong className="jp" lang="ja">{item.word}</strong> ({item.reading} /{' '}
-                <strong>{item.romaji}</strong>) = {formatMeaningText(item)}
+                <strong>{item.romaji}</strong>) = {formatMeaningText(item, meaningLocale)}
               </p>
             </div>
             <button
